@@ -1,0 +1,11 @@
+# Testing the calibration helpers in NVIDIA cudaq-pulse
+
+**Problem.** In cudaq-pulse's classical calibration module, `survival_probability`, `ramsey_probability` and `rabi_probability` were only used to draw simulated shots or as the expected value of a simulation; nothing checked them against a known number. Several branches beside them had no direct test either: the error checks and zero-wait returns in `t1_update` and `frequency_update`, the wait cap in `ramsey_setting`, and the ratio check in `three_point_decay`. Issue [#126](https://github.com/NVIDIA/cudaq-pulse/issues/126), written by the maintainers, asked for that coverage with no library changes.
+
+**Change.** One file, `tests/classical/test_calibration.py`, +26 lines, no deletions, no library code touched. The new tests assert the values listed in the issue: `survival_probability(20_000.0, 20.0)` is `exp(-1)` and a T1 of 0 gives 1.0; the listed Ramsey and Rabi cases; both `InvalidValueError` paths with their messages; a zero wait returns the prior; `ramsey_setting(..., max_wait_ns=200.0)` waits 200 ns, not 500; `three_point_decay(0.5, 0.6, 0.9, 1.0)` is `inf`. The two probability helpers also joined the file's existing `TIMED` table, so each is checked with a `pulse.Time` wait and a plain nanosecond wait. Floats use `pytest.approx`; the returned prior and `inf` use `==`.
+
+**Checks the PR reports.** `pytest tests/classical/test_calibration.py` passes (33 tests) against main at a6dd4e0. To show the tests can fail, each covered branch of `calibration.py` was broken in turn, and each break failed its new test. The full run (`check-pulse`) had lit 111/111 and pytest 10320 passed, with 1 failure and 16 errors that also occur on unmodified main in that environment; the PR names them.
+
+**Review.** There were no formal review submissions. maintainer anthony-santana commented on Nov 20, 2026 at 11:58 PM CST that every expected value was right, and noted that the zero-wait cases would also pass through the later guards, so they pin the result more than the early return. That is a fair limit of those two tests. The PR was opened Nov 20 at 5:06 AM CST and merged by anthony-santana on **Nov 22, 2026 at 5:33 PM CST**, closing #126.
+
+[PR #152](https://github.com/NVIDIA/cudaq-pulse/pull/152) · [Issue #126](https://github.com/NVIDIA/cudaq-pulse/issues/126)
