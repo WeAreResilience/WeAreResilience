@@ -1,0 +1,9 @@
+{
+  "_comment": "Extra README table notes that oss/update_readme_prs.sh keeps when it rebuilds the Merged and In review lists. Case studies are still linked automatically from writeups/*-<pr>.md. Keys may be \"owner/repo#number\" or just the PR number.",
+  "ChainSafe/lodestar#10383": [
+    {
+      "label": "shipped in v2.0.0",
+      "url": "https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0"
+    }
+  ]
+}
