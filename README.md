@@ -10,6 +10,8 @@ Based in the United States, serving clients worldwide.
 
 [we-are-resilience.com](https://we-are-resilience.com)
 
+If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
+
 ## What I build
 
 - **Software and SaaS:** Subscription products and custom software, from the interface through the API, with tests and CI included.
