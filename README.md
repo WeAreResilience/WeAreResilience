@@ -61,6 +61,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 | Organization | Project | Pull requests |
 | --- | --- | --- |
+| Cloudflare | [kumo](https://github.com/cloudflare/kumo) | [#1002](https://github.com/cloudflare/kumo/pull/1002) |
 | agent-of-empires | [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477) ([case study](writeups/agent-of-empires-4477.md)) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772) |
 | AWS Labs | [ferret-scan](https://github.com/awslabs/ferret-scan) | [#760](https://github.com/awslabs/ferret-scan/pull/760) ([case study](writeups/ferret-scan-760.md)) |
 | ChainSafe | [lodestar](https://github.com/ChainSafe/lodestar) | [#10383](https://github.com/ChainSafe/lodestar/pull/10383) ([case study](writeups/lodestar-10383.md), [shipped in v2.0.0](https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0)) |
@@ -84,7 +85,6 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 | Organization | Project | Pull requests |
 | --- | --- | --- |
-| Cloudflare | [kumo](https://github.com/cloudflare/kumo) | [#1002](https://github.com/cloudflare/kumo/pull/1002) |
 | AWS Labs | [stickler](https://github.com/awslabs/stickler) | [#740](https://github.com/awslabs/stickler/pull/740) |
 | Meta | [stylex](https://github.com/meta/stylex) | [#1950](https://github.com/meta/stylex/pull/1950) |
 | Microsoft | [mcp](https://github.com/microsoft/mcp) | [#3936](https://github.com/microsoft/mcp/pull/3936) |
