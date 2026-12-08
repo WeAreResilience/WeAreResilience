@@ -4,27 +4,33 @@
   <img src="assets/github-banner.png" alt="RESILIENCE Agentic Solutions" width="100%">
 </p>
 
-I'm David Billiot, founder of RESILIENCE Agentic Solutions. I build full-stack applications, backend systems, and AI automation, with experience in cloud infrastructure, security reviews, and smart-contract development. I value reliable software, thoughtful interfaces, and contributing useful work to open source.
+I'm David Billiot, founder of RESILIENCE Agentic Solutions, a small practice that builds full-stack software, AI automation, and security reviews for clients. In open source I send small, well-tested fixes to projects I did not write: bug fixes, tests, and documentation, with contributions merged into projects in GPU computing, AI tooling, and developer infrastructure.
 
-Based in the United States, serving clients worldwide.
+Open to remote contract work and engineering roles. Based in the United States, working with clients worldwide.
 
-[we-are-resilience.com](https://we-are-resilience.com)
+[info@we-are-resilience.com](mailto:info@we-are-resilience.com) · [we-are-resilience.com](https://we-are-resilience.com) · [Open-source record](https://we-are-resilience.com/open-source) · [LinkedIn](https://www.linkedin.com/in/david-billiot-b4a811443/)
 
-If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
+## How I work
 
-## What I build
+- **Every change ships with tests.** For a bug fix, the new test fails on the old code and passes on the fix. When a change adds tests, I break each covered branch in turn and confirm the test catches it, and I put that evidence in the pull request.
+- **Small, scoped changes.** One issue, one pull request, matching the project's own conventions, contributing guide, and review process.
+- **Clear evidence in every PR.** The description says what was wrong, what changed, and exactly how it was tested, so a maintainer can review it quickly.
+- **Written up.** Selected changes have a short case study covering the problem, the fix, and how it was tested.
 
-- **Software and SaaS:** Subscription products and custom software, from the interface through the API, with tests and CI included.
-- **Backend systems:** Internal tools, APIs, and integrations, including Supabase and PostgreSQL, and review of systems already in production.
-- **Payments:** Stripe Billing and Stripe Apps.
-- **Web and mobile apps:** Product sites and customer apps on Next.js, React, and Tailwind, including accessibility checks.
-- **AI agents and automation:** Agents for support, bookings, and other repeated operational work.
-- **Cloud infrastructure:** Vercel, Cloudflare Workers, and Docker.
-- **GPU:** Python and Go work on GPU data processing and Kubernetes GPU operators.
+## Selected case studies
+
+- [Testing calibration helpers in NVIDIA cudaq-pulse](writeups/cudaq-pulse-152.md): known-value tests, with each branch broken in turn to prove the tests can fail.
+- [Pre-genesis attester duties in ChainSafe Lodestar](writeups/lodestar-10383.md): an Ethereum consensus client fix, shipped in v2.0.0.
+- [ReAct agent on truncated output in NVIDIA NeMo Agent Toolkit](writeups/nemo-agent-toolkit-2519.md): raise on a cut-off model reply instead of acting on it.
+
+## What I build for clients
+
+- **Software and SaaS:** Full-stack applications on Next.js, React, and Supabase/PostgreSQL, from the interface through the API, with tests and CI.
+- **AI agents and automation:** Agents for support, bookings, and other repeated operational work, built on commercial models and the Model Context Protocol.
 - **Security reviews:** Reviews of sites, software, and agents already live. Testing starts only after the scope is signed.
-- **Interfaces:** Spacing, wording, color, and layout, including scroll behavior, blur, and layout shift.
-- **Personal data removal:** People-search listings taken down, with a written record of where a name was found.
-- **Blockchain:** experience with smart-contract development and Ethereum and Solana tooling.
+- **Payments and cloud:** Stripe Billing and Stripe Apps; Vercel, Cloudflare Workers, and Docker.
+- **GPU and infrastructure tooling:** Contributions to Kubernetes GPU operators and GPU data libraries (documentation, build tooling, tests, and fixes).
+- **Rust and Ethereum/Solana tooling:** Contributions to an Ethereum consensus client and to Rust projects, plus private Rust and Solana work.
 
 ## Tech stack
 
@@ -76,6 +82,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 | Organization | Project | Pull requests |
 | --- | --- | --- |
+| NVIDIA | [cuda-quantum](https://github.com/NVIDIA/cuda-quantum) | [#6062](https://github.com/NVIDIA/cuda-quantum/pull/6062) |
 | NVIDIA | [cudf](https://github.com/NVIDIA/cudf) | [#25635](https://github.com/NVIDIA/cudf/pull/25635) |
 | Anthropic | [claude-code-action](https://github.com/anthropics/claude-code-action) | [#1902](https://github.com/anthropics/claude-code-action/pull/1902) |
 
@@ -84,14 +91,15 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 | Organization | Project | Pull requests |
 | --- | --- | --- |
+| Supabase | [postgres-meta](https://github.com/supabase/postgres-meta) | [#1186](https://github.com/supabase/postgres-meta/pull/1186) |
 | AWS Labs | [stickler](https://github.com/awslabs/stickler) | [#740](https://github.com/awslabs/stickler/pull/740) |
 | Meta | [stylex](https://github.com/meta/stylex) | [#1950](https://github.com/meta/stylex/pull/1950) |
 | Microsoft | [mcp](https://github.com/microsoft/mcp) | [#3936](https://github.com/microsoft/mcp/pull/3936) |
 
 </details>
 
-Client work lives in private repositories.
+Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
 
 ## Contact
 
-[info@we-are-resilience.com](mailto:info@we-are-resilience.com) · [Contact](https://we-are-resilience.com/contact)
+If you have a remote contract or a project to collaborate on, I would be glad to hear about it: [info@we-are-resilience.com](mailto:info@we-are-resilience.com) · [we-are-resilience.com/contact](https://we-are-resilience.com/contact)
