@@ -1,0 +1,182 @@
+{
+  "ChainSafe/lodestar#10383": {
+    "sha": "269cf1aa5bcfdc219f97345fe323dbcc4b1557fa",
+    "release": {
+      "tag": "v2.0.0",
+      "published": "2026-11-30T12:35:00Z",
+      "url": "https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0"
+    }
+  },
+  "NVIDIA/NeMo-Agent-Toolkit#2392": {
+    "sha": "7c1499529fb08381f673299d0743c780d027e488",
+    "release": {
+      "tag": "v1.10.0",
+      "published": "2026-12-08T00:57:32Z",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0"
+    }
+  },
+  "NVIDIA/NeMo-Agent-Toolkit#2426": {
+    "sha": "54bf2bcd392bcba05aef6b582f9c6b926efc6411",
+    "release": {
+      "tag": "v1.10.0",
+      "published": "2026-12-08T00:57:32Z",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0"
+    }
+  },
+  "NVIDIA/NeMo-Agent-Toolkit#2428": {
+    "sha": "db2216d8cabb8c146d0f8ddada3e5711eedb471e",
+    "release": {
+      "tag": "v1.10.0",
+      "published": "2026-12-08T00:57:32Z",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0"
+    }
+  },
+  "NVIDIA/NeMo-Agent-Toolkit#2519": {
+    "sha": "1278f9236c57a3d4b94d47bd0456768811228b22",
+    "release": {
+      "tag": "v1.10.0",
+      "published": "2026-12-08T00:57:32Z",
+      "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0"
+    }
+  },
+  "NVIDIA/cudaq-pulse#120": {
+    "sha": "46006d0c31028960a89213eb922ddf96ed0c1272",
+    "release": null
+  },
+  "NVIDIA/cudaq-pulse#152": {
+    "sha": "10f327d882895778885d775f4643d904407aed87",
+    "release": null
+  },
+  "NVIDIA/cudaq-pulse#653": {
+    "sha": "98e956795f5befb66844401cf91d052736d59818",
+    "release": null
+  },
+  "NVIDIA/cudaq-pulse#792": {
+    "sha": "34f5c8c0ef82d77a2f99977e95ba25fdbe8e454b",
+    "release": null
+  },
+  "NVIDIA/cudf#24990": {
+    "sha": "a201989821428d06a68ed32a36f5b613de720352",
+    "release": {
+      "tag": "v26.12.00",
+      "published": "2026-12-09T17:31:05Z",
+      "url": "https://github.com/NVIDIA/cudf/releases/tag/v26.12.00"
+    }
+  },
+  "NVIDIA/cudf#24992": {
+    "sha": "4e52d4b6bd00debb207eac3270abb5aab3b5111c",
+    "release": {
+      "tag": "v26.12.00",
+      "published": "2026-12-09T17:31:05Z",
+      "url": "https://github.com/NVIDIA/cudf/releases/tag/v26.12.00"
+    }
+  },
+  "NVIDIA/gpu-operator#3076": {
+    "sha": "5747f8e836df2ca3ee0e528097969ddf6b4df1f3",
+    "release": null
+  },
+  "NVIDIA/nodewright#1070": {
+    "sha": "05ff7ec679f99e59182ef981cdc61ed0c8939226",
+    "release": {
+      "tag": "operator/v0.22.0",
+      "published": "2026-11-25T23:35:51Z",
+      "url": "https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0"
+    }
+  },
+  "NVIDIA/nodewright#1112": {
+    "sha": "bda1ab8cb15cbbb33984f05be9e8ae5fc1949893",
+    "release": null
+  },
+  "NVIDIA/nodewright#1127": {
+    "sha": "a3e3facbc74efc05c3754708bd91f413c3bab31c",
+    "release": null
+  },
+  "agent-of-empires/agent-of-empires#4477": {
+    "sha": "1224fe331923eda4f4414be9d1ae935e487ae28d",
+    "release": {
+      "tag": "v1.20.0",
+      "published": "2026-10-15T18:16:24Z",
+      "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.20.0"
+    }
+  },
+  "agent-of-empires/agent-of-empires#4772": {
+    "sha": "4745abc5b719724dd980bc59cd1ec3c289590f38",
+    "release": {
+      "tag": "v1.22.0",
+      "published": "2026-11-05T12:05:41Z",
+      "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.22.0"
+    }
+  },
+  "anthropics/buffa#713": {
+    "sha": "bd5281854d19febca473d1551159f9c89144bc1f",
+    "release": null
+  },
+  "anthropics/claude-code-action#1702": {
+    "sha": "2d7a787fbd4fb28fdbb7ab4dd6376f6568ace331",
+    "release": {
+      "tag": "v1.0.206",
+      "published": "2026-08-25T22:33:54Z",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.206"
+    }
+  },
+  "anthropics/claude-code-action#1704": {
+    "sha": "492d2d78ee1f7dd5b58581c639b49752db9a2fab",
+    "release": {
+      "tag": "v1.0.199",
+      "published": "2026-08-21T19:57:05Z",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.199"
+    }
+  },
+  "awslabs/ferret-scan#760": {
+    "sha": "5f8255106c060c029b10c1608df8a6ea88554b66",
+    "release": {
+      "tag": "v2.5.4",
+      "published": "2026-10-16T01:35:31Z",
+      "url": "https://github.com/awslabs/ferret-scan/releases/tag/v2.5.4"
+    }
+  },
+  "cloudflare/kumo#1002": {
+    "sha": "96b2cb626d365c0ed0729793ef8e5a022e26bd43",
+    "release": {
+      "tag": "@cloudflare/kumo@2.20.0",
+      "published": "2026-12-07T17:59:56Z",
+      "url": "https://github.com/cloudflare/kumo/releases/tag/%40cloudflare/kumo%402.20.0"
+    }
+  },
+  "meta/astryx#7528": {
+    "sha": "c35e7ac4c5c917821ed23d7eed396bcd4ee716a8",
+    "release": {
+      "tag": "v0.7.2",
+      "published": "2026-10-21T16:23:20Z",
+      "url": "https://github.com/meta/astryx/releases/tag/v0.7.2"
+    }
+  },
+  "meta/astryx#9551": {
+    "sha": "aba9283988485fe8d6337ba5a7b4c9ff6f098fb3",
+    "release": {
+      "tag": "v0.7.12",
+      "published": "2026-11-10T11:16:31Z",
+      "url": "https://github.com/meta/astryx/releases/tag/v0.7.12"
+    }
+  },
+  "meta/lexical#9396": {
+    "sha": "98e936d3d17dc371eaaac52964208a3622269ddc",
+    "release": {
+      "tag": "v0.53.0",
+      "published": "2026-10-28T15:52:54Z",
+      "url": "https://github.com/meta/lexical/releases/tag/v0.53.0"
+    }
+  },
+  "microsoft/TypeChat#458": {
+    "sha": "0e5af8c2154a75c6873db855ab86f03e4d4a4cc4",
+    "release": null
+  },
+  "paradigmxyz/reth#27899": {
+    "sha": "d01adb181733379b39d010929eec3a853e8b600e",
+    "release": {
+      "tag": "v2.8.0",
+      "published": "2026-10-20T19:34:03Z",
+      "url": "https://github.com/paradigmxyz/reth/releases/tag/v2.8.0"
+    }
+  }
+}

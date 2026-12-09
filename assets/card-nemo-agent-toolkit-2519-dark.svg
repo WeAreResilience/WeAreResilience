@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="262" viewBox="0 0 280 262" role="img" aria-label="Case study: NVIDIA NeMo Agent Toolkit pull request 2519. ReAct agent stops on truncated model output" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Case study: NVIDIA NeMo Agent Toolkit pull request 2519. ReAct agent stops on truncated model output</title>
+<rect x="0.5" y="0.5" width="279" height="261" rx="10" fill="#101f22" stroke="#1f3b41"/>
+<clipPath id="c"><rect x="0.5" y="0.5" width="279" height="261" rx="10"/></clipPath>
+<rect x="0" y="0" width="280" height="4" fill="#35c6d8" opacity="0.9" clip-path="url(#c)"/>
+<text x="20" y="32" font-size="10" font-weight="700" letter-spacing="0.9" fill="#35c6d8">NVIDIA  /  NEMO AGENT TOOLKIT</text>
+<text x="260" y="32" font-size="11" font-weight="600" text-anchor="end" fill="#8fa8ae">#2519</text>
+<text x="20" y="62" font-size="16" font-weight="700" fill="#e8f1f3">ReAct agent stops on</text>
+<text x="20" y="83" font-size="16" font-weight="700" fill="#e8f1f3">truncated model output</text>
+<line x1="20" y1="100" x2="260" y2="100" stroke="#1f3b41"/>
+<text x="20" y="122" font-size="12.3" fill="#b9cdd2">A reply cut off at max_tokens was</text>
+<text x="20" y="139.5" font-size="12.3" fill="#b9cdd2">parsed as complete. The agent now</text>
+<text x="20" y="157.0" font-size="12.3" fill="#b9cdd2">raises a clear error instead.</text>
+<text x="20" y="174.5" font-size="12.3" fill="#b9cdd2">Two regression tests fail before</text>
+<text x="20" y="192.0" font-size="12.3" fill="#b9cdd2">the fix and pass after it.</text>
+<rect x="20" y="228" width="146" height="20" rx="10" fill="none" stroke="#1b97a8"/>
+<text x="93" y="242" font-size="11" font-weight="600" text-anchor="middle" fill="#35c6d8">Merged Oct 30, 2026</text>
+<text x="260" y="242" font-size="11.5" font-weight="600" text-anchor="end" fill="#e8f1f3">Case study  &#8594;</text>
+</svg>
