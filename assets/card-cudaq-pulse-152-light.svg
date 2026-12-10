@@ -1,19 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="262" viewBox="0 0 280 262" role="img" aria-label="Case study: NVIDIA cudaq-pulse pull request 152. Known-value tests for calibration helpers" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="268" viewBox="0 0 280 268" role="img" aria-label="Case study: NVIDIA cudaq-pulse pull request 152. Known-value tests for calibration helpers" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title>Case study: NVIDIA cudaq-pulse pull request 152. Known-value tests for calibration helpers</title>
-<rect x="0.5" y="0.5" width="279" height="261" rx="10" fill="#ffffff" stroke="#c9dde1"/>
-<clipPath id="c"><rect x="0.5" y="0.5" width="279" height="261" rx="10"/></clipPath>
-<rect x="0" y="0" width="280" height="4" fill="#0a7f90" opacity="0.9" clip-path="url(#c)"/>
-<text x="20" y="32" font-size="10" font-weight="700" letter-spacing="0.9" fill="#0a7f90">NVIDIA  /  CUDAQ-PULSE</text>
-<text x="260" y="32" font-size="11" font-weight="600" text-anchor="end" fill="#566c73">#152</text>
-<text x="20" y="62" font-size="16" font-weight="700" fill="#17262b">Known-value tests for</text>
-<text x="20" y="83" font-size="16" font-weight="700" fill="#17262b">calibration helpers</text>
-<line x1="20" y1="100" x2="260" y2="100" stroke="#c9dde1"/>
-<text x="20" y="122" font-size="12.3" fill="#33484f">Rabi, Ramsey and survival helpers</text>
-<text x="20" y="139.5" font-size="12.3" fill="#33484f">checked against known values.</text>
-<text x="20" y="157.0" font-size="12.3" fill="#33484f">One test file, +26 lines.</text>
-<text x="20" y="174.5" font-size="12.3" fill="#33484f">Each covered branch was broken</text>
-<text x="20" y="192.0" font-size="12.3" fill="#33484f">in turn; every break failed a test.</text>
-<rect x="20" y="228" width="146" height="20" rx="10" fill="none" stroke="#12a5b8"/>
-<text x="93" y="242" font-size="11" font-weight="600" text-anchor="middle" fill="#0a7f90">Merged Nov 22, 2026</text>
-<text x="260" y="242" font-size="11.5" font-weight="600" text-anchor="end" fill="#17262b">Case study  &#8594;</text>
+<defs><radialGradient id="halo"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient><linearGradient id="cf" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="276" y2="0"><stop offset="0" stop-color="#1596a8" stop-opacity="0"/><stop offset="1" stop-color="#1596a8" stop-opacity="1"/></linearGradient><clipPath id="c"><rect x="0.5" y="0.5" width="279" height="267" rx="10"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="279" height="267" rx="10" fill="#ffffff" stroke="#c9dde1"/>
+<g clip-path="url(#c)">
+<polyline points="166,17 192,8 216,19 240,9 262,20" fill="none" stroke="url(#cf)" stroke-width="1.0" stroke-opacity="0.75" stroke-linejoin="round"/>
+<line x1="216" y1="19" x2="228" y2="2" stroke="url(#cf)" stroke-width="1.0" stroke-opacity="0.6"/>
+<circle cx="192.0" cy="8.0" r="2.2" fill="#1596a8"/>
+<circle cx="216.0" cy="19.0" r="2.6" fill="#1596a8"/>
+<circle cx="240.0" cy="9.0" r="2.2" fill="#1596a8"/>
+<circle cx="262.0" cy="20.0" r="7.5" fill="url(#halo)"/><circle cx="262.0" cy="20.0" r="2.6" fill="#1596a8"/>
+<circle cx="228.0" cy="2.0" r="1.8" fill="#1596a8"/>
+</g>
+<text x="20" y="42" font-size="10" font-weight="700" letter-spacing="0.9" fill="#0a7f90">NVIDIA  /  CUDAQ-PULSE</text>
+<text x="260" y="42" font-size="11" font-weight="600" text-anchor="end" fill="#566c73">#152</text>
+<text x="20" y="70" font-size="16" font-weight="700" fill="#17262b">Known-value tests for</text>
+<text x="20" y="91" font-size="16" font-weight="700" fill="#17262b">calibration helpers</text>
+<line x1="20" y1="108" x2="260" y2="108" stroke="#c9dde1"/>
+<text x="20" y="130" font-size="12.3" fill="#33484f">Rabi, Ramsey and survival helpers</text>
+<text x="20" y="147.5" font-size="12.3" fill="#33484f">checked against known values.</text>
+<text x="20" y="165.0" font-size="12.3" fill="#33484f">One test file, +26 lines.</text>
+<text x="20" y="182.5" font-size="12.3" fill="#33484f">Each covered branch was broken</text>
+<text x="20" y="200.0" font-size="12.3" fill="#33484f">in turn; every break failed a test.</text>
+<rect x="20" y="234" width="146" height="20" rx="10" fill="none" stroke="#12a5b8"/>
+<text x="93" y="248" font-size="11" font-weight="600" text-anchor="middle" fill="#0a7f90">Merged Nov 22, 2026</text>
+<text x="260" y="248" font-size="11.5" font-weight="600" text-anchor="end" fill="#17262b">Case study  &#8594;</text>
 </svg>

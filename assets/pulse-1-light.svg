@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="30" viewBox="0 0 880 30" role="presentation" aria-hidden="true" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-<title>Divider</title>
-<defs><linearGradient id="f" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0a7f90" stop-opacity="0"/><stop offset="0.3" stop-color="#0a7f90" stop-opacity="0.9"/><stop offset="0.7" stop-color="#0a7f90" stop-opacity="0.9"/><stop offset="1" stop-color="#0a7f90" stop-opacity="0"/></linearGradient></defs>
-<path d="M0,17 H300 C316,17 322,4 340,4 S364,17 380,17 H520 V6 H556 V17 H880" fill="none" stroke="url(#f)" stroke-width="1.6" stroke-linejoin="round"/>
-</svg>

@@ -11,8 +11,8 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 [Contact](https://we-are-resilience.com/contact) · [we-are-resilience.com](https://we-are-resilience.com) · [Open-source record](https://we-are-resilience.com/open-source) · [LinkedIn](https://www.linkedin.com/in/david-billiot-b4a811443/)
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-1-dark.svg">
-  <img src="assets/pulse-1-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/net-1-dark.svg">
+  <img src="assets/net-1-light.svg" alt="" width="100%">
 </picture></p>
 
 <p align="center"><picture>
@@ -28,6 +28,11 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 <!-- AUTO:in-review-line:start -->
 **In review now:** 7 open pull requests in cuda-quantum and cudf (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
+  <img src="assets/section-light.svg" alt="" width="100%">
+</picture>
 
 ## Open source
 
@@ -73,6 +78,11 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
+  <img src="assets/section-light.svg" alt="" width="100%">
+</picture>
+
 ## Selected case studies
 
 <p align="center">
@@ -92,11 +102,21 @@ Client work lives in private repositories. If my open-source work helps you, you
 
 Each write-up covers the problem, the fix, how it was tested and what the maintainers said.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
+  <img src="assets/section-light.svg" alt="" width="100%">
+</picture>
+
 ## How I work
 
 - **Every change ships with tests.** For a bug fix, the new test fails on the old code and passes on the fix. When a change adds tests, I break each covered branch in turn and confirm the test catches it, and I put that evidence in the pull request.
 - **Small, scoped changes.** One issue, one pull request, matching the project's own conventions, contributing guide and review process.
 - **Clear evidence in every PR.** The description says what was wrong, what changed and exactly how it was tested, so a maintainer can review it quickly.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
+  <img src="assets/section-light.svg" alt="" width="100%">
+</picture>
 
 ## Tech stack
 
@@ -110,8 +130,8 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 <!-- AUTO:stack:end -->
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-2-dark.svg">
-  <img src="assets/pulse-2-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/net-2-dark.svg">
+  <img src="assets/net-2-light.svg" alt="" width="100%">
 </picture></p>
 
 ## What I build for clients
@@ -119,6 +139,11 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 - **Software and SaaS:** full-stack applications on Next.js, React and Supabase/PostgreSQL, with tests and CI.
 - **AI agents and automation:** agents for support, bookings and other repeated operational work, built on commercial models and the Model Context Protocol.
 - **Security reviews:** reviews of sites, software and agents already live; testing starts only after the scope is signed.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
+  <img src="assets/section-light.svg" alt="" width="100%">
+</picture>
 
 ## Contact
 

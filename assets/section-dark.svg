@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" role="presentation" aria-hidden="true" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title>Section accent</title>
+<defs><radialGradient id="halo"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.50"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient><linearGradient id="sf" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0"><stop offset="0" stop-color="#63c6d3" stop-opacity="1"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></linearGradient></defs>
+<polyline points="5,9 58,5 118,11 196,6 290,10 400,7" fill="none" stroke="url(#sf)" stroke-width="1.0" stroke-opacity="0.8" stroke-linejoin="round"/>
+<circle cx="5.0" cy="9.0" r="7.5" fill="url(#halo)"/><circle cx="5.0" cy="9.0" r="3.0" fill="#63c6d3"/>
+<circle cx="58.0" cy="5.0" r="1.9" fill="#63c6d3"/>
+<circle cx="118.0" cy="11.0" r="1.9" fill="#63c6d3"/>
+<circle cx="196.0" cy="6.0" r="1.9" fill="#63c6d3"/>
+</svg>
