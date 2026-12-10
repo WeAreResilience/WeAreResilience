@@ -12,8 +12,10 @@ Run from the repository root:  python3 scripts/update_profile.py
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import math
+import random
 import re
 import subprocess
 import sys
@@ -170,9 +172,32 @@ def panel(w: int, h: int, t: dict, rx: int = 12) -> str:
 
 # ---------------------------------------------------------------- network-style SVG builders
 # One visual language everywhere (same as the banner): small teal nodes joined by thin lines.
+# Every motif is generated from its own seed (a hash of its name), so each one is different but the
+# output is identical on every run: no churn commits. Only rng.random() is used, which is stable
+# across Python versions, and all coordinates are snapped to half pixels.
 NODE_R = 2.6      # standard node radius
-HALO_R = 7.5      # soft glow around a highlighted node
+HALO_R = 7.5      # default soft glow around a highlighted node
 STROKE = 1.0      # standard line width
+
+
+def rng_for(name: str) -> random.Random:
+    return random.Random(int.from_bytes(hashlib.sha256(name.encode()).digest()[:8], "big"))
+
+
+def rr(rng: random.Random, a: float, b: float) -> float:
+    return a + (b - a) * rng.random()
+
+
+def pick(rng: random.Random, n: int) -> int:
+    return min(n - 1, int(rng.random() * n))
+
+
+def q(v: float) -> float:
+    return round(v * 2) / 2
+
+
+def clamp(v: float, lo: float, hi: float) -> float:
+    return max(lo, min(hi, v))
 
 
 def esc_attr(text: str) -> str:
@@ -185,132 +210,159 @@ def halo_def(t: dict, hid: str = "halo") -> str:
             f'<stop offset="1" stop-color="{t["node"]}" stop-opacity="0"/></radialGradient>')
 
 
-def net_node(x: float, y: float, t: dict, r: float = NODE_R, glow: bool = False, hid: str = "halo") -> str:
-    out = f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{HALO_R:.1f}" fill="url(#{hid})"/>' if glow else ""
-    return out + f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{t["node"]}"/>\n'
+def net_node(x: float, y: float, t: dict, r: float = NODE_R, glow: bool = False, hid: str = "halo",
+             hr: float = HALO_R) -> str:
+    out = f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{hr:.1f}" fill="url(#{hid})"/>' if glow else ""
+    return out + f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{t["node"]}"/>\n'
 
 
 def net_line(x1: float, y1: float, x2: float, y2: float, t: dict, op: float = 0.4, w: float = STROKE) -> str:
     return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{t["node"]}" '
-            f'stroke-width="{w}" stroke-opacity="{op}" stroke-linecap="round"/>\n')
+            f'stroke-width="{w}" stroke-opacity="{op:.2f}" stroke-linecap="round"/>\n')
 
 
-def org_strip_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
-    """Quiet overview: 'Open-source contributions', muted totals, equal tiles joined as a small network."""
-    by_org: dict[str, list[dict]] = defaultdict(list)
-    for p in merged:
-        by_org[p["owner"]].append(p)
-    orgs = sorted(by_org, key=org_rank)
-    total, n_org, n_open = len(merged), len(orgs), len(opened)
-    cols = 3
-    rows = max(1, math.ceil(len(orgs) / cols))
-    tile_h, gap = 58, 22
-    W, top = 880, 76
-    H = top + rows * tile_h + (rows - 1) * gap + 24
-    col_w = (W - 48 - gap * (cols - 1)) / cols
-    dot = "\u00b7"
-    s = svg_open(W, H, f"Open-source contributions: {total} merged, {n_open} in review", t)
-    s += f'<defs>{halo_def(t)}</defs>\n' + panel(W, H, t)
-    s += f'<text x="24" y="42" font-size="18" font-weight="600" fill="{t["text"]}">Open-source contributions</text>\n'
-    s += (f'<text x="{W-24}" y="42" font-size="12.5" text-anchor="end" fill="{t["muted"]}">'
-          f'{total} merged  {dot}  {n_open} in review  {dot}  {n_org} organizations</text>\n')
-    pos = {}
-    for i in range(len(orgs)):
-        r, c = divmod(i, cols)
-        pos[i] = (24 + c * (col_w + gap), top + r * (tile_h + gap))
-    for i in range(len(orgs)):  # faint links between neighbouring tiles (drawn first, sit behind tiles)
-        x, y = pos[i]
-        r, c = divmod(i, cols)
-        if c < cols - 1 and i + 1 < len(orgs):
-            s += net_line(x + col_w, y + tile_h / 2, x + col_w + gap, y + tile_h / 2, t, 0.45)
-        if i + cols < len(orgs):
-            s += net_line(x + col_w / 2, y + tile_h, x + col_w / 2, y + tile_h + gap, t, 0.45)
-    for i, o in enumerate(orgs):
-        x, y = pos[i]
-        n_proj = len({p["repo"] for p in by_org[o]})
-        cnt = len(by_org[o])
-        sub = (f'{cnt} merged pull request{"s" if cnt != 1 else ""}' if n_proj == 1
-               else f'{cnt} merged in {n_proj} projects')
-        s += f'<rect x="{x:.1f}" y="{y}" width="{col_w:.1f}" height="{tile_h}" rx="8" fill="{t["bg"]}" stroke="{t["border"]}"/>\n'
-        s += f'<text x="{x+16:.1f}" y="{y+25}" font-size="14" font-weight="600" fill="{t["text"]}">{escape(org_name(o))}</text>\n'
-        s += f'<text x="{x+16:.1f}" y="{y+45}" font-size="12" fill="{t["muted"]}">{sub}</text>\n'
-        s += net_node(x + col_w - 16, y + 16, t, glow=True)
+def smooth_path(pts: list[tuple[float, float]], k: float, ylim: tuple[float, float]) -> str:
+    """Catmull-Rom curve through pts as an SVG path. k=0 is straight segments, k=1 is fully rounded."""
+    d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}"
+    for i in range(len(pts) - 1):
+        p0 = pts[i - 1] if i > 0 else pts[i]
+        p1, p2 = pts[i], pts[i + 1]
+        p3 = pts[i + 2] if i + 2 < len(pts) else pts[i + 1]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6 * k, clamp(p1[1] + (p2[1] - p0[1]) / 6 * k, *ylim))
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6 * k, clamp(p2[1] - (p3[1] - p1[1]) / 6 * k, *ylim))
+        d += f" C{c1[0]:.1f},{c1[1]:.1f} {c2[0]:.1f},{c2[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}"
+    return d
+
+
+# ---- stat cards
+
+def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dict) -> str:
+    """One row of four dashboard cards: merged, organizations, in review, shipped in a published release."""
+    orgs = sorted({p["owner"] for p in merged}, key=org_rank)
+    n_rel = sum(1 for p in merged if (shipped.get(f"{p['repo']}#{p['number']}") or {}).get("release"))
+    lead = ", ".join(org_name(o) for o in orgs[:3])
+    more = len(orgs) - 3
+    cards = [
+        ("MERGED PULL REQUESTS", str(len(merged)), "", "Into projects owned by others"),
+        ("ORGANIZATIONS", str(len(orgs)), "", f"{lead} and {more} more" if more > 0 else lead),
+        ("IN REVIEW", str(len(opened)), "", "Open and not yet merged"),
+        ("IN A PUBLISHED RELEASE", str(n_rel), f"of {len(merged)}", "Verified against release tags"),
+    ]
+    W, H, gap = 1200, 148, 20
+    cw = (W - gap * 3) / 4
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+         f'aria-label="{esc_attr("Open-source summary: " + "; ".join(f"{c[1]} {c[0].lower()}" for c in cards))}" font-family="{FONT}">\n')
+    s += f'<title>{escape("Open-source summary")}</title>\n<defs>{halo_def(t)}'
+    s += (f'<linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.9"/>'
+          f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient></defs>\n')
+    for i, (label, num, suffix, note) in enumerate(cards):
+        x = i * (cw + gap)
+        s += f'<rect x="{x + 0.5:.1f}" y="0.5" width="{cw - 1:.1f}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+        s += f'<rect x="{x + 24:.1f}" y="1" width="{cw * 0.34:.1f}" height="2" rx="1" fill="url(#ln)"/>\n'
+        s += (f'<text x="{x + 24:.1f}" y="40" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{label}</text>\n')
+        s += (f'<text x="{x + 24:.1f}" y="94" font-size="54" font-weight="700" letter-spacing="-1.5" fill="{t["text"]}">{num}'
+              + (f'<tspan dx="10" font-size="18" font-weight="400" letter-spacing="0" fill="{t["muted"]}">{suffix}</tspan>' if suffix else "")
+              + '</text>\n')
+        s += f'<text x="{x + 24:.1f}" y="124" font-size="14" fill="{t["muted"]}">{escape(note)}</text>\n'
     s += "</svg>\n"
     return s
 
 
-def timeline_svg(merged: list[dict], t: dict) -> str:
-    counts: dict[tuple[int, int], int] = defaultdict(int)
+# ---- merged by organization (horizontal bars)
+
+def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
+    """Minimal horizontal bar chart of merged pull requests by organization, in the stat-card style. No dots or nodes."""
+    counts: dict[str, int] = defaultdict(int)
     for p in merged:
-        d = local_dt(p["closed"])
-        counts[(d.year, d.month)] += 1
-    start = min(counts)
-    now = dt.datetime.now(TZ)
-    months, y, m = [], start[0], start[1]
-    while (y, m) <= (now.year, now.month):
-        months.append((y, m))
-        m += 1
-        if m == 13:
-            y, m = y + 1, 1
-    vals = [counts.get(k, 0) for k in months]
-    cum = [sum(vals[: i + 1]) for i in range(len(vals))]
-    W, H = 880, 262
-    cx0, cx1, base, ch = 48, W - 48, 186, 84
-    s = svg_open(W, H, "Pull requests merged per month: " + ", ".join(
-        f"{dt.date(y, m, 1):%b %Y} {v}" for (y, m), v in zip(months, vals)), t)
-    s += (f'<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t["bar_top"]}" stop-opacity="0.60"/>'
-          f'<stop offset="1" stop-color="{t["bar_bot"]}" stop-opacity="0.18"/></linearGradient>{halo_def(t)}</defs>\n')
-    s += panel(W, H, t)
-    s += f'<text x="24" y="34" font-size="11" font-weight="600" letter-spacing="2" fill="{t["accent"]}">OVER TIME</text>\n'
-    s += f'<text x="24" y="60" font-size="20" font-weight="700" fill="{t["text"]}">Merged pull requests per month</text>\n'
-    s += f'<text x="{W-24}" y="34" font-size="11" text-anchor="end" fill="{t["muted"]}">Projects owned by others only. Cumulative count under each month.</text>\n'
-    vmax = max(vals) or 1
-    slot = (cx1 - cx0) / len(months)
-    bw = min(44, slot * 0.34)
-    for gl in (0.5, 1.0):  # faint guides
-        gy = base - ch * gl
-        s += f'<line x1="{cx0-8}" y1="{gy:.1f}" x2="{cx1+8}" y2="{gy:.1f}" stroke="{t["dim"]}" stroke-dasharray="2 5"/>\n'
-    s += f'<line x1="{cx0-8}" y1="{base}" x2="{cx1+8}" y2="{base}" stroke="{t["border"]}"/>\n'
-    pts = []
-    for i, ((yy, mm), v) in enumerate(zip(months, vals)):
-        cx = cx0 + slot * (i + 0.5)
-        h = ch * v / vmax
-        pts.append((cx, base - h))
-        if v:
-            s += f'<rect x="{cx-bw/2:.1f}" y="{base-h:.1f}" width="{bw:.1f}" height="{h:.1f}" rx="3" fill="url(#bar)"/>\n'
-    path = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    s += (f'<polyline points="{path}" fill="none" stroke="{t["node"]}" stroke-width="{STROKE+0.4}" '
-          f'stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round"/>\n')
-    for i, ((yy, mm), v) in enumerate(zip(months, vals)):
-        cx, ny = pts[i]
-        last = i == len(months) - 1
-        s += net_node(cx, ny, t, r=NODE_R + 0.6, glow=last)
-        s += f'<text x="{cx:.1f}" y="{ny-13:.1f}" font-size="14" font-weight="700" text-anchor="middle" fill="{t["accent"] if v else t["muted"]}">{v}</text>\n'
-        label = f"{dt.date(yy, mm, 1):%b}" + (" (to date)" if last else "")
-        s += f'<text x="{cx:.1f}" y="{base+20}" font-size="12" text-anchor="middle" fill="{t["text"]}">{label}</text>\n'
-        s += f'<text x="{cx:.1f}" y="{base+42}" font-size="11" text-anchor="middle" fill="{t["muted"]}">{cum[i]} total</text>\n'
+        counts[p["owner"]] += 1
+    others = sorted([o for o in counts if o.lower() != "nvidia"], key=lambda o: (-counts[o], org_name(o).lower()))
+    rows: list[tuple[str, int]] = [(org_name(o), counts[o]) for o in counts if o.lower() == "nvidia"]
+    rows += [(org_name(o), counts[o]) for o in others]
+
+    W, row_h = 1200, 54
+    head, bot = 114, 14
+    H = head + row_h * len(rows) + bot
+    lx0, lx1 = 228.0, W - 80.0
+    vmax = max(c for _, c in rows) or 1
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
+         f'aria-label="{esc_attr("Merged pull requests by organization: " + "; ".join(f"{n} {c}" for n, c in rows))}" font-family="{FONT}">\n')
+    s += '<title>Merged pull requests by organization</title>\n'
+    s += (f'<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["bar_bot"]}"/>'
+          f'<stop offset="1" stop-color="{t["bar_top"]}"/></linearGradient>'
+          f'<linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.9"/>'
+          f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient></defs>\n')
+    s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += f'<rect x="24" y="1" width="97.9" height="2" rx="1" fill="url(#ln)"/>\n'
+    s += f'<text x="24" y="50" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">MERGED BY ORGANIZATION</text>\n'
+    if opened:
+        s += f'<text x="{W - 24}" y="50" font-size="14" text-anchor="end" fill="{t["muted"]}">{len(opened)} in review</text>\n'
+    s += f'<text x="24" y="86" font-size="22" font-weight="600" letter-spacing="-0.2" fill="{t["text"]}">Upstream pull requests merged</text>\n'
+    s += f'<line x1="24" y1="104" x2="{W - 24}" y2="104" stroke="{t["border"]}" stroke-opacity="0.8"/>\n'
+    for i, (name, c) in enumerate(rows):
+        cy = head + row_h * i + row_h / 2
+        bw = q((lx1 - lx0) * c / vmax)
+        s += (f'<text x="24" y="{cy + 6:.1f}" font-size="18" font-weight="500" fill="{t["text"]}">{escape(name)}</text>\n')
+        s += f'<rect x="{lx0}" y="{cy - 8:.1f}" width="{max(bw, 16):.1f}" height="16" rx="8" fill="url(#bar)"/>\n'
+        s += f'<text x="{lx0 + bw + 18:.1f}" y="{cy + 7:.1f}" font-size="19" font-weight="600" fill="{t["text"]}">{c}</text>\n'
     s += "</svg>\n"
     return s
 
 
-def card_svg(card, merged_date: str | None, t: dict) -> str:
+# ---- case-study cards
+
+CARD_LAYOUTS = ["chain", "fan", "cluster"]  # one distinct corner constellation per card
+
+
+def card_corner(slug: str, layout: str, t: dict) -> str:
+    rng = rng_for(f"card-{slug}")
+    nodes: list[tuple[float, float, float]] = []   # x, y, r
+    edges: list[tuple[int, int]] = []
+    if layout == "chain":
+        n = 5 + pick(rng, 2)
+        xs = [150 + (270 - 150) * i / (n - 1) + rr(rng, -5, 5) for i in range(n)]
+        for i, x in enumerate(xs):
+            nodes.append((q(x), q(rr(rng, 5, 21)), rr(rng, 1.8, 2.8)))
+            if i:
+                edges.append((i - 1, i))
+        nodes.append((q(nodes[2][0] + rr(rng, 6, 14)), q(rr(rng, 2, 5)), 1.7))
+        edges.append((2, len(nodes) - 1))
+    elif layout == "fan":
+        hub = (q(rr(rng, 232, 250)), q(rr(rng, 6, 10)), 3.0)
+        nodes.append(hub)
+        for i in range(4 + pick(rng, 2)):
+            ang = rr(rng, math.pi * 0.62, math.pi * 1.0) if i % 4 != 3 else rr(rng, 0.2, 0.7)
+            d = rr(rng, 22, 80)
+            nodes.append((q(clamp(hub[0] + math.cos(ang) * d, 120, 272)), q(clamp(hub[1] + abs(math.sin(ang)) * d * 0.35 + 2, 3, 25)), rr(rng, 1.7, 2.5)))
+            edges.append((0, i + 1))
+    else:  # cluster
+        cx, cy = rr(rng, 226, 246), rr(rng, 11, 15)
+        for i in range(5 + pick(rng, 2)):
+            a = rr(rng, 0, 2 * math.pi)
+            d = rr(rng, 6, 30)
+            nodes.append((q(clamp(cx + math.cos(a) * d * 1.5, 150, 272)), q(clamp(cy + math.sin(a) * d * 0.55, 3, 24)), rr(rng, 1.8, 2.8)))
+        for i in range(1, len(nodes)):
+            edges.append((i - 1, i))
+        edges.append((0, len(nodes) - 1))
+    out = ""
+    for a, b in edges:
+        out += (f'<line x1="{nodes[a][0]:.1f}" y1="{nodes[a][1]:.1f}" x2="{nodes[b][0]:.1f}" y2="{nodes[b][1]:.1f}" '
+                f'stroke="url(#cf)" stroke-width="{STROKE}" stroke-opacity="{rr(rng, 0.5, 0.8):.2f}" stroke-linecap="round"/>\n')
+    glow_i = max(range(len(nodes)), key=lambda i: nodes[i][0] + rr(rng, 0, 30))
+    for i, (x, y, r) in enumerate(nodes):
+        out += net_node(x, y, t, r=round(r, 1), glow=(i == glow_i), hr=round(rr(rng, 6.5, 9), 1))
+    return out
+
+
+def card_svg(card, merged_date: str | None, t: dict, idx: int = 0) -> str:
     repo, num, org, proj, title, body = card
     W, H = 280, 268
+    slug = f"{repo.split('/')[1].lower()}-{num}"
     s = svg_open(W, H, f"Case study: {org} {proj} pull request {num}. " + " ".join(title), t)
-    s += (f'<defs>{halo_def(t)}<linearGradient id="cf" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="276" y2="0">'
+    s += (f'<defs>{halo_def(t)}<linearGradient id="cf" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="276" y2="0">'
           f'<stop offset="0" stop-color="{t["node"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["node"]}" stop-opacity="1"/></linearGradient>'
           f'<clipPath id="c"><rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10"/></clipPath></defs>\n')
     s += panel(W, H, t, rx=10)
-    # node-network corner accent, fading toward the left
-    pts = [(166, 17), (192, 8), (216, 19), (240, 9), (262, 20)]
-    s += '<g clip-path="url(#c)">\n'
-    poly = " ".join(f"{x},{y}" for x, y in pts)
-    s += f'<polyline points="{poly}" fill="none" stroke="url(#cf)" stroke-width="{STROKE}" stroke-opacity="0.75" stroke-linejoin="round"/>\n'
-    s += f'<line x1="216" y1="19" x2="228" y2="2" stroke="url(#cf)" stroke-width="{STROKE}" stroke-opacity="0.6"/>\n'
-    for i, (x, y) in enumerate(pts[1:], 1):
-        s += net_node(x, y, t, r=NODE_R - 0.4 if i % 2 else NODE_R, glow=(i == 4))
-    s += net_node(228, 2, t, r=1.8)
-    s += "</g>\n"
+    s += '<g clip-path="url(#c)">\n' + card_corner(slug, CARD_LAYOUTS[idx % len(CARD_LAYOUTS)], t) + "</g>\n"
     s += f'<text x="20" y="42" font-size="10" font-weight="700" letter-spacing="0.9" fill="{t["accent"]}">{escape(org.upper())}  /  {escape(proj.upper())}</text>\n'
     s += f'<text x="{W-20}" y="42" font-size="11" font-weight="600" text-anchor="end" fill="{t["muted"]}">#{num}</text>\n'
     y = 70
@@ -332,59 +384,106 @@ def card_svg(card, merged_date: str | None, t: dict) -> str:
     return s
 
 
-# Divider layouts: main chain of nodes (the glow travels along it) plus short spurs.
-DIVIDERS = {
-    1: dict(chain=[(0, 24), (74, 16), (152, 27), (238, 14), (332, 26), (424, 18), (522, 29), (612, 15), (702, 25), (790, 17), (880, 26)],
-            spurs=[(3, 262, 5), (4, 354, 38), (6, 500, 39), (7, 640, 5), (8, 724, 37), (9, 812, 6)], dur=8),
-    2: dict(chain=[(0, 20), (88, 28), (170, 15), (262, 26), (356, 17), (446, 28), (540, 14), (634, 26), (722, 16), (806, 27), (880, 19)],
-            spurs=[(2, 192, 5), (3, 284, 38), (5, 468, 38), (6, 562, 5), (8, 744, 6), (9, 828, 38)], dur=10),
-}
+# ---- dividers
+
+# ---- section banners
+# A slim dark panel that echoes the main banner: spaced capitals, a thin rule and a seeded node network.
+BANNER_SPECS = [  # (file, index, title, descriptor)
+    ("open-source", "01", "OPEN SOURCE", "Upstream contributions"),
+    ("case-studies", "02", "CASE STUDIES", "Problem, fix and evidence"),
+    ("how-i-work", "03", "HOW I WORK", "Method"),
+    ("tech-stack", "04", "TECH STACK", "Languages and tools"),
+    ("clients", "05", "CLIENT WORK", "Remote and asynchronous"),
+    ("contact", "06", "CONTACT", "Contracts and collaboration"),
+]
+BANNER_BORDER = {"light": "#1a3a41", "dark": "#1d4048"}
 
 
-def divider_svg(t: dict, variant: int) -> str:
-    """Full-width node-network divider, fading at both edges, with one slow, soft glow travelling along it."""
-    d = DIVIDERS[variant]
-    chain, spurs, dur = d["chain"], d["spurs"], d["dur"]
-    W, H = 880, 44
-    path = "M" + " L".join(f"{x},{y}" for x, y in chain)
-    s = svg_open(W, H, "Divider", t).replace('role="img" aria-label="Divider"', 'role="presentation" aria-hidden="true"')
-    s += (f'<defs>{halo_def(t)}'
+def banner_svg(t: dict, tn: str, name: str, index: str, title: str, sub: str) -> str:
+    rng = rng_for(f"banner-{name}")
+    W, H = 1200, 96
+    node = "#63c6d3"
+    x0 = rr(rng, 560, 700)
+    cols, rows = 9 + pick(rng, 5), 3
+    pts: list[tuple[float, float]] = []
+    for c in range(cols):
+        for r in range(rows):
+            if rng.random() < 0.22:
+                continue
+            x = x0 + (W - 20 - x0) * (c + 0.5) / cols + rr(rng, -0.38, 0.38) * (W - x0) / cols
+            y = 14 + (H - 28) * (r + 0.5) / rows + rr(rng, -10, 10)
+            pts.append((q(clamp(x, x0, W - 12)), q(clamp(y, 10, H - 10))))
+    thr = rr(rng, 105, 135)
+    edges: set[tuple[int, int]] = set()
+    for i, (x, y) in enumerate(pts):
+        near = sorted(((math.hypot(x - a, y - b), j) for j, (a, b) in enumerate(pts) if j != i))[: 2 + pick(rng, 2)]
+        for d, j in near:
+            if d < thr:
+                edges.add((min(i, j), max(i, j)))
+    adj: dict[int, list[int]] = defaultdict(list)
+    for a, b in sorted(edges):
+        adj[a].append(b)
+        adj[b].append(a)
+    order = sorted(range(len(pts)), key=lambda i: pts[i][0])
+    cur = order[pick(rng, 3)]
+    chain = [cur]
+    while True:
+        nxt = [j for j in adj[cur] if pts[j][0] > pts[cur][0] + 8 and j not in chain]
+        if not nxt:
+            break
+        cur = nxt[pick(rng, len(nxt))]
+        chain.append(cur)
+    bright = {order[len(order) // 3 + pick(rng, len(order) // 3)] for _ in range(2 + pick(rng, 2))}
+    if len(chain) >= 3:
+        bright.add(chain[len(chain) // 2])
+    dur = round(rr(rng, 7.5, 12.5), 1)
+    begin = round(-rr(rng, 0, dur), 1)
+    rev = rng.random() < 0.4
+    cpts = [pts[i] for i in (chain[::-1] if rev else chain)]
+    gpath = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in cpts)
+    pad = 32  # transparent breathing room above the panel keeps the vertical rhythm even
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H + pad}" viewBox="0 {-pad} {W} {H + pad}" '
+         f'role="presentation" aria-hidden="true" font-family="{FONT}">\n')
+    s += (f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#050b0c"/>'
+          f'<stop offset="0.45" stop-color="#0a1d21"/><stop offset="1" stop-color="#061214"/></linearGradient>'
+          f'<radialGradient id="lg" cx="0.22" cy="0.5" r="0.5"><stop offset="0" stop-color="{node}" stop-opacity="0.16"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
           f'<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
-          f'<stop offset="0.16" stop-color="#fff" stop-opacity="1"/><stop offset="0.84" stop-color="#fff" stop-opacity="1"/>'
-          f'<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
-          f'<mask id="m"><rect width="{W}" height="{H}" fill="url(#fade)"/></mask>'
-          f'<radialGradient id="glow"><stop offset="0" stop-color="{t["node"]}" stop-opacity="0.85"/>'
-          f'<stop offset="0.4" stop-color="{t["node"]}" stop-opacity="0.28"/><stop offset="1" stop-color="{t["node"]}" stop-opacity="0"/></radialGradient></defs>\n')
-    s += '<g mask="url(#m)">\n'
-    s += f'<path d="{path}" fill="none" stroke="{t["node"]}" stroke-width="{STROKE}" stroke-opacity="0.42" stroke-linejoin="round"/>\n'
-    for idx, sx, sy in spurs:
-        cx, cy = chain[idx]
-        s += net_line(cx, cy, sx, sy, t, 0.32)
-    for x, y in chain[1:-1]:
-        s += net_node(x, y, t)
-    for _, sx, sy in spurs:
-        s += net_node(sx, sy, t, r=1.8)
-    # soft travelling glow: slow loop, low opacity, fades in and out so it never pops
-    s += (f'<circle r="10" fill="url(#glow)" opacity="0">'
-          f'<animateMotion dur="{dur}s" repeatCount="indefinite" path="{path}" calcMode="linear"/>'
-          f'<animate attributeName="opacity" values="0;0.7;0.7;0" keyTimes="0;0.15;0.85;1" dur="{dur}s" repeatCount="indefinite"/></circle>\n')
-    s += "</g>\n</svg>\n"
-    return s
-
-
-def section_svg(t: dict) -> str:
-    """Small accent placed above each section heading: a node-and-line that fades out to the right."""
-    W, H = 880, 16
-    s = svg_open(W, H, "Section accent", t).replace('role="img" aria-label="Section accent"', 'role="presentation" aria-hidden="true"')
-    s += (f'<defs>{halo_def(t)}<linearGradient id="sf" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0">'
-          f'<stop offset="0" stop-color="{t["node"]}" stop-opacity="1"/><stop offset="1" stop-color="{t["node"]}" stop-opacity="0"/></linearGradient></defs>\n')
-    pts = [(5, 9), (58, 5), (118, 11), (196, 6), (290, 10), (400, 7)]
-    poly = " ".join(f"{x},{y}" for x, y in pts)
-    s += f'<polyline points="{poly}" fill="none" stroke="url(#sf)" stroke-width="{STROKE}" stroke-opacity="0.8" stroke-linejoin="round"/>\n'
-    s += net_node(*pts[0], t, r=NODE_R + 0.4, glow=True)
-    for x, y in pts[1:4]:
-        s += net_node(x, y, t, r=1.9)
-    s += "</svg>\n"
+          f'<stop offset="{(x0 - 70) / W:.3f}" stop-color="#fff" stop-opacity="0"/><stop offset="{(x0 + 130) / W:.3f}" stop-color="#fff" stop-opacity="1"/>'
+          f'<stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="m"><rect width="{W}" height="{H}" fill="url(#fade)"/></mask>'
+          f'<linearGradient id="rule" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{node}" stop-opacity="0.55"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></linearGradient>'
+          f'<linearGradient id="top" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{node}" stop-opacity="0"/>'
+          f'<stop offset="0.3" stop-color="{node}" stop-opacity="0.35"/><stop offset="1" stop-color="{node}" stop-opacity="0"/></linearGradient>'
+          f'<radialGradient id="halo"><stop offset="0" stop-color="{node}" stop-opacity="0.5"/><stop offset="0.45" stop-color="{node}" stop-opacity="0.16"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
+          f'<radialGradient id="glow"><stop offset="0" stop-color="{node}" stop-opacity="0.9"/><stop offset="0.4" stop-color="{node}" stop-opacity="0.3"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
+          f'<clipPath id="c"><rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14"/></clipPath></defs>\n')
+    s += f'<g clip-path="url(#c)">\n<rect width="{W}" height="{H}" fill="url(#bg)"/>\n<rect width="{W}" height="{H}" fill="url(#lg)"/>\n'
+    s += f'<rect x="0" y="0" width="{W}" height="1" fill="url(#top)"/>\n<g mask="url(#m)">\n'
+    for a, b in sorted(edges):
+        s += (f'<line x1="{pts[a][0]:.1f}" y1="{pts[a][1]:.1f}" x2="{pts[b][0]:.1f}" y2="{pts[b][1]:.1f}" stroke="{node}" '
+              f'stroke-width="1" stroke-opacity="{round(rr(rng, 0.22, 0.42), 2)}"/>\n')
+    for i, (x, y) in enumerate(pts):
+        if i in bright:
+            s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{round(rr(rng, 9, 13), 1)}" fill="url(#halo)"/>\n'
+            s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{round(rr(rng, 2.8, 3.6), 1)}" fill="{node}"/>\n'
+        else:
+            s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{round(rr(rng, 1.5, 2.5), 1)}" fill="{node}" fill-opacity="{round(rr(rng, 0.55, 0.85), 2)}"/>\n'
+    if len(cpts) >= 2:
+        s += (f'<circle r="{round(rr(rng, 9, 12), 1)}" fill="url(#glow)" opacity="0">'
+              f'<animateMotion dur="{dur}s" begin="{begin}s" repeatCount="indefinite" path="{gpath}" calcMode="linear"/>'
+              f'<animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.15;0.85;1" dur="{dur}s" begin="{begin}s" repeatCount="indefinite"/></circle>\n')
+    s += '</g>\n'
+    nlen = len(title) * 23.5
+    s += f'<text x="34" y="52" font-size="15" font-weight="500" letter-spacing="2" fill="{node}" fill-opacity="0.9">{index}</text>\n'
+    s += f'<line x1="72" y1="32" x2="72" y2="68" stroke="{node}" stroke-opacity="0.35"/>\n'
+    s += (f'<text x="94" y="50" font-size="25" font-weight="500" letter-spacing="7" fill="#e8f1f3" '
+          f'textLength="{nlen:.0f}" lengthAdjust="spacing">{escape(title)}</text>\n')
+    s += f'<text x="95" y="74" font-size="14.5" font-weight="300" letter-spacing="1.5" fill="#8fa8ae">{escape(sub)}</text>\n'
+    s += f'<line x1="{94 + nlen + 20:.0f}" y1="41" x2="{min(x0 - 10, 94 + nlen + 220):.0f}" y2="41" stroke="url(#rule)" stroke-width="1"/>\n'
+    s += f'</g>\n<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{BANNER_BORDER[tn]}"/>\n</svg>\n'
     return s
 
 
@@ -579,21 +678,20 @@ def main() -> None:
     wmap = writeup_map()
     mgroups, ogroups = group_by_project(merged), group_by_project(opened)
 
+    shipped = shipped_in(merged)
     for tn, t in THEMES.items():
-        write_if_changed(ASSETS / f"org-strip-{tn}.svg", org_strip_svg(merged, opened, t))
-        write_if_changed(ASSETS / f"timeline-{tn}.svg", timeline_svg(merged, t))
-        write_if_changed(ASSETS / f"net-1-{tn}.svg", divider_svg(t, 1))
-        write_if_changed(ASSETS / f"net-2-{tn}.svg", divider_svg(t, 2))
-        write_if_changed(ASSETS / f"section-{tn}.svg", section_svg(t))
-        for card in CARDS:
+        write_if_changed(ASSETS / f"stats-{tn}.svg", stat_cards_svg(merged, opened, shipped, t))
+        write_if_changed(ASSETS / f"merged-by-org-{tn}.svg", org_bars_svg(merged, opened, t))
+        for bname, bidx, btitle, bsub in BANNER_SPECS:
+            write_if_changed(ASSETS / f"banner-{bname}-{tn}.svg", banner_svg(t, tn, bname, bidx, btitle, bsub))
+        for ci, card in enumerate(CARDS):
             hit = next((p for p in merged if p["repo"].lower() == card[0].lower() and p["number"] == card[1]), None)
             date = f"Merged {local_dt(hit['closed']):%b} {local_dt(hit['closed']).day}, {local_dt(hit['closed']).year}" if hit else None
             slug = f"{card[0].split('/')[1].lower()}-{card[1]}"
-            write_if_changed(ASSETS / f"card-{slug}-{tn}.svg", card_svg(card, date, t))
+            write_if_changed(ASSETS / f"card-{slug}-{tn}.svg", card_svg(card, date, t, ci))
 
     text = README.read_text()
     text = replace_block(text, "in-review-line", in_review_line(ogroups))
-    shipped = shipped_in(merged)
     text = replace_block(text, "merged-table", table(mgroups, wmap, shipped))
     text = replace_block(text, "review-table", table(ogroups, wmap))
     text = replace_block(text, "stack", stack_table(merged))

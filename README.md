@@ -11,30 +11,25 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 [Contact](https://we-are-resilience.com/contact) · [we-are-resilience.com](https://we-are-resilience.com) · [Open-source record](https://we-are-resilience.com/open-source) · [LinkedIn](https://www.linkedin.com/in/david-billiot-b4a811443/)
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/net-1-dark.svg">
-  <img src="assets/net-1-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="Open-source summary: merged pull requests, organizations, in review and shipped in a published release" width="100%">
 </picture></p>
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/org-strip-dark.svg">
-  <img src="assets/org-strip-light.svg" alt="Pull requests merged into projects owned by others, by organization" width="100%">
-</picture></p>
-
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" alt="Pull requests merged per month" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merged-by-org-dark.svg">
+  <img src="assets/merged-by-org-light.svg" alt="Merged pull requests by organization" width="100%">
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
 **In review now:** 7 open pull requests in cuda-quantum and cudf (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
-  <img src="assets/section-light.svg" alt="" width="100%">
-</picture>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-open-source-dark.svg">
+  <img src="assets/banner-open-source-light.svg" alt="" width="100%">
+</picture></p>
 
-## Open source
+## Pull requests merged and in review
 
 Full track record: [we-are-resilience.com/open-source](https://we-are-resilience.com/open-source)
 
@@ -78,47 +73,47 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
-  <img src="assets/section-light.svg" alt="" width="100%">
-</picture>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-case-studies-dark.svg">
+  <img src="assets/banner-case-studies-light.svg" alt="" width="100%">
+</picture></p>
 
-## Selected case studies
+## Selected write-ups
 
-<p align="center">
+<p>
 <a href="writeups/cudaq-pulse-152.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-cudaq-pulse-152-dark.svg">
-  <img src="assets/card-cudaq-pulse-152-light.svg" alt="Case study: Known-value tests for calibration helpers in NVIDIA cudaq-pulse" width="32.5%">
+  <img src="assets/card-cudaq-pulse-152-light.svg" alt="Case study: Known-value tests for calibration helpers in NVIDIA cudaq-pulse" width="32.8%">
 </picture></a>
 <a href="writeups/lodestar-10383.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-lodestar-10383-dark.svg">
-  <img src="assets/card-lodestar-10383-light.svg" alt="Case study: Pre-genesis attester duties in ChainSafe Lodestar" width="32.5%">
+  <img src="assets/card-lodestar-10383-light.svg" alt="Case study: Pre-genesis attester duties in ChainSafe Lodestar" width="32.8%">
 </picture></a>
 <a href="writeups/nemo-agent-toolkit-2519.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-nemo-agent-toolkit-2519-dark.svg">
-  <img src="assets/card-nemo-agent-toolkit-2519-light.svg" alt="Case study: ReAct agent on truncated output in NVIDIA NeMo Agent Toolkit" width="32.5%">
+  <img src="assets/card-nemo-agent-toolkit-2519-light.svg" alt="Case study: ReAct agent on truncated output in NVIDIA NeMo Agent Toolkit" width="32.8%">
 </picture></a>
 </p>
 
 Each write-up covers the problem, the fix, how it was tested and what the maintainers said.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
-  <img src="assets/section-light.svg" alt="" width="100%">
-</picture>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-how-i-work-dark.svg">
+  <img src="assets/banner-how-i-work-light.svg" alt="" width="100%">
+</picture></p>
 
-## How I work
+## Tests, scope and evidence
 
 - **Every change ships with tests.** For a bug fix, the new test fails on the old code and passes on the fix. When a change adds tests, I break each covered branch in turn and confirm the test catches it, and I put that evidence in the pull request.
 - **Small, scoped changes.** One issue, one pull request, matching the project's own conventions, contributing guide and review process.
 - **Clear evidence in every PR.** The description says what was wrong, what changed and exactly how it was tested, so a maintainer can review it quickly.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
-  <img src="assets/section-light.svg" alt="" width="100%">
-</picture>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-tech-stack-dark.svg">
+  <img src="assets/banner-tech-stack-light.svg" alt="" width="100%">
+</picture></p>
 
-## Tech stack
+## Languages and tools in merged work
 
 <!-- AUTO:stack:start -->
 | Area | Technologies and where they show up |
@@ -130,8 +125,8 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 <!-- AUTO:stack:end -->
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/net-2-dark.svg">
-  <img src="assets/net-2-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-clients-dark.svg">
+  <img src="assets/banner-clients-light.svg" alt="" width="100%">
 </picture></p>
 
 ## What I build for clients
@@ -140,11 +135,11 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 - **AI agents and automation:** agents for support, bookings and other repeated operational work, built on commercial models and the Model Context Protocol.
 - **Security reviews:** reviews of sites, software and agents already live; testing starts only after the scope is signed.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-dark.svg">
-  <img src="assets/section-light.svg" alt="" width="100%">
-</picture>
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-contact-dark.svg">
+  <img src="assets/banner-contact-light.svg" alt="" width="100%">
+</picture></p>
 
-## Contact
+## Get in touch
 
 If you have a remote contract or a project to collaborate on, I would be glad to hear from you through the [contact form](https://we-are-resilience.com/contact).
