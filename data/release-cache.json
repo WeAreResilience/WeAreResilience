@@ -71,6 +71,10 @@
       "url": "https://github.com/NVIDIA/cudf/releases/tag/v26.12.00"
     }
   },
+  "NVIDIA/cudf#25635": {
+    "sha": "b6b563a5f66423706cdc27ca089386a11ec94ac1",
+    "release": null
+  },
   "NVIDIA/gpu-operator#3076": {
     "sha": "5747f8e836df2ca3ee0e528097969ddf6b4df1f3",
     "release": null

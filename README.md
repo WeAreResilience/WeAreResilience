@@ -21,7 +21,7 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 7 open pull requests in cuda-quantum and cudf (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 6 open pull requests in cuda-quantum (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -39,7 +39,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 | Organization | Project | Pull requests | Shipped in |
 | --- | --- | --- | --- |
 | NVIDIA | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) |  |
-| NVIDIA | [cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) | [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
+| NVIDIA | [cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) | [#24990](https://github.com/NVIDIA/cudf/pull/24990): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) · [#24992](https://github.com/NVIDIA/cudf/pull/24992): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
 | NVIDIA | [gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |  |
 | NVIDIA | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) | [v1.10.0](https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0) |
 | NVIDIA | [nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070): [v0.22.0](https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0) |
@@ -63,7 +63,6 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 | Organization | Project | Pull requests |
 | --- | --- | --- |
 | NVIDIA | [cuda-quantum](https://github.com/NVIDIA/cuda-quantum) | [#6062](https://github.com/NVIDIA/cuda-quantum/pull/6062) |
-| NVIDIA | [cudf](https://github.com/NVIDIA/cudf) | [#25635](https://github.com/NVIDIA/cudf/pull/25635) |
 | Anthropic | [claude-code-action](https://github.com/anthropics/claude-code-action) | [#1902](https://github.com/anthropics/claude-code-action/pull/1902) |
 | Meta | [stylex](https://github.com/meta/stylex) | [#1950](https://github.com/meta/stylex/pull/1950) |
 | Microsoft | [mcp](https://github.com/microsoft/mcp) | [#3936](https://github.com/microsoft/mcp/pull/3936) |
