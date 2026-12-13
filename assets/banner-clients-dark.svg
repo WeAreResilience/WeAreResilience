@@ -3,6 +3,31 @@
 <g clip-path="url(#c)">
 <rect width="1200" height="96" fill="url(#bg)"/>
 <rect width="1200" height="96" fill="url(#lg)"/>
+<polygon points="0.0,0.0 224.0,0.0 0.0,38.7" fill="#63c6d3" fill-opacity="0.008" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="224.0,0.0 201.3,39.5 0.0,38.7" fill="#63c6d3" fill-opacity="0.019" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="224.0,0.0 347.5,0.0 201.3,39.5" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="347.5,0.0 435.0,43.2 201.3,39.5" fill="#63c6d3" fill-opacity="0.015" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="347.5,0.0 580.3,0.0 435.0,43.2" fill="#ffffff" fill-opacity="0.023" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="580.3,0.0 631.3,52.5 435.0,43.2" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="580.3,0.0 848.5,0.0 819.8,52.2" fill="#63c6d3" fill-opacity="0.043" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="580.3,0.0 819.8,52.2 631.3,52.5" fill="#ffffff" fill-opacity="0.026" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="848.5,0.0 1051.8,0.0 950.2,50.1" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="848.5,0.0 950.2,50.1 819.8,52.2" fill="#ffffff" fill-opacity="0.020" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1051.8,0.0 1200.0,0.0 1200.0,54.6" fill="#63c6d3" fill-opacity="0.017" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1051.8,0.0 1200.0,54.6 950.2,50.1" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,38.7 201.3,39.5 243.9,96.0" fill="#63c6d3" fill-opacity="0.016" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,38.7 243.9,96.0 0.0,96.0" fill="#ffffff" fill-opacity="0.021" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="201.3,39.5 435.0,43.2 243.9,96.0" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="435.0,43.2 358.5,96.0 243.9,96.0" fill="#ffffff" fill-opacity="0.017" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="435.0,43.2 631.3,52.5 624.9,96.0" fill="#ffffff" fill-opacity="0.006" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="435.0,43.2 624.9,96.0 358.5,96.0" fill="#63c6d3" fill-opacity="0.036" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="631.3,52.5 819.8,52.2 756.0,96.0" fill="#ffffff" fill-opacity="0.034" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="631.3,52.5 756.0,96.0 624.9,96.0" fill="#63c6d3" fill-opacity="0.031" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="819.8,52.2 950.2,50.1 756.0,96.0" fill="#ffffff" fill-opacity="0.032" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="950.2,50.1 951.2,96.0 756.0,96.0" fill="#ffffff" fill-opacity="0.007" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="950.2,50.1 1200.0,54.6 951.2,96.0" fill="#ffffff" fill-opacity="0.022" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,54.6 1200.0,96.0 951.2,96.0" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="gxv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="96.0" fill="url(#gxv)"/>
 <rect x="0" y="0" width="1200" height="1" fill="url(#top)"/>
 <g mask="url(#m)">
 <line x1="685.0" y1="27.5" x2="721.5" y2="34.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.39"/>
@@ -60,4 +85,5 @@
 <line x1="372" y1="41" x2="572" y2="41" stroke="url(#rule)" stroke-width="1"/>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="95" rx="14" fill="none" stroke="#1d4048"/>
+<linearGradient id="gxs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="96.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="94.8" rx="14" fill="none" stroke="url(#gxs)" stroke-width="1.2"/>
 </svg>

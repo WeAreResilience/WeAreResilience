@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: agent-of-empires pull request #4477</title>
+<desc id="d">agent-of-empires agent-of-empires, pull request 4477. Long notice timeouts made notices vanish. Shipped in v1.20.0.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.50"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 190.9,0.0 227.3,48.0" fill="#63c6d3" fill-opacity="0.022" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 227.3,48.0 0.0,37.1" fill="#ffffff" fill-opacity="0.023" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="190.9,0.0 404.9,0.0 227.3,48.0" fill="#ffffff" fill-opacity="0.029" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="404.9,0.0 448.2,38.3 227.3,48.0" fill="#63c6d3" fill-opacity="0.043" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="404.9,0.0 597.0,0.0 605.3,44.7" fill="#63c6d3" fill-opacity="0.025" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="404.9,0.0 605.3,44.7 448.2,38.3" fill="#63c6d3" fill-opacity="0.034" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="597.0,0.0 797.3,0.0 605.3,44.7" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="797.3,0.0 804.3,34.9 605.3,44.7" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="797.3,0.0 1051.5,0.0 804.3,34.9" fill="#63c6d3" fill-opacity="0.030" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1051.5,0.0 993.5,31.6 804.3,34.9" fill="#63c6d3" fill-opacity="0.043" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1051.5,0.0 1200.0,0.0 993.5,31.6" fill="#63c6d3" fill-opacity="0.041" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,0.0 1200.0,32.3 993.5,31.6" fill="#63c6d3" fill-opacity="0.018" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,37.1 227.3,48.0 0.0,84.0" fill="#63c6d3" fill-opacity="0.018" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="227.3,48.0 213.3,84.0 0.0,84.0" fill="#63c6d3" fill-opacity="0.047" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="227.3,48.0 448.2,38.3 393.3,84.0" fill="#63c6d3" fill-opacity="0.014" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="227.3,48.0 393.3,84.0 213.3,84.0" fill="#63c6d3" fill-opacity="0.016" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="448.2,38.3 605.3,44.7 393.3,84.0" fill="#63c6d3" fill-opacity="0.013" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="605.3,44.7 574.4,84.0 393.3,84.0" fill="#63c6d3" fill-opacity="0.005" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="605.3,44.7 804.3,34.9 574.4,84.0" fill="#63c6d3" fill-opacity="0.037" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="804.3,34.9 753.5,84.0 574.4,84.0" fill="#63c6d3" fill-opacity="0.034" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="804.3,34.9 993.5,31.6 1017.8,84.0" fill="#63c6d3" fill-opacity="0.012" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="804.3,34.9 1017.8,84.0 753.5,84.0" fill="#63c6d3" fill-opacity="0.029" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="993.5,31.6 1200.0,32.3 1017.8,84.0" fill="#63c6d3" fill-opacity="0.028" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,32.3 1200.0,84.0 1017.8,84.0" fill="#ffffff" fill-opacity="0.017" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">AGENT-OF-EMPIRES</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">agent-of-empires</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">Long notice timeouts made notices vanish.</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #4477</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">SHIPPED IN</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#63c6d3">v1.20.0</text>
+<line x1="1046.5" y1="16.5" x2="1053.0" y2="13.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.33" stroke-linecap="round"/>
+<line x1="1053.0" y1="13.5" x2="1096.5" y2="12.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.43" stroke-linecap="round"/>
+<line x1="1096.5" y1="12.5" x2="1119.5" y2="32.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.39" stroke-linecap="round"/>
+<line x1="1119.5" y1="32.5" x2="1134.0" y2="16.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.34" stroke-linecap="round"/>
+<line x1="1134.0" y1="16.5" x2="1153.0" y2="17.0" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.41" stroke-linecap="round"/>
+<line x1="1153.0" y1="17.0" x2="1157.0" y2="27.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.36" stroke-linecap="round"/>
+<line x1="1157.0" y1="27.5" x2="1046.5" y2="16.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<line x1="1153.0" y1="17.0" x2="1134.0" y2="16.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<circle cx="1046.5" cy="16.5" r="2.2" fill="#63c6d3"/>
+<circle cx="1053.0" cy="13.5" r="1.8" fill="#63c6d3"/>
+<circle cx="1096.5" cy="12.5" r="2.2" fill="#63c6d3"/>
+<circle cx="1119.5" cy="32.5" r="2.5" fill="#63c6d3"/>
+<circle cx="1134.0" cy="16.5" r="7.4" fill="url(#rh)"/><circle cx="1134.0" cy="16.5" r="3.1" fill="#63c6d3"/>
+<circle cx="1153.0" cy="17.0" r="1.7" fill="#63c6d3"/>
+<circle cx="1157.0" cy="27.5" r="2.3" fill="#63c6d3"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#63c6d3">Case study  →</text>
+</svg>

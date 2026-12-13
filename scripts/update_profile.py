@@ -48,30 +48,6 @@ ORG_NAMES = {
 HOME_ORDER = ["nvidia", "anthropics", "meta", "microsoft", "awslabs", "cloudflare"]
 
 # Case-study cards: (repo, pull number, org label, project label, title lines, body lines)
-CARDS = [
-    ("NVIDIA/cudaq-pulse", 152, "NVIDIA", "cudaq-pulse",
-     ["Known-value tests for", "calibration helpers"],
-     ["Rabi, Ramsey and survival helpers",
-      "checked against known values.",
-      "One test file, +26 lines.",
-      "Each covered branch was broken",
-      "in turn; every break failed a test."]),
-    ("ChainSafe/lodestar", 10383, "ChainSafe", "lodestar",
-     ["Pre-genesis attester duties", "for an Ethereum client"],
-     ["Validators got a 400 on startup",
-      "before genesis. The guard now",
-      "clamps to the genesis epoch.",
-      "6 of 12 new cases fail without",
-      "the fix. Shipped in v2.0.0."]),
-    ("NVIDIA/NeMo-Agent-Toolkit", 2519, "NVIDIA", "NeMo Agent Toolkit",
-     ["ReAct agent stops on", "truncated model output"],
-     ["A reply cut off at max_tokens was",
-      "parsed as complete. The agent now",
-      "raises a clear error instead.",
-      "Two regression tests fail before",
-      "the fix and pass after it."]),
-]
-
 # Tech stack rows. Languages are derived from each merged repo's primary language (GitHub API).
 STACK_STATIC = [
     ("AI, GPU and quantum", "CUDA-Q Pulse, NeMo Agent Toolkit, cuDF, GPU Operator, Model Context Protocol (MCP)"),
@@ -258,6 +234,7 @@ def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dic
     for i, (label, num, suffix, note) in enumerate(cards):
         x = i * (cw + gap)
         s += f'<rect x="{x + 0.5:.1f}" y="0.5" width="{cw - 1:.1f}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+        s += glass_fill(f"gs{i}", x, 0, cw, H, 12, t, f"stat-{i}")
         s += f'<rect x="{x + 24:.1f}" y="1" width="{cw * 0.34:.1f}" height="2" rx="1" fill="url(#ln)"/>\n'
         s += (f'<text x="{x + 24:.1f}" y="40" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{label}</text>\n')
         s += (f'<text x="{x + 24:.1f}" y="94" font-size="54" font-weight="700" letter-spacing="-1.5" fill="{t["text"]}">{num}'
@@ -292,6 +269,7 @@ def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
           f'<linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.9"/>'
           f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient></defs>\n')
     s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gb", 0, 0, W, H, 12, t, "bars")
     s += f'<rect x="24" y="1" width="97.9" height="2" rx="1" fill="url(#ln)"/>\n'
     s += f'<text x="24" y="50" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">MERGED BY ORGANIZATION</text>\n'
     if opened:
@@ -308,78 +286,170 @@ def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
     return s
 
 
-# ---- case-study cards
+# ---- obsidian glass finish
+# Shared finish for every panel: faint crystal facets, a soft inner vignette and a hairline specular edge.
+# Seeded per panel, so each one has its own facet pattern and the output never changes between runs.
 
-CARD_LAYOUTS = ["chain", "fan", "cluster"]  # one distinct corner constellation per card
+def is_dark(t: dict) -> bool:
+    return t["panel"] == "#060c0d"
 
 
-def card_corner(slug: str, layout: str, t: dict) -> str:
-    rng = rng_for(f"card-{slug}")
-    nodes: list[tuple[float, float, float]] = []   # x, y, r
-    edges: list[tuple[int, int]] = []
-    if layout == "chain":
-        n = 5 + pick(rng, 2)
-        xs = [150 + (270 - 150) * i / (n - 1) + rr(rng, -5, 5) for i in range(n)]
-        for i, x in enumerate(xs):
-            nodes.append((q(x), q(rr(rng, 5, 21)), rr(rng, 1.8, 2.8)))
-            if i:
-                edges.append((i - 1, i))
-        nodes.append((q(nodes[2][0] + rr(rng, 6, 14)), q(rr(rng, 2, 5)), 1.7))
-        edges.append((2, len(nodes) - 1))
-    elif layout == "fan":
-        hub = (q(rr(rng, 232, 250)), q(rr(rng, 6, 10)), 3.0)
-        nodes.append(hub)
-        for i in range(4 + pick(rng, 2)):
-            ang = rr(rng, math.pi * 0.62, math.pi * 1.0) if i % 4 != 3 else rr(rng, 0.2, 0.7)
-            d = rr(rng, 22, 80)
-            nodes.append((q(clamp(hub[0] + math.cos(ang) * d, 120, 272)), q(clamp(hub[1] + abs(math.sin(ang)) * d * 0.35 + 2, 3, 25)), rr(rng, 1.7, 2.5)))
-            edges.append((0, i + 1))
-    else:  # cluster
-        cx, cy = rr(rng, 226, 246), rr(rng, 11, 15)
-        for i in range(5 + pick(rng, 2)):
-            a = rr(rng, 0, 2 * math.pi)
-            d = rr(rng, 6, 30)
-            nodes.append((q(clamp(cx + math.cos(a) * d * 1.5, 150, 272)), q(clamp(cy + math.sin(a) * d * 0.55, 3, 24)), rr(rng, 1.8, 2.8)))
-        for i in range(1, len(nodes)):
-            edges.append((i - 1, i))
-        edges.append((0, len(nodes) - 1))
+def glass_fill(pid: str, x: float, y: float, w: float, h: float, rx: float, t: dict, seed: str,
+               edge: bool = True, clip: bool = True) -> str:
+    rng = rng_for(f"glass-{seed}")
+    dark = is_dark(t)
+    cols, rows = max(3, int(w / 190)), max(2, int(h / 70))
+    gx = [[x + w * i / cols + (rr(rng, -0.28, 0.28) * w / cols if 0 < i < cols else 0) for i in range(cols + 1)] for _ in range(rows + 1)]
+    gy = [[y + h * j / rows + (rr(rng, -0.28, 0.28) * h / rows if 0 < j < rows else 0) for _ in range(cols + 1)] for j in range(rows + 1)]
+    tints = [("#ffffff", 0.035), ("#63c6d3", 0.05)] if dark else [("#0a7f90", 0.05), ("#17262b", 0.03)]
+    s = ""
+    if clip:
+        s += f'<clipPath id="{pid}c"><rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}"/></clipPath><g clip-path="url(#{pid}c)">\n'
+    for j in range(rows):
+        for i in range(cols):
+            a, b = (gx[j][i], gy[j][i]), (gx[j][i + 1], gy[j][i + 1])
+            c, d = (gx[j + 1][i + 1], gy[j + 1][i + 1]), (gx[j + 1][i], gy[j + 1][i])
+            tris = [(a, b, c), (a, c, d)] if rng.random() < 0.5 else [(a, b, d), (b, c, d)]
+            for tri in tris:
+                col, mx = tints[pick(rng, 2)]
+                pts = " ".join(f"{px:.1f},{py:.1f}" for px, py in tri)
+                s += (f'<polygon points="{pts}" fill="{col}" fill-opacity="{rr(rng, 0.004, mx):.3f}" '
+                      f'stroke="{col}" stroke-opacity="{0.05 if dark else 0.07}" stroke-width="0.6"/>\n')
+    vig = "#000000" if dark else "#0a3a42"
+    s += (f'<radialGradient id="{pid}v" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="{vig}" stop-opacity="0"/>'
+          f'<stop offset="1" stop-color="{vig}" stop-opacity="{0.38 if dark else 0.07}"/></radialGradient>'
+          f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="url(#{pid}v)"/>\n')
+    if clip:
+        s += "</g>\n"
+    if edge:
+        s += glass_edge(pid, x, y, w, h, rx, t)
+    return s
+
+
+def glass_edge(pid: str, x: float, y: float, w: float, h: float, rx: float, t: dict) -> str:
+    dark = is_dark(t)
+    col = "#ffffff" if dark else t["accent2"]
+    return (f'<linearGradient id="{pid}s" gradientUnits="userSpaceOnUse" x1="{x:.1f}" y1="{y:.1f}" x2="{x + w * 0.7:.1f}" y2="{y + h:.1f}">'
+            f'<stop offset="0" stop-color="{col}" stop-opacity="{0.45 if dark else 0.6}"/>'
+            f'<stop offset="0.35" stop-color="{col}" stop-opacity="{0.10 if dark else 0.18}"/>'
+            f'<stop offset="1" stop-color="{col}" stop-opacity="0"/></linearGradient>'
+            f'<rect x="{x + 0.6:.1f}" y="{y + 0.6:.1f}" width="{w - 1.2:.1f}" height="{h - 1.2:.1f}" rx="{rx}" fill="none" '
+            f'stroke="url(#{pid}s)" stroke-width="1.2"/>\n')
+
+
+def svg_head(w: int, h: int, title: str, desc: str, t: dict, vb_h: int | None = None) -> str:
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{vb_h or h}" viewBox="0 0 {w} {vb_h or h}" role="img" '
+            f'aria-labelledby="t d" font-family="{FONT}">\n<title id="t">{escape(title)}</title>\n<desc id="d">{escape(desc)}</desc>\n')
+
+
+# ---- write-up index: one linked obsidian row per write-up
+
+# (repo, PR, write-up file, organisation, project, one-line problem). Release status comes from live data.
+WRITEUP_INDEX = [
+    ("NVIDIA/cudaq-pulse", 152, "cudaq-pulse-152", "NVIDIA", "cudaq-pulse", "Calibration helpers had no known-value tests."),
+    ("NVIDIA/NeMo-Agent-Toolkit", 2428, "nemo-agent-toolkit-2428", "NVIDIA", "NeMo Agent Toolkit", "Model errors did not name the rejected model."),
+    ("NVIDIA/NeMo-Agent-Toolkit", 2519, "nemo-agent-toolkit-2519", "NVIDIA", "NeMo Agent Toolkit", "Truncated model output was parsed as complete."),
+    ("anthropics/buffa", 713, "buffa-713", "Anthropic", "buffa", "Documentation gaps and an unclear error message."),
+    ("meta/astryx", 7528, "astryx-7528", "Meta", "astryx", "Long content overflowed its grid cell."),
+    ("awslabs/ferret-scan", 760, "ferret-scan-760", "AWS Labs", "ferret-scan", "Unquoted URL secrets captured the wrong value."),
+    ("agent-of-empires/agent-of-empires", 4477, "agent-of-empires-4477", "agent-of-empires", "agent-of-empires", "Long notice timeouts made notices vanish."),
+    ("ChainSafe/lodestar", 10383, "lodestar-10383", "ChainSafe", "lodestar", "Attester duties returned 400 before genesis."),
+    ("paradigmxyz/reth", 27899, "reth-27899", "Paradigm", "reth", "A JWT secret was loaded with the auth server off."),
+]
+
+
+def row_motif(slug: str, x0: float, y0: float, w: float, h: float, t: dict) -> str:
+    """A small seeded constellation for a row corner. Each row gets a different count, spread and highlight."""
+    rng = rng_for(f"rowmotif-{slug}")
+    n = 4 + pick(rng, 4)
+    pts = sorted([(q(x0 + rr(rng, 0, w)), q(y0 + rr(rng, 0, h))) for _ in range(n)])
     out = ""
-    for a, b in edges:
-        out += (f'<line x1="{nodes[a][0]:.1f}" y1="{nodes[a][1]:.1f}" x2="{nodes[b][0]:.1f}" y2="{nodes[b][1]:.1f}" '
-                f'stroke="url(#cf)" stroke-width="{STROKE}" stroke-opacity="{rr(rng, 0.5, 0.8):.2f}" stroke-linecap="round"/>\n')
-    glow_i = max(range(len(nodes)), key=lambda i: nodes[i][0] + rr(rng, 0, 30))
-    for i, (x, y, r) in enumerate(nodes):
-        out += net_node(x, y, t, r=round(r, 1), glow=(i == glow_i), hr=round(rr(rng, 6.5, 9), 1))
+    for i in range(n - 1):
+        out += net_line(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1], t, round(rr(rng, 0.3, 0.5), 2))
+    for _ in range(pick(rng, 3)):
+        a, b = pick(rng, n), pick(rng, n)
+        if a != b:
+            out += net_line(pts[a][0], pts[a][1], pts[b][0], pts[b][1], t, 0.22)
+    bright = pick(rng, n)
+    for i, (px, py) in enumerate(pts):
+        out += net_node(px, py, t, r=round(rr(rng, 1.6, 2.6) + (0.9 if i == bright else 0), 1), glow=(i == bright),
+                        hid=f"rh", hr=round(rr(rng, 7, 10), 1))
     return out
 
 
-def card_svg(card, merged_date: str | None, t: dict, idx: int = 0) -> str:
-    repo, num, org, proj, title, body = card
-    W, H = 280, 268
-    slug = f"{repo.split('/')[1].lower()}-{num}"
-    s = svg_open(W, H, f"Case study: {org} {proj} pull request {num}. " + " ".join(title), t)
-    s += (f'<defs>{halo_def(t)}<linearGradient id="cf" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="276" y2="0">'
-          f'<stop offset="0" stop-color="{t["node"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["node"]}" stop-opacity="1"/></linearGradient>'
-          f'<clipPath id="c"><rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10"/></clipPath></defs>\n')
-    s += panel(W, H, t, rx=10)
-    s += '<g clip-path="url(#c)">\n' + card_corner(slug, CARD_LAYOUTS[idx % len(CARD_LAYOUTS)], t) + "</g>\n"
-    s += f'<text x="20" y="42" font-size="10" font-weight="700" letter-spacing="0.9" fill="{t["accent"]}">{escape(org.upper())}  /  {escape(proj.upper())}</text>\n'
-    s += f'<text x="{W-20}" y="42" font-size="11" font-weight="600" text-anchor="end" fill="{t["muted"]}">#{num}</text>\n'
-    y = 70
-    for ln in title:
-        s += f'<text x="20" y="{y}" font-size="16" font-weight="700" fill="{t["text"]}">{escape(ln)}</text>\n'
-        y += 21
-    s += f'<line x1="20" y1="{y-4}" x2="{W-20}" y2="{y-4}" stroke="{t["border"]}"/>\n'
-    y += 18
-    for ln in body:
-        s += f'<text x="20" y="{y}" font-size="12.3" fill="{t["body"]}">{escape(ln)}</text>\n'
-        y += 17.5
-    fy = H - 20
-    if merged_date:
-        pw = 16 + len(merged_date) * 6.1 + 14
-        s += f'<rect x="20" y="{fy-14}" width="{pw:.0f}" height="20" rx="10" fill="none" stroke="{t["accent2"]}"/>\n'
-        s += f'<text x="{20+pw/2:.0f}" y="{fy}" font-size="11" font-weight="600" text-anchor="middle" fill="{t["accent"]}">{escape(merged_date)}</text>\n'
-    s += f'<text x="{W-20}" y="{fy}" font-size="11.5" font-weight="600" text-anchor="end" fill="{t["text"]}">Case study  &#8594;</text>\n'
+def writeup_row_svg(row: tuple, status: str | None, t: dict) -> str:
+    repo, pr, slug, org, project, line = row
+    W, H, PAD = 1200, 84, 8
+    s = svg_head(W, H, f"Write-up: {project} pull request #{pr}",
+                 f"{org} {project}, pull request {pr}. {line} " + (f"Shipped in {status}." if status else "Not yet in a published release."),
+                 t, vb_h=H + PAD)
+    s += f'<defs>{halo_def(t, "rh")}</defs>\n'
+    s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gr", 0, 0, W, H, 14, t, f"row-{slug}")
+    s += f'<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{escape(org.upper())}</text>\n'
+    s += f'<text x="32" y="62" font-size="22" font-weight="600" fill="{t["text"]}">{escape(project)}</text>\n'
+    s += f'<text x="330" y="38" font-size="17" fill="{t["text"]}">{escape(line)}</text>\n'
+    s += f'<text x="330" y="64" font-size="14" fill="{t["muted"]}">Pull request #{pr}</text>\n'
+    s += f'<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="{t["muted"]}">SHIPPED IN</text>\n'
+    if status:
+        s += f'<text x="780" y="62" font-size="19" font-weight="600" fill="{t["accent"]}">{escape(status)}</text>\n'
+    else:
+        s += f'<text x="780" y="62" font-size="16" fill="{t["muted"]}">Not yet in a release</text>\n'
+    s += row_motif(slug, 1040, 12, 128, 34, t)
+    s += f'<text x="{W - 32}" y="66" font-size="14" font-weight="600" text-anchor="end" fill="{t["accent"]}">Case study  \u2192</text>\n'
+    s += "</svg>\n"
+    return s
+
+
+def writeup_index_md(merged: list[dict]) -> str:
+    have = {(p["repo"].lower(), p["number"]) for p in merged}
+    lines = ["<p>"]
+    for repo, pr, slug, org, project, line in WRITEUP_INDEX:
+        if (repo.lower(), pr) not in have or not (WRITEUPS / f"{slug}.md").exists():
+            continue
+        lines.append(f'<a href="writeups/{slug}.md"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-{slug}-dark.svg">\n'
+                     f'  <img src="assets/writeup-{slug}-light.svg" alt="{esc_attr(f"{project} pull request #{pr}: {line}")}" width="100%">\n</picture></a>')
+    lines.append("</p>")
+    return "\n".join(lines)
+
+
+# ---- how I work: four-step flow
+
+FLOW_STEPS = [
+    ("01", ["Understand", "the issue"], "Read the issue, the contributing guide and the project's conventions before changing anything.", "scope"),
+    ("02", ["Scoped fix"], "One issue, one pull request. The smallest change that fixes the problem and matches how the project writes code.", "bracket"),
+    ("03", ["Tests and mutation", "checks"], "The new test fails on the old code and passes on the fix. Each covered branch is broken in turn to confirm a test catches it.", "check"),
+    ("04", ["Evidence in the", "pull request"], "The description says what was wrong, what changed and exactly how it was tested, so a maintainer can review it quickly.", "doc"),
+]
+FLOW_ICONS = {
+    "scope": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',
+    "bracket": '<path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="2.2"/>',
+    "check": '<rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 12.5l3 3 5-6"/>',
+    "doc": '<path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/>',
+}
+
+
+def flow_svg(t: dict) -> str:
+    import textwrap
+    W, H = 1200, 300
+    cw = W / 4
+    summary = " ".join(f"{n}. {' '.join(tl)}: {body}" for n, tl, body, _ in FLOW_STEPS)
+    s = svg_head(W, H, "How I work: four steps", summary, t)
+    s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gf", 0, 0, W, H, 14, t, "flow")
+    for i, (num, title, body, icon) in enumerate(FLOW_STEPS):
+        x = i * cw
+        if i:
+            s += f'<line x1="{x:.1f}" y1="28" x2="{x:.1f}" y2="{H - 28}" stroke="{t["border"]}"/>\n'
+            s += (f'<path d="M{x - 3:.1f},43 L{x + 3:.1f},48 L{x - 3:.1f},53" fill="none" stroke="{t["accent"]}" stroke-width="1.5" '
+                  f'stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>\n')
+        s += f'<text x="{x + 36:.1f}" y="56" font-size="14" font-weight="600" letter-spacing="2.4" fill="{t["accent"]}">{num}</text>\n'
+        s += (f'<g transform="translate({x + cw - 36 - 24:.1f},36)" fill="none" stroke="{t["accent"]}" stroke-width="1.5" '
+              f'stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85">{FLOW_ICONS[icon]}</g>\n')
+        for k, tl in enumerate(title):
+            s += f'<text x="{x + 36:.1f}" y="{108 + 26 * k}" font-size="20" font-weight="600" fill="{t["text"]}">{escape(tl)}</text>\n'
+        for k, ln in enumerate(textwrap.wrap(body, 30)):
+            s += f'<text x="{x + 36:.1f}" y="{172 + 24 * k}" font-size="14.5" fill="{t["muted"]}">{escape(ln)}</text>\n'
     s += "</svg>\n"
     return s
 
@@ -461,6 +531,7 @@ def banner_svg(t: dict, tn: str, name: str, index: str, title: str, sub: str) ->
           f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
           f'<clipPath id="c"><rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14"/></clipPath></defs>\n')
     s += f'<g clip-path="url(#c)">\n<rect width="{W}" height="{H}" fill="url(#bg)"/>\n<rect width="{W}" height="{H}" fill="url(#lg)"/>\n'
+    s += glass_fill("gx", 0, 0, W, H, 14, t, f"banner-{name}", edge=False, clip=False)
     s += f'<rect x="0" y="0" width="{W}" height="1" fill="url(#top)"/>\n<g mask="url(#m)">\n'
     for a, b in sorted(edges):
         s += (f'<line x1="{pts[a][0]:.1f}" y1="{pts[a][1]:.1f}" x2="{pts[b][0]:.1f}" y2="{pts[b][1]:.1f}" stroke="{node}" '
@@ -483,7 +554,8 @@ def banner_svg(t: dict, tn: str, name: str, index: str, title: str, sub: str) ->
           f'textLength="{nlen:.0f}" lengthAdjust="spacing">{escape(title)}</text>\n')
     s += f'<text x="95" y="74" font-size="14.5" font-weight="300" letter-spacing="1.5" fill="#8fa8ae">{escape(sub)}</text>\n'
     s += f'<line x1="{94 + nlen + 20:.0f}" y1="41" x2="{min(x0 - 10, 94 + nlen + 220):.0f}" y2="41" stroke="url(#rule)" stroke-width="1"/>\n'
-    s += f'</g>\n<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{BANNER_BORDER[tn]}"/>\n</svg>\n'
+    s += f'</g>\n<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{BANNER_BORDER[tn]}"/>\n'
+    s += glass_edge("gx", 0, 0, W, H, 14, {**t, "panel": "#060c0d"}) + "</svg>\n"
     return s
 
 
@@ -684,17 +756,18 @@ def main() -> None:
         write_if_changed(ASSETS / f"merged-by-org-{tn}.svg", org_bars_svg(merged, opened, t))
         for bname, bidx, btitle, bsub in BANNER_SPECS:
             write_if_changed(ASSETS / f"banner-{bname}-{tn}.svg", banner_svg(t, tn, bname, bidx, btitle, bsub))
-        for ci, card in enumerate(CARDS):
-            hit = next((p for p in merged if p["repo"].lower() == card[0].lower() and p["number"] == card[1]), None)
-            date = f"Merged {local_dt(hit['closed']):%b} {local_dt(hit['closed']).day}, {local_dt(hit['closed']).year}" if hit else None
-            slug = f"{card[0].split('/')[1].lower()}-{card[1]}"
-            write_if_changed(ASSETS / f"card-{slug}-{tn}.svg", card_svg(card, date, t, ci))
+        for row in WRITEUP_INDEX:
+            rel = (shipped.get(f"{row[0]}#{row[1]}") or {}).get("release")
+            label = release_label(rel["tag"]) if rel else None
+            write_if_changed(ASSETS / f"writeup-{row[2]}-{tn}.svg", writeup_row_svg(row, label, t))
+        write_if_changed(ASSETS / f"how-i-work-{tn}.svg", flow_svg(t))
 
     text = README.read_text()
     text = replace_block(text, "in-review-line", in_review_line(ogroups))
     text = replace_block(text, "merged-table", table(mgroups, wmap, shipped))
     text = replace_block(text, "review-table", table(ogroups, wmap))
     text = replace_block(text, "stack", stack_table(merged))
+    text = replace_block(text, "writeup-index", writeup_index_md(merged))
     write_if_changed(README, text)
     write_if_changed(SNAPSHOT, json.dumps({"count": len(merged), "open": len(opened)}, indent=2) + "\n")
 

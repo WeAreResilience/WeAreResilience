@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: astryx pull request #7528</title>
+<desc id="d">Meta astryx, pull request 7528. Long content overflowed its grid cell. Shipped in v0.7.2.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.50"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 209.5,0.0 210.0,53.7" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 210.0,53.7 0.0,31.9" fill="#ffffff" fill-opacity="0.021" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="209.5,0.0 388.7,0.0 437.5,32.7" fill="#ffffff" fill-opacity="0.034" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="209.5,0.0 437.5,32.7 210.0,53.7" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="388.7,0.0 549.1,0.0 437.5,32.7" fill="#63c6d3" fill-opacity="0.027" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="549.1,0.0 589.3,31.5 437.5,32.7" fill="#63c6d3" fill-opacity="0.044" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="549.1,0.0 800.9,0.0 589.3,31.5" fill="#ffffff" fill-opacity="0.013" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="800.9,0.0 790.4,45.0 589.3,31.5" fill="#ffffff" fill-opacity="0.015" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="800.9,0.0 1050.8,0.0 790.4,45.0" fill="#63c6d3" fill-opacity="0.023" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1050.8,0.0 966.2,35.6 790.4,45.0" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1050.8,0.0 1200.0,0.0 966.2,35.6" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,0.0 1200.0,43.8 966.2,35.6" fill="#63c6d3" fill-opacity="0.007" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,31.9 210.0,53.7 156.7,84.0" fill="#ffffff" fill-opacity="0.034" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,31.9 156.7,84.0 0.0,84.0" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="210.0,53.7 437.5,32.7 156.7,84.0" fill="#63c6d3" fill-opacity="0.039" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="437.5,32.7 442.1,84.0 156.7,84.0" fill="#63c6d3" fill-opacity="0.039" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="437.5,32.7 589.3,31.5 622.0,84.0" fill="#ffffff" fill-opacity="0.011" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="437.5,32.7 622.0,84.0 442.1,84.0" fill="#63c6d3" fill-opacity="0.006" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="589.3,31.5 790.4,45.0 622.0,84.0" fill="#63c6d3" fill-opacity="0.048" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="790.4,45.0 786.5,84.0 622.0,84.0" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="790.4,45.0 966.2,35.6 963.5,84.0" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="790.4,45.0 963.5,84.0 786.5,84.0" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="966.2,35.6 1200.0,43.8 1200.0,84.0" fill="#63c6d3" fill-opacity="0.047" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="966.2,35.6 1200.0,84.0 963.5,84.0" fill="#63c6d3" fill-opacity="0.013" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">META</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">astryx</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">Long content overflowed its grid cell.</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #7528</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">SHIPPED IN</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#63c6d3">v0.7.2</text>
+<line x1="1046.0" y1="16.0" x2="1053.5" y2="28.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.46" stroke-linecap="round"/>
+<line x1="1053.5" y1="28.5" x2="1085.5" y2="31.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.30" stroke-linecap="round"/>
+<line x1="1085.5" y1="31.5" x2="1125.0" y2="28.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.30" stroke-linecap="round"/>
+<line x1="1125.0" y1="28.5" x2="1131.0" y2="27.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.34" stroke-linecap="round"/>
+<line x1="1131.0" y1="27.5" x2="1150.5" y2="29.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.33" stroke-linecap="round"/>
+<line x1="1053.5" y1="28.5" x2="1150.5" y2="29.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<line x1="1046.0" y1="16.0" x2="1150.5" y2="29.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<circle cx="1046.0" cy="16.0" r="2.6" fill="#63c6d3"/>
+<circle cx="1053.5" cy="28.5" r="2.5" fill="#63c6d3"/>
+<circle cx="1085.5" cy="31.5" r="1.6" fill="#63c6d3"/>
+<circle cx="1125.0" cy="28.5" r="9.9" fill="url(#rh)"/><circle cx="1125.0" cy="28.5" r="3.5" fill="#63c6d3"/>
+<circle cx="1131.0" cy="27.5" r="2.2" fill="#63c6d3"/>
+<circle cx="1150.5" cy="29.5" r="2.1" fill="#63c6d3"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#63c6d3">Case study  →</text>
+</svg>

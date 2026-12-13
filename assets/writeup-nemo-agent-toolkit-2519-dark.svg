@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: NeMo Agent Toolkit pull request #2519</title>
+<desc id="d">NVIDIA NeMo Agent Toolkit, pull request 2519. Truncated model output was parsed as complete. Shipped in v1.10.0.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.50"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 210.9,0.0 191.1,34.9" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 191.1,34.9 0.0,47.4" fill="#63c6d3" fill-opacity="0.015" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="210.9,0.0 400.7,0.0 191.1,34.9" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="400.7,0.0 374.9,31.0 191.1,34.9" fill="#ffffff" fill-opacity="0.030" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="400.7,0.0 656.0,0.0 638.1,48.9" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="400.7,0.0 638.1,48.9 374.9,31.0" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="656.0,0.0 759.3,0.0 793.5,48.8" fill="#ffffff" fill-opacity="0.034" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="656.0,0.0 793.5,48.8 638.1,48.9" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="759.3,0.0 1053.5,0.0 793.5,48.8" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1053.5,0.0 1025.9,46.8 793.5,48.8" fill="#63c6d3" fill-opacity="0.047" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1053.5,0.0 1200.0,0.0 1025.9,46.8" fill="#63c6d3" fill-opacity="0.018" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,0.0 1200.0,35.4 1025.9,46.8" fill="#ffffff" fill-opacity="0.009" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,47.4 191.1,34.9 150.9,84.0" fill="#63c6d3" fill-opacity="0.050" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,47.4 150.9,84.0 0.0,84.0" fill="#63c6d3" fill-opacity="0.029" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="191.1,34.9 374.9,31.0 150.9,84.0" fill="#63c6d3" fill-opacity="0.016" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="374.9,31.0 394.9,84.0 150.9,84.0" fill="#63c6d3" fill-opacity="0.026" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="374.9,31.0 638.1,48.9 603.6,84.0" fill="#63c6d3" fill-opacity="0.034" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="374.9,31.0 603.6,84.0 394.9,84.0" fill="#ffffff" fill-opacity="0.007" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="638.1,48.9 793.5,48.8 845.2,84.0" fill="#ffffff" fill-opacity="0.014" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="638.1,48.9 845.2,84.0 603.6,84.0" fill="#ffffff" fill-opacity="0.013" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="793.5,48.8 1025.9,46.8 845.2,84.0" fill="#ffffff" fill-opacity="0.029" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1025.9,46.8 1046.4,84.0 845.2,84.0" fill="#63c6d3" fill-opacity="0.049" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1025.9,46.8 1200.0,35.4 1046.4,84.0" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1200.0,35.4 1200.0,84.0 1046.4,84.0" fill="#63c6d3" fill-opacity="0.049" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">NVIDIA</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">NeMo Agent Toolkit</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">Truncated model output was parsed as complete.</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #2519</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">SHIPPED IN</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#63c6d3">v1.10.0</text>
+<line x1="1054.0" y1="17.5" x2="1084.5" y2="24.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.47" stroke-linecap="round"/>
+<line x1="1084.5" y1="24.5" x2="1102.5" y2="24.0" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.39" stroke-linecap="round"/>
+<line x1="1102.5" y1="24.0" x2="1112.5" y2="42.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.30" stroke-linecap="round"/>
+<line x1="1112.5" y1="42.5" x2="1131.0" y2="45.0" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.35" stroke-linecap="round"/>
+<line x1="1131.0" y1="45.0" x2="1140.5" y2="19.5" stroke="#63c6d3" stroke-width="1.0" stroke-opacity="0.40" stroke-linecap="round"/>
+<circle cx="1054.0" cy="17.5" r="1.7" fill="#63c6d3"/>
+<circle cx="1084.5" cy="24.5" r="2.1" fill="#63c6d3"/>
+<circle cx="1102.5" cy="24.0" r="7.4" fill="url(#rh)"/><circle cx="1102.5" cy="24.0" r="3.2" fill="#63c6d3"/>
+<circle cx="1112.5" cy="42.5" r="2.0" fill="#63c6d3"/>
+<circle cx="1131.0" cy="45.0" r="2.5" fill="#63c6d3"/>
+<circle cx="1140.5" cy="19.5" r="2.1" fill="#63c6d3"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#63c6d3">Case study  →</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: lodestar pull request #10383</title>
+<desc id="d">ChainSafe lodestar, pull request 10383. Attester duties returned 400 before genesis. Shipped in v2.0.0.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 241.9,0.0 0.0,40.1" fill="#0a7f90" fill-opacity="0.049" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="241.9,0.0 148.0,51.0 0.0,40.1" fill="#0a7f90" fill-opacity="0.042" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="241.9,0.0 423.6,0.0 148.0,51.0" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="423.6,0.0 380.2,37.3 148.0,51.0" fill="#0a7f90" fill-opacity="0.027" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="423.6,0.0 628.1,0.0 380.2,37.3" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="628.1,0.0 597.4,47.3 380.2,37.3" fill="#0a7f90" fill-opacity="0.007" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="628.1,0.0 746.7,0.0 817.1,46.4" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="628.1,0.0 817.1,46.4 597.4,47.3" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="746.7,0.0 967.4,0.0 952.7,47.5" fill="#17262b" fill-opacity="0.007" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="746.7,0.0 952.7,47.5 817.1,46.4" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="967.4,0.0 1200.0,0.0 1200.0,38.2" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="967.4,0.0 1200.0,38.2 952.7,47.5" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,40.1 148.0,51.0 0.0,84.0" fill="#0a7f90" fill-opacity="0.027" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="148.0,51.0 191.0,84.0 0.0,84.0" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="148.0,51.0 380.2,37.3 191.0,84.0" fill="#17262b" fill-opacity="0.019" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="380.2,37.3 366.7,84.0 191.0,84.0" fill="#0a7f90" fill-opacity="0.015" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="380.2,37.3 597.4,47.3 366.7,84.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="597.4,47.3 593.2,84.0 366.7,84.0" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="597.4,47.3 817.1,46.4 815.1,84.0" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="597.4,47.3 815.1,84.0 593.2,84.0" fill="#17262b" fill-opacity="0.007" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="817.1,46.4 952.7,47.5 970.0,84.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="817.1,46.4 970.0,84.0 815.1,84.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="952.7,47.5 1200.0,38.2 970.0,84.0" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,38.2 1200.0,84.0 970.0,84.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHAINSAFE</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">lodestar</text>
+<text x="330" y="38" font-size="17" fill="#17262b">Attester duties returned 400 before genesis.</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #10383</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SHIPPED IN</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#0a7f90">v2.0.0</text>
+<line x1="1072.0" y1="38.5" x2="1090.5" y2="38.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.41" stroke-linecap="round"/>
+<line x1="1090.5" y1="38.0" x2="1111.5" y2="20.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.37" stroke-linecap="round"/>
+<line x1="1111.5" y1="20.0" x2="1123.0" y2="43.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.34" stroke-linecap="round"/>
+<line x1="1123.0" y1="43.0" x2="1124.0" y2="14.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.35" stroke-linecap="round"/>
+<line x1="1123.0" y1="43.0" x2="1090.5" y2="38.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<circle cx="1072.0" cy="38.5" r="2.3" fill="#1596a8"/>
+<circle cx="1090.5" cy="38.0" r="2.5" fill="#1596a8"/>
+<circle cx="1111.5" cy="20.0" r="1.7" fill="#1596a8"/>
+<circle cx="1123.0" cy="43.0" r="9.8" fill="url(#rh)"/><circle cx="1123.0" cy="43.0" r="2.8" fill="#1596a8"/>
+<circle cx="1124.0" cy="14.5" r="2.3" fill="#1596a8"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#0a7f90">Case study  →</text>
+</svg>

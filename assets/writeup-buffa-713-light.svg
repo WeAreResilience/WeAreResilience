@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: buffa pull request #713</title>
+<desc id="d">Anthropic buffa, pull request 713. Documentation gaps and an unclear error message. Not yet in a published release.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 222.0,0.0 211.7,48.5" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 211.7,48.5 0.0,37.9" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="222.0,0.0 362.1,0.0 373.1,33.7" fill="#0a7f90" fill-opacity="0.019" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="222.0,0.0 373.1,33.7 211.7,48.5" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="362.1,0.0 582.0,0.0 550.2,31.3" fill="#0a7f90" fill-opacity="0.048" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="362.1,0.0 550.2,31.3 373.1,33.7" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="582.0,0.0 848.5,0.0 822.1,37.9" fill="#17262b" fill-opacity="0.010" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="582.0,0.0 822.1,37.9 550.2,31.3" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="848.5,0.0 965.1,0.0 822.1,37.9" fill="#0a7f90" fill-opacity="0.027" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="965.1,0.0 1044.2,35.3 822.1,37.9" fill="#0a7f90" fill-opacity="0.036" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="965.1,0.0 1200.0,0.0 1200.0,44.9" fill="#0a7f90" fill-opacity="0.013" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="965.1,0.0 1200.0,44.9 1044.2,35.3" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,37.9 211.7,48.5 169.8,84.0" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,37.9 169.8,84.0 0.0,84.0" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="211.7,48.5 373.1,33.7 445.1,84.0" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="211.7,48.5 445.1,84.0 169.8,84.0" fill="#0a7f90" fill-opacity="0.043" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="373.1,33.7 550.2,31.3 553.8,84.0" fill="#0a7f90" fill-opacity="0.016" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="373.1,33.7 553.8,84.0 445.1,84.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="550.2,31.3 822.1,37.9 833.8,84.0" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="550.2,31.3 833.8,84.0 553.8,84.0" fill="#0a7f90" fill-opacity="0.042" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="822.1,37.9 1044.2,35.3 1043.0,84.0" fill="#0a7f90" fill-opacity="0.036" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="822.1,37.9 1043.0,84.0 833.8,84.0" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1044.2,35.3 1200.0,44.9 1200.0,84.0" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1044.2,35.3 1200.0,84.0 1043.0,84.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">ANTHROPIC</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">buffa</text>
+<text x="330" y="38" font-size="17" fill="#17262b">Documentation gaps and an unclear error message.</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #713</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SHIPPED IN</text>
+<text x="780" y="62" font-size="16" fill="#566c73">Not yet in a release</text>
+<line x1="1066.5" y1="19.5" x2="1074.0" y2="21.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.40" stroke-linecap="round"/>
+<line x1="1074.0" y1="21.5" x2="1134.5" y2="22.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.31" stroke-linecap="round"/>
+<line x1="1134.5" y1="22.5" x2="1162.5" y2="29.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.47" stroke-linecap="round"/>
+<circle cx="1066.5" cy="19.5" r="7.6" fill="url(#rh)"/><circle cx="1066.5" cy="19.5" r="3.2" fill="#1596a8"/>
+<circle cx="1074.0" cy="21.5" r="2.0" fill="#1596a8"/>
+<circle cx="1134.5" cy="22.5" r="1.9" fill="#1596a8"/>
+<circle cx="1162.5" cy="29.5" r="2.1" fill="#1596a8"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#0a7f90">Case study  →</text>
+</svg>

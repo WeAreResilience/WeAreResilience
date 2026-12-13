@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: reth pull request #27899</title>
+<desc id="d">Paradigm reth, pull request 27899. A JWT secret was loaded with the auth server off. Shipped in v2.8.0.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 186.1,0.0 153.4,41.7" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 153.4,41.7 0.0,47.9" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="186.1,0.0 418.6,0.0 153.4,41.7" fill="#17262b" fill-opacity="0.013" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="418.6,0.0 397.0,50.3 153.4,41.7" fill="#0a7f90" fill-opacity="0.025" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="418.6,0.0 636.1,0.0 598.2,41.3" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="418.6,0.0 598.2,41.3 397.0,50.3" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="636.1,0.0 778.6,0.0 834.2,31.1" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="636.1,0.0 834.2,31.1 598.2,41.3" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="778.6,0.0 950.9,0.0 834.2,31.1" fill="#0a7f90" fill-opacity="0.025" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="950.9,0.0 1013.0,32.9 834.2,31.1" fill="#17262b" fill-opacity="0.011" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="950.9,0.0 1200.0,0.0 1013.0,32.9" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,0.0 1200.0,46.7 1013.0,32.9" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,47.9 153.4,41.7 0.0,84.0" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="153.4,41.7 198.3,84.0 0.0,84.0" fill="#17262b" fill-opacity="0.030" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="153.4,41.7 397.0,50.3 406.0,84.0" fill="#0a7f90" fill-opacity="0.005" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="153.4,41.7 406.0,84.0 198.3,84.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="397.0,50.3 598.2,41.3 550.2,84.0" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="397.0,50.3 550.2,84.0 406.0,84.0" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="598.2,41.3 834.2,31.1 791.6,84.0" fill="#0a7f90" fill-opacity="0.038" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="598.2,41.3 791.6,84.0 550.2,84.0" fill="#17262b" fill-opacity="0.021" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="834.2,31.1 1013.0,32.9 989.1,84.0" fill="#0a7f90" fill-opacity="0.016" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="834.2,31.1 989.1,84.0 791.6,84.0" fill="#0a7f90" fill-opacity="0.028" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1013.0,32.9 1200.0,46.7 989.1,84.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,46.7 1200.0,84.0 989.1,84.0" fill="#0a7f90" fill-opacity="0.015" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">PARADIGM</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">reth</text>
+<text x="330" y="38" font-size="17" fill="#17262b">A JWT secret was loaded with the auth server off.</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #27899</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SHIPPED IN</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#0a7f90">v2.8.0</text>
+<line x1="1123.0" y1="17.0" x2="1130.5" y2="34.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.40" stroke-linecap="round"/>
+<line x1="1130.5" y1="34.5" x2="1135.0" y2="36.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.49" stroke-linecap="round"/>
+<line x1="1135.0" y1="36.0" x2="1138.0" y2="15.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.40" stroke-linecap="round"/>
+<line x1="1138.0" y1="15.0" x2="1142.5" y2="20.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.44" stroke-linecap="round"/>
+<line x1="1142.5" y1="20.0" x2="1152.5" y2="14.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.49" stroke-linecap="round"/>
+<line x1="1152.5" y1="14.5" x2="1166.0" y2="31.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.38" stroke-linecap="round"/>
+<circle cx="1123.0" cy="17.0" r="1.8" fill="#1596a8"/>
+<circle cx="1130.5" cy="34.5" r="1.9" fill="#1596a8"/>
+<circle cx="1135.0" cy="36.0" r="1.6" fill="#1596a8"/>
+<circle cx="1138.0" cy="15.0" r="7.6" fill="url(#rh)"/><circle cx="1138.0" cy="15.0" r="2.6" fill="#1596a8"/>
+<circle cx="1142.5" cy="20.0" r="1.8" fill="#1596a8"/>
+<circle cx="1152.5" cy="14.5" r="2.2" fill="#1596a8"/>
+<circle cx="1166.0" cy="31.0" r="2.1" fill="#1596a8"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#0a7f90">Case study  →</text>
+</svg>

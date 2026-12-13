@@ -21,7 +21,7 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 6 open pull requests in cuda-quantum (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 7 open pull requests in cuda-quantum and cudaq-pulse (NVIDIA), claude-code-action (Anthropic), stylex (Meta), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -63,6 +63,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 | Organization | Project | Pull requests |
 | --- | --- | --- |
 | NVIDIA | [cuda-quantum](https://github.com/NVIDIA/cuda-quantum) | [#6062](https://github.com/NVIDIA/cuda-quantum/pull/6062) |
+| NVIDIA | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) |
 | Anthropic | [claude-code-action](https://github.com/anthropics/claude-code-action) | [#1902](https://github.com/anthropics/claude-code-action/pull/1902) |
 | Meta | [stylex](https://github.com/meta/stylex) | [#1950](https://github.com/meta/stylex/pull/1950) |
 | Microsoft | [mcp](https://github.com/microsoft/mcp) | [#3936](https://github.com/microsoft/mcp/pull/3936) |
@@ -79,22 +80,48 @@ Client work lives in private repositories. If my open-source work helps you, you
 
 ## Selected write-ups
 
+<!-- AUTO:writeup-index:start -->
 <p>
 <a href="writeups/cudaq-pulse-152.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-cudaq-pulse-152-dark.svg">
-  <img src="assets/card-cudaq-pulse-152-light.svg" alt="Case study: Known-value tests for calibration helpers in NVIDIA cudaq-pulse" width="32.8%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-cudaq-pulse-152-dark.svg">
+  <img src="assets/writeup-cudaq-pulse-152-light.svg" alt="cudaq-pulse pull request #152: Calibration helpers had no known-value tests." width="100%">
 </picture></a>
-<a href="writeups/lodestar-10383.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-lodestar-10383-dark.svg">
-  <img src="assets/card-lodestar-10383-light.svg" alt="Case study: Pre-genesis attester duties in ChainSafe Lodestar" width="32.8%">
+<a href="writeups/nemo-agent-toolkit-2428.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2428-dark.svg">
+  <img src="assets/writeup-nemo-agent-toolkit-2428-light.svg" alt="NeMo Agent Toolkit pull request #2428: Model errors did not name the rejected model." width="100%">
 </picture></a>
 <a href="writeups/nemo-agent-toolkit-2519.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-nemo-agent-toolkit-2519-dark.svg">
-  <img src="assets/card-nemo-agent-toolkit-2519-light.svg" alt="Case study: ReAct agent on truncated output in NVIDIA NeMo Agent Toolkit" width="32.8%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2519-dark.svg">
+  <img src="assets/writeup-nemo-agent-toolkit-2519-light.svg" alt="NeMo Agent Toolkit pull request #2519: Truncated model output was parsed as complete." width="100%">
+</picture></a>
+<a href="writeups/buffa-713.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-buffa-713-dark.svg">
+  <img src="assets/writeup-buffa-713-light.svg" alt="buffa pull request #713: Documentation gaps and an unclear error message." width="100%">
+</picture></a>
+<a href="writeups/astryx-7528.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-astryx-7528-dark.svg">
+  <img src="assets/writeup-astryx-7528-light.svg" alt="astryx pull request #7528: Long content overflowed its grid cell." width="100%">
+</picture></a>
+<a href="writeups/ferret-scan-760.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-ferret-scan-760-dark.svg">
+  <img src="assets/writeup-ferret-scan-760-light.svg" alt="ferret-scan pull request #760: Unquoted URL secrets captured the wrong value." width="100%">
+</picture></a>
+<a href="writeups/agent-of-empires-4477.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-agent-of-empires-4477-dark.svg">
+  <img src="assets/writeup-agent-of-empires-4477-light.svg" alt="agent-of-empires pull request #4477: Long notice timeouts made notices vanish." width="100%">
+</picture></a>
+<a href="writeups/lodestar-10383.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-lodestar-10383-dark.svg">
+  <img src="assets/writeup-lodestar-10383-light.svg" alt="lodestar pull request #10383: Attester duties returned 400 before genesis." width="100%">
+</picture></a>
+<a href="writeups/reth-27899.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-reth-27899-dark.svg">
+  <img src="assets/writeup-reth-27899-light.svg" alt="reth pull request #27899: A JWT secret was loaded with the auth server off." width="100%">
 </picture></a>
 </p>
+<!-- AUTO:writeup-index:end -->
 
-Each write-up covers the problem, the fix, how it was tested and what the maintainers said.
+Each write-up covers the problem, the fix, how it was tested and what the maintainers said. Select a row to read it.
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-how-i-work-dark.svg">
@@ -103,9 +130,10 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 
 ## Tests, scope and evidence
 
-- **Every change ships with tests.** For a bug fix, the new test fails on the old code and passes on the fix. When a change adds tests, I break each covered branch in turn and confirm the test catches it, and I put that evidence in the pull request.
-- **Small, scoped changes.** One issue, one pull request, matching the project's own conventions, contributing guide and review process.
-- **Clear evidence in every PR.** The description says what was wrong, what changed and exactly how it was tested, so a maintainer can review it quickly.
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg">
+  <img src="assets/how-i-work-light.svg" alt="How I work in four steps: understand the issue; make a scoped fix; add tests and run mutation checks; put the evidence in the pull request." width="100%">
+</picture></p>
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-tech-stack-dark.svg">
