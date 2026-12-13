@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open pull request: stickler #740</title>
-<desc id="d">AWS Labs stickler pull request 740: fix: resolve list-of-models clip defaults at read time. Review: Changes requested. Checks: None reported.</desc>
+<desc id="d">AWS Labs stickler pull request 740: fix: resolve list-of-models clip defaults at read time. Review: In review.</desc>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
 <polygon points="0.0,0.0 245.4,0.0 0.0,35.6" fill="#63c6d3" fill-opacity="0.030" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
@@ -35,8 +35,6 @@
 <text x="330" y="38" font-size="17" fill="#e8f1f3">fix: resolve list-of-models clip defaults at read time</text>
 <text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #740</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
-<text x="800" y="62" font-size="17" font-weight="600" fill="#e8f1f3">Changes requested</text>
-<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
-<text x="990" y="62" font-size="17" font-weight="600" fill="#8fa8ae">None reported</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#e8f1f3">In review</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open pull request: claude-code-action #1902</title>
-<desc id="d">Anthropic claude-code-action pull request 1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review. Checks: None reported.</desc>
+<desc id="d">Anthropic claude-code-action pull request 1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review.</desc>
 <rect x="0.5" y="0.5" width="319" height="133" rx="12" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glpc"><rect x="0.0" y="0.0" width="320.0" height="134.0" rx="12"/></clipPath><g clip-path="url(#glpc)">
 <polygon points="0.0,0.0 126.9,0.0 0.0,70.3" fill="#63c6d3" fill-opacity="0.012" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
@@ -24,5 +24,4 @@
 <text x="16" y="91" font-size="13" fill="#e8f1f3">runtime-host base URL from CLI env</text>
 <line x1="16" y1="104" x2="304" y2="104" stroke="#173339" stroke-opacity="0.8"/>
 <text x="16" y="123" font-size="12" fill="#8fa8ae">#1902  ·  <tspan fill="#8fa8ae" font-weight="600">In review</tspan></text>
-<text x="304" y="123" font-size="12" text-anchor="end" fill="#8fa8ae">Checks <tspan fill="#8fa8ae" font-weight="600">none reported</tspan></text>
 </svg>

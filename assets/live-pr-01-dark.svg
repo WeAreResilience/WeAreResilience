@@ -35,7 +35,7 @@
 <text x="330" y="38" font-size="17" fill="#e8f1f3">[python] Avoid norm overflow and underflow in…</text>
 <text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #6062</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
-<text x="800" y="62" font-size="17" font-weight="600" fill="#8fa8ae">In review</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#e8f1f3">In review</text>
 <text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
 <text x="990" y="62" font-size="17" font-weight="600" fill="#63c6d3">Passing</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>

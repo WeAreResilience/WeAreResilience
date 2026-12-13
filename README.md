@@ -77,19 +77,19 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-02-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-02-dark.svg">
-  <img src="assets/live-pr-02-light.svg" alt="cudaq-pulse pull request #949: Print only the non-default fields in the repr of Link and Processor. Review: In review. Checks: None reported." width="100%">
+  <img src="assets/live-pr-02-light.svg" alt="cudaq-pulse pull request #949: Print only the non-default fields in the repr of Link and Processor. Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/anthropics/claude-code-action/pull/1902"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-03-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-03-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-03-dark.svg">
-  <img src="assets/live-pr-03-light.svg" alt="claude-code-action pull request #1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review. Checks: None reported." width="100%">
+  <img src="assets/live-pr-03-light.svg" alt="claude-code-action pull request #1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/meta/stylex/pull/1950"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="stylex pull request #1950: [unplugin] Enable treeshakeCompensation by default for esbuild and Bun. Review: In review. Checks: Failing." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="stylex pull request #1950: [unplugin] Enable treeshakeCompensation by default for esbuild and Bun. Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/microsoft/mcp/pull/3936"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
@@ -101,7 +101,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-06-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-06-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-06-dark.svg">
-  <img src="assets/live-pr-06-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: Changes requested. Checks: None reported." width="100%">
+  <img src="assets/live-pr-06-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-07-phone-dark.svg">
@@ -111,7 +111,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 13, 2026, 2:36 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 13, 2026, 2:45 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).

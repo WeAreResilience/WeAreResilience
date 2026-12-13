@@ -35,7 +35,7 @@
 <text x="330" y="38" font-size="17" fill="#17262b">fix: list triggers that fire on TRUNCATE</text>
 <text x="330" y="64" font-size="14" fill="#566c73">Pull request #1186</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">REVIEW</text>
-<text x="800" y="62" font-size="17" font-weight="600" fill="#566c73">In review</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#17262b">In review</text>
 <text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHECKS</text>
 <text x="990" y="62" font-size="17" font-weight="600" fill="#0a7f90">Passing</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#0a7f90">→</text>

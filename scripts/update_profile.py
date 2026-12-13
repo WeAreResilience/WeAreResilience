@@ -735,8 +735,8 @@ def banner_phone_svg(t: dict, tn: str, name: str, index: str, title: str, sub: s
 LIVE_QUERY = ('query{search(query:"is:pr is:open author:%s",type:ISSUE,first:100){nodes{... on PullRequest{number url title '
               'reviewDecision repository{nameWithOwner} commits(last:1){nodes{commit{statusCheckRollup{state}}}}}}}}' % AUTHOR)
 LIVE_STATE = ROOT / "data" / "live-status.json"
-REVIEW_LABEL = {"APPROVED": "Approved", "CHANGES_REQUESTED": "Changes requested", "REVIEW_REQUIRED": "In review", None: "In review"}
-CHECK_LABEL = {"SUCCESS": "Passing", "FAILURE": "Failing", "ERROR": "Failing", "PENDING": "Pending", "EXPECTED": "Pending"}
+REVIEW_LABEL = {"APPROVED": "Approved", "CHANGES_REQUESTED": "In review", "REVIEW_REQUIRED": "In review", None: "In review"}
+CHECK_LABEL = {"SUCCESS": "Passing"}  # anything not passing shows nothing
 
 
 def live_status() -> dict | None:
@@ -763,7 +763,7 @@ def live_items(opened: list[dict], status: dict) -> list[dict]:
             continue  # not verified this run: show nothing rather than guess
         items.append(dict(org=org_name(p["owner"]), project=p["project"], number=p["number"], url=p["url"],
                           title=st["title"], review=REVIEW_LABEL.get(st["review"], "In review"),
-                          checks=CHECK_LABEL.get(st["checks"], "None reported")))
+                          checks=CHECK_LABEL.get(st["checks"], "")))
     return items
 
 
@@ -776,7 +776,7 @@ def live_row_svg(it: dict, t: dict) -> str:
     W, H, PAD = 1200, 84, 8
     title = textwrap.shorten(it["title"], 54, placeholder="\u2026")
     s = svg_head(W, H, f"Open pull request: {it['project']} #{it['number']}",
-                 f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}.",
+                 f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}." + (f" Checks: {it['checks']}." if it['checks'] else ""),
                  t, vb_h=H + PAD)
     s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
     s += glass_fill("gl", 0, 0, W, H, 14, t, f"live-{it['project']}-{it['number']}")
@@ -785,8 +785,10 @@ def live_row_svg(it: dict, t: dict) -> str:
     s += f'<text x="330" y="38" font-size="17" fill="{t["text"]}">{escape(title)}</text>\n'
     s += f'<text x="330" y="64" font-size="14" fill="{t["muted"]}">Pull request #{it["number"]}</text>\n'
     for x, label, val in ((800, "REVIEW", it["review"]), (990, "CHECKS", it["checks"])):
+        if not val:
+            continue
         s += f'<text x="{x}" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{label}</text>\n'
-        col = t["accent"] if _is_good(val) else (t["text"] if val in ("Changes requested", "Failing") else t["muted"])
+        col = t["accent"] if _is_good(val) else t["text"]
         s += f'<text x="{x}" y="62" font-size="17" font-weight="600" fill="{col}">{escape(val)}</text>\n'
     s += f'<text x="{W - 32}" y="52" font-size="20" text-anchor="end" fill="{t["accent"]}">\u2192</text>\n'
     return s + "</svg>\n"
@@ -797,7 +799,7 @@ def live_row_phone_svg(it: dict, t: dict) -> str:
     H, PAD = 134, 8
     title = textwrap.shorten(it["title"], 84, placeholder="\u2026")
     s = phone_head(H, f"Open pull request: {it['project']} #{it['number']}",
-                   f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}.",
+                   f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}." + (f" Checks: {it['checks']}." if it['checks'] else ""),
                    vb_h=H + PAD)
     s += f'<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
     s += glass_fill("glp", 0, 0, PW, H, 12, t, f"live-{it['project']}-{it['number']}")
@@ -807,11 +809,11 @@ def live_row_phone_svg(it: dict, t: dict) -> str:
         s += f'<text x="16" y="{73 + 18 * k}" font-size="13" fill="{t["text"]}">{escape(ln)}</text>\n'
     s += f'<line x1="16" y1="104" x2="{PW - 16}" y2="104" stroke="{t["border"]}" stroke-opacity="0.8"/>\n'
     rc = t["accent"] if _is_good(it["review"]) else t["muted"]
-    cc = t["accent"] if _is_good(it["checks"]) else t["muted"]
     s += (f'<text x="16" y="123" font-size="12" fill="{t["muted"]}">#{it["number"]}  \u00b7  '
           f'<tspan fill="{rc}" font-weight="600">{escape(it["review"])}</tspan></text>\n')
-    s += (f'<text x="{PW - 16}" y="123" font-size="12" text-anchor="end" fill="{t["muted"]}">Checks '
-          f'<tspan fill="{cc}" font-weight="600">{escape(it["checks"].lower())}</tspan></text>\n')
+    if it["checks"]:
+        s += (f'<text x="{PW - 16}" y="123" font-size="12" text-anchor="end" fill="{t["muted"]}">Checks '
+              f'<tspan fill="{t["accent"]}" font-weight="600">{escape(it["checks"].lower())}</tspan></text>\n')
     return s + "</svg>\n"
 
 
@@ -821,7 +823,7 @@ def live_panel_md(items: list[dict], updated: str) -> str:
     lines = ["<p>"]
     for i, it in enumerate(items, 1):
         base = f"live-pr-{i:02d}"
-        alt = f"{it['project']} pull request #{it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}."
+        alt = f"{it['project']} pull request #{it['number']}: {it['title']}. Review: {it['review']}." + (f" Checks: {it['checks']}." if it['checks'] else "")
         lines.append(f'<a href="{it["url"]}"><picture>\n{phone_sources(base)}  <source media="(prefers-color-scheme: dark)" srcset="assets/{base}-dark.svg">\n'
                      f'  <img src="assets/{base}-light.svg" alt="{esc_attr(alt)}" width="100%">\n</picture></a>')
     lines.append("</p>\n")
