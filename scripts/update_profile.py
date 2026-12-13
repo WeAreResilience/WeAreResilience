@@ -229,13 +229,11 @@ def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dic
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
          f'aria-label="{esc_attr("Open-source summary: " + "; ".join(f"{c[1]} {c[0].lower()}" for c in cards))}" font-family="{FONT}">\n')
     s += f'<title>{escape("Open-source summary")}</title>\n<defs>{halo_def(t)}'
-    s += (f'<linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.9"/>'
-          f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient></defs>\n')
+    s += '</defs>\n'
     for i, (label, num, suffix, note) in enumerate(cards):
         x = i * (cw + gap)
         s += f'<rect x="{x + 0.5:.1f}" y="0.5" width="{cw - 1:.1f}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
         s += glass_fill(f"gs{i}", x, 0, cw, H, 12, t, f"stat-{i}")
-        s += f'<rect x="{x + 24:.1f}" y="1" width="{cw * 0.34:.1f}" height="2" rx="1" fill="url(#ln)"/>\n'
         s += (f'<text x="{x + 24:.1f}" y="40" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{label}</text>\n')
         s += (f'<text x="{x + 24:.1f}" y="94" font-size="54" font-weight="700" letter-spacing="-1.5" fill="{t["text"]}">{num}'
               + (f'<tspan dx="10" font-size="18" font-weight="400" letter-spacing="0" fill="{t["muted"]}">{suffix}</tspan>' if suffix else "")
@@ -266,11 +264,9 @@ def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
     s += '<title>Merged pull requests by organization</title>\n'
     s += (f'<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["bar_bot"]}"/>'
           f'<stop offset="1" stop-color="{t["bar_top"]}"/></linearGradient>'
-          f'<linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0.9"/>'
-          f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient></defs>\n')
+          '</defs>\n')
     s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
     s += glass_fill("gb", 0, 0, W, H, 12, t, "bars")
-    s += f'<rect x="24" y="1" width="97.9" height="2" rx="1" fill="url(#ln)"/>\n'
     s += f'<text x="24" y="50" font-size="13" font-weight="600" letter-spacing="2" fill="{t["muted"]}">MERGED BY ORGANIZATION</text>\n'
     if opened:
         s += f'<text x="{W - 24}" y="50" font-size="14" text-anchor="end" fill="{t["muted"]}">{len(opened)} in review</text>\n'

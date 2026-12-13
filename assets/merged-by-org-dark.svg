@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="614" viewBox="0 0 1200 614" role="img" aria-label="Merged pull requests by organization: NVIDIA 15; Anthropic 3; Meta 3; agent-of-empires 2; AWS Labs 1; ChainSafe 1; Cloudflare 1; Microsoft 1; Paradigm 1" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title>Merged pull requests by organization</title>
-<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1d7f8d"/><stop offset="1" stop-color="#63c6d3"/></linearGradient><linearGradient id="ln" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.9"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1d7f8d"/><stop offset="1" stop-color="#63c6d3"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="1199" height="613" rx="12" fill="#060c0d" stroke="#173339"/>
 <clipPath id="gbc"><rect x="0.0" y="0.0" width="1200.0" height="614.0" rx="12"/></clipPath><g clip-path="url(#gbc)">
 <polygon points="0.0,0.0 184.8,0.0 157.0,85.7" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
@@ -102,7 +102,6 @@
 <radialGradient id="gbv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="614.0" fill="url(#gbv)"/>
 </g>
 <linearGradient id="gbs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="614.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="612.8" rx="12" fill="none" stroke="url(#gbs)" stroke-width="1.2"/>
-<rect x="24" y="1" width="97.9" height="2" rx="1" fill="url(#ln)"/>
 <text x="24" y="50" font-size="13" font-weight="600" letter-spacing="2" fill="#8fa8ae">MERGED BY ORGANIZATION</text>
 <text x="1176" y="50" font-size="14" text-anchor="end" fill="#8fa8ae">7 in review</text>
 <text x="24" y="86" font-size="22" font-weight="600" letter-spacing="-0.2" fill="#e8f1f3">Upstream pull requests merged</text>
