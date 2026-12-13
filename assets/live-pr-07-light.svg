@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Open pull request: postgres-meta #1186</title>
+<desc id="d">Supabase postgres-meta pull request 1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing.</desc>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
+<polygon points="0.0,0.0 242.8,0.0 231.8,46.8" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 231.8,46.8 0.0,43.1" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="242.8,0.0 449.6,0.0 451.8,31.4" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="242.8,0.0 451.8,31.4 231.8,46.8" fill="#0a7f90" fill-opacity="0.024" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="449.6,0.0 615.9,0.0 564.4,44.5" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="449.6,0.0 564.4,44.5 451.8,31.4" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="615.9,0.0 794.3,0.0 753.7,30.8" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="615.9,0.0 753.7,30.8 564.4,44.5" fill="#0a7f90" fill-opacity="0.019" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="794.3,0.0 1034.8,0.0 1018.8,46.8" fill="#0a7f90" fill-opacity="0.043" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="794.3,0.0 1018.8,46.8 753.7,30.8" fill="#0a7f90" fill-opacity="0.025" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1034.8,0.0 1200.0,0.0 1200.0,53.7" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1034.8,0.0 1200.0,53.7 1018.8,46.8" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,43.1 231.8,46.8 0.0,84.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="231.8,46.8 227.6,84.0 0.0,84.0" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="231.8,46.8 451.8,31.4 369.0,84.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="231.8,46.8 369.0,84.0 227.6,84.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="451.8,31.4 564.4,44.5 369.0,84.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="564.4,44.5 579.5,84.0 369.0,84.0" fill="#0a7f90" fill-opacity="0.032" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="564.4,44.5 753.7,30.8 579.5,84.0" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="753.7,30.8 753.6,84.0 579.5,84.0" fill="#0a7f90" fill-opacity="0.038" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="753.7,30.8 1018.8,46.8 753.6,84.0" fill="#0a7f90" fill-opacity="0.005" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 968.9,84.0 753.6,84.0" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 1200.0,53.7 1200.0,84.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 1200.0,84.0 968.9,84.0" fill="#0a7f90" fill-opacity="0.007" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
+</g>
+<linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SUPABASE</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">postgres-meta</text>
+<text x="330" y="38" font-size="17" fill="#17262b">fix: list triggers that fire on TRUNCATE</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #1186</text>
+<text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">REVIEW</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#566c73">In review</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#0a7f90">Passing</text>
+<text x="1168" y="52" font-size="20" text-anchor="end" fill="#0a7f90">→</text>
+</svg>

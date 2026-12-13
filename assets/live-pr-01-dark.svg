@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Open pull request: cuda-quantum #6062</title>
+<desc id="d">NVIDIA cuda-quantum pull request 6062: [python] Avoid norm overflow and underflow in amplitude_encode. Review: In review. Checks: Passing.</desc>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
+<clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
+<polygon points="0.0,0.0 201.2,0.0 193.6,32.8" fill="#63c6d3" fill-opacity="0.018" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 193.6,32.8 0.0,38.8" fill="#63c6d3" fill-opacity="0.007" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="201.2,0.0 448.6,0.0 384.0,39.1" fill="#63c6d3" fill-opacity="0.015" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="201.2,0.0 384.0,39.1 193.6,32.8" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="448.6,0.0 550.2,0.0 384.0,39.1" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="550.2,0.0 599.0,47.0 384.0,39.1" fill="#63c6d3" fill-opacity="0.016" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="550.2,0.0 799.3,0.0 826.5,39.3" fill="#ffffff" fill-opacity="0.026" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="550.2,0.0 826.5,39.3 599.0,47.0" fill="#ffffff" fill-opacity="0.019" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="799.3,0.0 1028.3,0.0 967.1,37.4" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="799.3,0.0 967.1,37.4 826.5,39.3" fill="#ffffff" fill-opacity="0.004" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1028.3,0.0 1200.0,0.0 1200.0,36.4" fill="#63c6d3" fill-opacity="0.028" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1028.3,0.0 1200.0,36.4 967.1,37.4" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,38.8 193.6,32.8 0.0,84.0" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="193.6,32.8 162.2,84.0 0.0,84.0" fill="#ffffff" fill-opacity="0.008" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="193.6,32.8 384.0,39.1 349.4,84.0" fill="#63c6d3" fill-opacity="0.020" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="193.6,32.8 349.4,84.0 162.2,84.0" fill="#63c6d3" fill-opacity="0.021" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="384.0,39.1 599.0,47.0 625.3,84.0" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="384.0,39.1 625.3,84.0 349.4,84.0" fill="#63c6d3" fill-opacity="0.043" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="599.0,47.0 826.5,39.3 756.9,84.0" fill="#ffffff" fill-opacity="0.008" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="599.0,47.0 756.9,84.0 625.3,84.0" fill="#ffffff" fill-opacity="0.018" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="826.5,39.3 967.1,37.4 999.2,84.0" fill="#63c6d3" fill-opacity="0.034" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="826.5,39.3 999.2,84.0 756.9,84.0" fill="#63c6d3" fill-opacity="0.020" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="967.1,37.4 1200.0,36.4 1200.0,84.0" fill="#63c6d3" fill-opacity="0.015" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="967.1,37.4 1200.0,84.0 999.2,84.0" fill="#63c6d3" fill-opacity="0.024" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
+</g>
+<linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">NVIDIA</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">cuda-quantum</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">[python] Avoid norm overflow and underflow in…</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #6062</text>
+<text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#8fa8ae">In review</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#63c6d3">Passing</text>
+<text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>
+</svg>

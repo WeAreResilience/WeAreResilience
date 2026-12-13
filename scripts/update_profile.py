@@ -730,6 +730,147 @@ def banner_phone_svg(t: dict, tn: str, name: str, index: str, title: str, sub: s
     return s
 
 
+# ---------------------------------------------------------------- live work panel (open pull requests)
+# One GraphQL call per run, using the token the job already has. Rows link to the pull request.
+LIVE_QUERY = ('query{search(query:"is:pr is:open author:%s",type:ISSUE,first:100){nodes{... on PullRequest{number url title '
+              'reviewDecision repository{nameWithOwner} commits(last:1){nodes{commit{statusCheckRollup{state}}}}}}}}' % AUTHOR)
+LIVE_STATE = ROOT / "data" / "live-status.json"
+REVIEW_LABEL = {"APPROVED": "Approved", "CHANGES_REQUESTED": "Changes requested", "REVIEW_REQUIRED": "In review", None: "In review"}
+CHECK_LABEL = {"SUCCESS": "Passing", "FAILURE": "Failing", "ERROR": "Failing", "PENDING": "Pending", "EXPECTED": "Pending"}
+
+
+def live_status() -> dict | None:
+    """Review decision and check state for every open pull request, or None if GitHub did not answer."""
+    d = _gh_json_soft(["api", "graphql", "-f", f"query={LIVE_QUERY}"])
+    nodes = (((d or {}).get("data") or {}).get("search") or {}).get("nodes")
+    if nodes is None:
+        return None
+    out = {}
+    for n in nodes:
+        if not n or not n.get("number"):
+            continue
+        commits = (n.get("commits") or {}).get("nodes") or []
+        roll = (((commits[0].get("commit") or {}).get("statusCheckRollup") or {}).get("state")) if commits else None
+        out[(n["repository"]["nameWithOwner"].lower(), n["number"])] = dict(title=n.get("title") or "", review=n.get("reviewDecision"), checks=roll)
+    return out
+
+
+def live_items(opened: list[dict], status: dict) -> list[dict]:
+    items = []
+    for p in sorted(opened, key=lambda p: (org_rank(p["owner"]), p["project"].lower(), p["number"])):
+        st = status.get((p["repo"].lower(), p["number"]))
+        if st is None:
+            continue  # not verified this run: show nothing rather than guess
+        items.append(dict(org=org_name(p["owner"]), project=p["project"], number=p["number"], url=p["url"],
+                          title=st["title"], review=REVIEW_LABEL.get(st["review"], "In review"),
+                          checks=CHECK_LABEL.get(st["checks"], "None reported")))
+    return items
+
+
+def _is_good(value: str) -> bool:
+    return value in ("Approved", "Passing")
+
+
+def live_row_svg(it: dict, t: dict) -> str:
+    import textwrap
+    W, H, PAD = 1200, 84, 8
+    title = textwrap.shorten(it["title"], 54, placeholder="\u2026")
+    s = svg_head(W, H, f"Open pull request: {it['project']} #{it['number']}",
+                 f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}.",
+                 t, vb_h=H + PAD)
+    s += f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gl", 0, 0, W, H, 14, t, f"live-{it['project']}-{it['number']}")
+    s += f'<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{escape(it["org"].upper())}</text>\n'
+    s += f'<text x="32" y="62" font-size="22" font-weight="600" fill="{t["text"]}">{escape(it["project"])}</text>\n'
+    s += f'<text x="330" y="38" font-size="17" fill="{t["text"]}">{escape(title)}</text>\n'
+    s += f'<text x="330" y="64" font-size="14" fill="{t["muted"]}">Pull request #{it["number"]}</text>\n'
+    for x, label, val in ((800, "REVIEW", it["review"]), (990, "CHECKS", it["checks"])):
+        s += f'<text x="{x}" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="{t["muted"]}">{label}</text>\n'
+        col = t["accent"] if _is_good(val) else (t["text"] if val in ("Changes requested", "Failing") else t["muted"])
+        s += f'<text x="{x}" y="62" font-size="17" font-weight="600" fill="{col}">{escape(val)}</text>\n'
+    s += f'<text x="{W - 32}" y="52" font-size="20" text-anchor="end" fill="{t["accent"]}">\u2192</text>\n'
+    return s + "</svg>\n"
+
+
+def live_row_phone_svg(it: dict, t: dict) -> str:
+    import textwrap
+    H, PAD = 134, 8
+    title = textwrap.shorten(it["title"], 84, placeholder="\u2026")
+    s = phone_head(H, f"Open pull request: {it['project']} #{it['number']}",
+                   f"{it['org']} {it['project']} pull request {it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}.",
+                   vb_h=H + PAD)
+    s += f'<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("glp", 0, 0, PW, H, 12, t, f"live-{it['project']}-{it['number']}")
+    s += f'<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="{t["muted"]}">{escape(it["org"].upper())}</text>\n'
+    s += f'<text x="16" y="49" font-size="17" font-weight="600" fill="{t["text"]}">{escape(it["project"])}</text>\n'
+    for k, ln in enumerate(wrap_px(title, 13, PW - 32, 0.56)[:2]):
+        s += f'<text x="16" y="{73 + 18 * k}" font-size="13" fill="{t["text"]}">{escape(ln)}</text>\n'
+    s += f'<line x1="16" y1="104" x2="{PW - 16}" y2="104" stroke="{t["border"]}" stroke-opacity="0.8"/>\n'
+    rc = t["accent"] if _is_good(it["review"]) else t["muted"]
+    cc = t["accent"] if _is_good(it["checks"]) else t["muted"]
+    s += (f'<text x="16" y="123" font-size="12" fill="{t["muted"]}">#{it["number"]}  \u00b7  '
+          f'<tspan fill="{rc}" font-weight="600">{escape(it["review"])}</tspan></text>\n')
+    s += (f'<text x="{PW - 16}" y="123" font-size="12" text-anchor="end" fill="{t["muted"]}">Checks '
+          f'<tspan fill="{cc}" font-weight="600">{escape(it["checks"].lower())}</tspan></text>\n')
+    return s + "</svg>\n"
+
+
+def live_panel_md(items: list[dict], updated: str) -> str:
+    if not items:
+        return "No open pull requests right now."
+    lines = ["<p>"]
+    for i, it in enumerate(items, 1):
+        base = f"live-pr-{i:02d}"
+        alt = f"{it['project']} pull request #{it['number']}: {it['title']}. Review: {it['review']}. Checks: {it['checks']}."
+        lines.append(f'<a href="{it["url"]}"><picture>\n{phone_sources(base)}  <source media="(prefers-color-scheme: dark)" srcset="assets/{base}-dark.svg">\n'
+                     f'  <img src="assets/{base}-light.svg" alt="{esc_attr(alt)}" width="100%">\n</picture></a>')
+    lines.append("</p>\n")
+    lines.append(f"<sub>Status last changed {updated}. Review and check state come from GitHub and refresh once a day.</sub>")
+    return "\n".join(lines)
+
+
+def live_updated(items: list[dict]) -> str:
+    """Time the displayed status last changed; rewritten only when something visible changes, so quiet days make no commit."""
+    import hashlib
+    fp = hashlib.sha256(json.dumps(items, sort_keys=True).encode()).hexdigest()[:16]
+    cur = json.loads(LIVE_STATE.read_text()) if LIVE_STATE.exists() else {}
+    if cur.get("fingerprint") != fp:
+        cur = dict(fingerprint=fp, updated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        write_if_changed(LIVE_STATE, json.dumps(cur, indent=2) + "\n")
+    d = local_dt(cur["updated"])
+    return d.strftime("%b %-d, %Y, %-I:%M %p") + " CT"
+
+
+# ---------------------------------------------------------------- expandable write-up summaries
+WRITEUP_SUMMARY = {
+    "cudaq-pulse-152": "This pull request adds 26 lines of tests to one file and changes no library code. They cover the values, error paths and wait cap listed in the maintainers' issue, and each covered branch was broken in turn to confirm a test fails.",
+    "nemo-agent-toolkit-2428": "When a backend rejected a per-request model override, the ReAct agent passed on the provider's unclear error. It now names the rejected model. The same write-up covers two other NeMo Agent Toolkit fixes merged that week.",
+    "nemo-agent-toolkit-2519": "The ReAct agent did not check the model's finish reason, so a reply cut off at the token limit was parsed as complete. It now raises a clear error in that case, on the first call and inside the tool loop, matching the tool-calling agent. Two regression tests fail without the fix and pass with it.",
+    "buffa-713": "Issue #709 listed documentation gaps, an unclear MessageSet error message and a wrong protoc version for edition 2024. One pull request applied the whole checklist, with a test and a changelog fragment for the reworded error. It was merged on Oct 14, 2026.",
+    "astryx-7528": "A field inside GridSpan, such as a Tokenizer holding a long token, grew past its grid cell instead of truncating. One declaration on GridSpan's base style, grid-template-columns: minmax(0, 1fr), lets the column fill the span without growing to fit its content. The change includes a Grid story and a changeset.",
+    "ferret-scan-760": "For a URL such as ?token=a&next=b, the scanner captured the whole remainder as the secret, which fed the finding hash and suppressions. The match is now split at the &key= separators so each parameter's value is matched on its own, in the same single pass. Values elsewhere, including passwords that contain &x=, are unchanged.",
+    "agent-of-empires-4477": "A large notice timeout made web notices disappear almost at once, because browsers treat a setTimeout delay above 2^31 - 1 ms as zero. The setting is now capped and the web timer clamps its delay to the browser limit, so older saved configs still work. Defaults and the terminal UI are unchanged.",
+    "lodestar-10383": "Before genesis the clock epoch is -1, so the guard in getAttesterDuties returned 400 for epoch 1 to every validator client started early. The guard now compares against the greater of the clock epoch and the genesis epoch, and getPtcDuties got the same change. Two new unit files cover near and distant genesis; no interop devnet was run.",
+    "reth-27899": "Starting with --disable-auth-server still loaded or created a JWT secret file, causing needless disk writes and a startup failure when a configured path was missing. The launcher now skips that file access and uses an in-memory random secret. A launch regression test covers the default and a missing explicit path.",
+}
+
+
+def writeup_details_md(merged: list[dict], shipped: dict) -> str:
+    by_key = {(p["repo"].lower(), p["number"]): p for p in merged}
+    blocks = []
+    for repo, pr, slug, org, project, line in WRITEUP_INDEX:
+        p = by_key.get((repo.lower(), pr))
+        if not p or not (WRITEUPS / f"{slug}.md").exists() or slug not in WRITEUP_SUMMARY:
+            continue
+        rel = (shipped.get(f"{repo}#{pr}") or {}).get("release")
+        links = f"[Read the write-up](writeups/{slug}.md) \u00b7 [View pull request #{pr}]({p['url']})"
+        if rel:
+            links += f" \u00b7 Shipped in [{release_label(rel['tag'])}]({rel['url']})"
+        blocks.append(f"<details>\n<summary><b>{escape(project)}</b> #{pr}: {escape(line)}</summary>\n\n"
+                      f"{WRITEUP_SUMMARY[slug]}\n\n{links}\n\n</details>")
+    return "\n\n".join(blocks)
+
+
 # ---------------------------------------------------------------- shipped-in releases
 
 RELEASE_CACHE = ROOT / "data" / "release-cache.json"
@@ -865,15 +1006,17 @@ def shipped_cell(prs: list[dict], shipped: dict) -> str:
 
 
 def table(groups, wmap, shipped: dict | None = None) -> str:
+    """Three columns when shipped data is shown, so the table fits a phone without sideways scrolling."""
     if shipped is None:
         lines = ["| Organization | Project | Pull requests |", "| --- | --- | --- |"]
     else:
-        lines = ["| Organization | Project | Pull requests | Shipped in |", "| --- | --- | --- | --- |"]
+        lines = ["| Project | Pull requests | Shipped in |", "| --- | --- | --- |"]
     for repo, org, prs in groups:
-        row = f"| {org} | [{repo.split('/')[1]}](https://github.com/{repo}) | {pr_cell(prs, wmap)} |"
-        if shipped is not None:
-            row += f" {shipped_cell(prs, shipped)} |"
-        lines.append(row)
+        link = f"[{repo.split('/')[1]}](https://github.com/{repo})"
+        if shipped is None:
+            lines.append(f"| {org} | {link} | {pr_cell(prs, wmap)} |")
+        else:
+            lines.append(f"| <sub>{org}</sub><br>{link} | {pr_cell(prs, wmap)} | {shipped_cell(prs, shipped)} |")
     return "\n".join(lines)
 
 
@@ -918,6 +1061,7 @@ def main() -> None:
     if len(merged) < prev:
         sys.exit(f"merged count dropped from {prev} to {len(merged)}; refusing to overwrite")
 
+    live = live_status()
     wmap = writeup_map()
     mgroups, ogroups = group_by_project(merged), group_by_project(opened)
 
@@ -942,12 +1086,29 @@ def main() -> None:
             label = release_label(rel["tag"]) if rel else None
             write_if_changed(ASSETS / f"writeup-{row[2]}-phone-{tn}.svg", writeup_row_phone_svg(row, label, t))
 
+    live_md = None
+    if live is not None:
+        items = live_items(opened, live)
+        keep = set()
+        for tn, t in THEMES.items():
+            for i, it in enumerate(items, 1):
+                write_if_changed(ASSETS / f"live-pr-{i:02d}-{tn}.svg", live_row_svg(it, t))
+                write_if_changed(ASSETS / f"live-pr-{i:02d}-phone-{tn}.svg", live_row_phone_svg(it, t))
+                keep |= {f"live-pr-{i:02d}-{tn}.svg", f"live-pr-{i:02d}-phone-{tn}.svg"}
+        for old in sorted(ASSETS.glob("live-pr-*.svg")):
+            if old.name not in keep:
+                old.unlink()
+                changed_files.append(str(old.relative_to(ROOT)))
+        live_md = live_panel_md(items, live_updated(items))
+
     text = README.read_text()
     text = replace_block(text, "in-review-line", in_review_line(ogroups))
     text = replace_block(text, "merged-table", table(mgroups, wmap, shipped))
-    text = replace_block(text, "review-table", table(ogroups, wmap))
+    if live_md is not None:
+        text = replace_block(text, "review-table", live_md)  # else keep yesterday's panel rather than guess
     text = replace_block(text, "stack", stack_table(merged))
     text = replace_block(text, "writeup-index", writeup_index_md(merged))
+    text = replace_block(text, "writeup-details", writeup_details_md(merged, shipped))
     write_if_changed(README, text)
     write_if_changed(SNAPSHOT, json.dumps({"count": len(merged), "open": len(opened)}, indent=2) + "\n")
 

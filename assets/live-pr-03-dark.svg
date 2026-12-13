@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Open pull request: claude-code-action #1902</title>
+<desc id="d">Anthropic claude-code-action pull request 1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review. Checks: None reported.</desc>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
+<clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
+<polygon points="0.0,0.0 238.0,0.0 0.0,35.1" fill="#ffffff" fill-opacity="0.027" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="238.0,0.0 202.7,40.2 0.0,35.1" fill="#ffffff" fill-opacity="0.027" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="238.0,0.0 413.6,0.0 202.7,40.2" fill="#63c6d3" fill-opacity="0.039" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="413.6,0.0 409.7,38.5 202.7,40.2" fill="#ffffff" fill-opacity="0.020" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="413.6,0.0 548.6,0.0 602.7,43.5" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="413.6,0.0 602.7,43.5 409.7,38.5" fill="#63c6d3" fill-opacity="0.016" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="548.6,0.0 805.8,0.0 818.4,49.9" fill="#ffffff" fill-opacity="0.023" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="548.6,0.0 818.4,49.9 602.7,43.5" fill="#63c6d3" fill-opacity="0.036" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="805.8,0.0 1033.2,0.0 969.6,43.6" fill="#63c6d3" fill-opacity="0.007" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="805.8,0.0 969.6,43.6 818.4,49.9" fill="#63c6d3" fill-opacity="0.032" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1033.2,0.0 1200.0,0.0 1200.0,37.5" fill="#63c6d3" fill-opacity="0.040" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1033.2,0.0 1200.0,37.5 969.6,43.6" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,35.1 202.7,40.2 0.0,84.0" fill="#63c6d3" fill-opacity="0.037" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="202.7,40.2 226.3,84.0 0.0,84.0" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="202.7,40.2 409.7,38.5 413.3,84.0" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="202.7,40.2 413.3,84.0 226.3,84.0" fill="#63c6d3" fill-opacity="0.040" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="409.7,38.5 602.7,43.5 413.3,84.0" fill="#ffffff" fill-opacity="0.022" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="602.7,43.5 562.5,84.0 413.3,84.0" fill="#ffffff" fill-opacity="0.034" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="602.7,43.5 818.4,49.9 769.2,84.0" fill="#63c6d3" fill-opacity="0.031" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="602.7,43.5 769.2,84.0 562.5,84.0" fill="#63c6d3" fill-opacity="0.025" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="818.4,49.9 969.6,43.6 769.2,84.0" fill="#63c6d3" fill-opacity="0.020" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="969.6,43.6 1029.9,84.0 769.2,84.0" fill="#ffffff" fill-opacity="0.008" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="969.6,43.6 1200.0,37.5 1200.0,84.0" fill="#ffffff" fill-opacity="0.026" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="969.6,43.6 1200.0,84.0 1029.9,84.0" fill="#63c6d3" fill-opacity="0.018" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
+</g>
+<linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">ANTHROPIC</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">claude-code-action</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">fix: drop empty Bedrock token and runtime-host base…</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #1902</text>
+<text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#8fa8ae">In review</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#8fa8ae">None reported</text>
+<text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>
+</svg>
