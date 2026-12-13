@@ -130,8 +130,14 @@ def replace_block(text: str, name: str, body: str) -> str:
     return pat.sub(lambda m: m.group(1) + "\n" + body + "\n" + m.group(2), text)
 
 
+def phone_sources(base: str) -> str:
+    """Phone-width variants come first, so on narrow screens they win over the desktop sources."""
+    return (f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/{base}-phone-dark.svg">\n'
+            f'  <source media="(max-width: 600px)" srcset="assets/{base}-phone-light.svg">\n')
+
+
 def picture(base: str, alt: str, extra: str = "") -> str:
-    return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/{base}-dark.svg">\n'
+    return (f'<picture>\n{phone_sources(base)}  <source media="(prefers-color-scheme: dark)" srcset="assets/{base}-dark.svg">\n'
             f'  <img src="assets/{base}-light.svg" alt="{escape(alt, {chr(34): "&quot;"})}"{extra}>\n</picture>')
 
 
@@ -212,8 +218,7 @@ def smooth_path(pts: list[tuple[float, float]], k: float, ylim: tuple[float, flo
 
 # ---- stat cards
 
-def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dict) -> str:
-    """One row of four dashboard cards: merged, organizations, in review, shipped in a published release."""
+def _stat_cards(merged: list[dict], opened: list[dict], shipped: dict) -> list[tuple]:
     orgs = sorted({p["owner"] for p in merged}, key=org_rank)
     n_rel = sum(1 for p in merged if (shipped.get(f"{p['repo']}#{p['number']}") or {}).get("release"))
     lead = ", ".join(org_name(o) for o in orgs[:3])
@@ -224,6 +229,12 @@ def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dic
         ("IN REVIEW", str(len(opened)), "", "Open and not yet merged"),
         ("IN A PUBLISHED RELEASE", str(n_rel), f"of {len(merged)}", "Verified against release tags"),
     ]
+    return cards
+
+
+def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dict) -> str:
+    """One row of four dashboard cards: merged, organizations, in review, shipped in a published release."""
+    cards = _stat_cards(merged, opened, shipped)
     W, H, gap = 1200, 148, 20
     cw = (W - gap * 3) / 4
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
@@ -245,14 +256,19 @@ def stat_cards_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dic
 
 # ---- merged by organization (horizontal bars)
 
-def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
-    """Minimal horizontal bar chart of merged pull requests by organization, in the stat-card style. No dots or nodes."""
+def _org_rows(merged: list[dict]) -> list[tuple[str, int]]:
     counts: dict[str, int] = defaultdict(int)
     for p in merged:
         counts[p["owner"]] += 1
     others = sorted([o for o in counts if o.lower() != "nvidia"], key=lambda o: (-counts[o], org_name(o).lower()))
     rows: list[tuple[str, int]] = [(org_name(o), counts[o]) for o in counts if o.lower() == "nvidia"]
     rows += [(org_name(o), counts[o]) for o in others]
+    return rows
+
+
+def org_bars_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
+    """Minimal horizontal bar chart of merged pull requests by organization, in the stat-card style. No dots or nodes."""
+    rows = _org_rows(merged)
 
     W, row_h = 1200, 54
     head, bot = 114, 14
@@ -403,7 +419,7 @@ def writeup_index_md(merged: list[dict]) -> str:
     for repo, pr, slug, org, project, line in WRITEUP_INDEX:
         if (repo.lower(), pr) not in have or not (WRITEUPS / f"{slug}.md").exists():
             continue
-        lines.append(f'<a href="writeups/{slug}.md"><picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-{slug}-dark.svg">\n'
+        lines.append(f'<a href="writeups/{slug}.md"><picture>\n{phone_sources(f"writeup-{slug}")}  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-{slug}-dark.svg">\n'
                      f'  <img src="assets/writeup-{slug}-light.svg" alt="{esc_attr(f"{project} pull request #{pr}: {line}")}" width="100%">\n</picture></a>')
     lines.append("</p>")
     return "\n".join(lines)
@@ -552,6 +568,165 @@ def banner_svg(t: dict, tn: str, name: str, index: str, title: str, sub: str) ->
     s += f'<line x1="{94 + nlen + 20:.0f}" y1="41" x2="{min(x0 - 10, 94 + nlen + 220):.0f}" y2="41" stroke="url(#rule)" stroke-width="1"/>\n'
     s += f'</g>\n<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{BANNER_BORDER[tn]}"/>\n'
     s += glass_edge("gx", 0, 0, W, H, 14, {**t, "panel": "#060c0d"}) + "</svg>\n"
+    return s
+
+
+# ---------------------------------------------------------------- phone variants
+# Compact 320-wide versions of every wide graphic, selected in the README with a (max-width: 600px) <source>.
+# Same obsidian style and palette; items are stacked so text stays at a normal reading size on a phone.
+PW = 320
+
+
+def wrap_px(text: str, fs: float, maxw: float, k: float = 0.55) -> list[str]:
+    import textwrap
+    return textwrap.wrap(text, max(8, int(maxw / (fs * k))))
+
+
+def phone_head(h: int, title: str, desc: str, vb_y: int = 0, vb_h: int | None = None) -> str:
+    vh = vb_h if vb_h is not None else h
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{PW}" height="{vh}" viewBox="0 {vb_y} {PW} {vh}" role="img" '
+            f'aria-labelledby="t d" font-family="{FONT}">\n<title id="t">{escape(title)}</title>\n<desc id="d">{escape(desc)}</desc>\n')
+
+
+def stat_cards_phone_svg(merged: list[dict], opened: list[dict], shipped: dict, t: dict) -> str:
+    cards = _stat_cards(merged, opened, shipped)
+    gap, ch = 12, 132
+    cw = (PW - gap) / 2
+    H = ch * 2 + gap
+    s = phone_head(H, "Open-source summary", "; ".join(f"{c[1]} {c[0].lower()}" for c in cards))
+    for i, (label, num, suffix, note) in enumerate(cards):
+        x, y = (i % 2) * (cw + gap), (i // 2) * (ch + gap)
+        s += f'<g transform="translate(0,{y})">\n'
+        s += f'<rect x="{x + 0.5:.1f}" y="0.5" width="{cw - 1:.1f}" height="{ch - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+        s += glass_fill(f"gp{i}", x, 0, cw, ch, 12, t, f"stat-{i}")
+        for k, ln in enumerate(wrap_px(label, 10.5, cw - 32, 0.70)[:2]):
+            s += f'<text x="{x + 16:.1f}" y="{26 + 14 * k}" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="{t["muted"]}">{escape(ln)}</text>\n'
+        s += (f'<text x="{x + 16:.1f}" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="{t["text"]}">{num}'
+              + (f'<tspan dx="6" font-size="14" font-weight="400" letter-spacing="0" fill="{t["muted"]}">{suffix}</tspan>' if suffix else "")
+              + '</text>\n')
+        for k, ln in enumerate(wrap_px(note, 12, cw - 32)[:2]):
+            s += f'<text x="{x + 16:.1f}" y="{108 + 15 * k}" font-size="12" fill="{t["muted"]}">{escape(ln)}</text>\n'
+        s += '</g>\n'
+    return s + "</svg>\n"
+
+
+def org_bars_phone_svg(merged: list[dict], opened: list[dict], t: dict) -> str:
+    rows = _org_rows(merged)
+    row_h, top = 42, 96
+    H = top + row_h * (len(rows) - 1) + 16 + 20
+    lx0, lx1 = 16.0, 262.0
+    vmax = max(c for _, c in rows) or 1
+    s = phone_head(H, "Merged pull requests by organization", "; ".join(f"{n} {c}" for n, c in rows))
+    s += (f'<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{t["bar_bot"]}"/>'
+          f'<stop offset="1" stop-color="{t["bar_top"]}"/></linearGradient></defs>\n')
+    s += f'<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gbp", 0, 0, PW, H, 12, t, "bars")
+    s += f'<text x="16" y="30" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="{t["muted"]}">MERGED BY ORGANIZATION</text>\n'
+    if opened:
+        s += f'<text x="{PW - 16}" y="30" font-size="12" text-anchor="end" fill="{t["muted"]}">{len(opened)} in review</text>\n'
+    s += f'<text x="16" y="54" font-size="16" font-weight="600" fill="{t["text"]}">Upstream pull requests merged</text>\n'
+    s += f'<line x1="16" y1="68" x2="{PW - 16}" y2="68" stroke="{t["border"]}" stroke-opacity="0.8"/>\n'
+    for i, (name, c) in enumerate(rows):
+        ry = top + row_h * i
+        bw = q((lx1 - lx0) * c / vmax)
+        s += f'<text x="16" y="{ry}" font-size="13" font-weight="500" fill="{t["text"]}">{escape(name)}</text>\n'
+        s += f'<rect x="{lx0}" y="{ry + 8}" width="{max(bw, 10):.1f}" height="8" rx="4" fill="url(#bar)"/>\n'
+        s += f'<text x="{lx0 + max(bw, 10) + 8:.1f}" y="{ry + 16}" font-size="13" font-weight="600" fill="{t["text"]}">{c}</text>\n'
+    return s + "</svg>\n"
+
+
+def flow_phone_svg(t: dict) -> str:
+    summary = " ".join(f"{n}. {' '.join(tl)}: {body}" for n, tl, body, _ in FLOW_STEPS)
+    blocks, y = [], 10
+    for num, title, body, icon in FLOW_STEPS:
+        lines = wrap_px(body, 13, PW - 40)
+        h = 78 + 19 * len(lines) + 18
+        blocks.append((y, h, num, " ".join(title), lines, icon))
+        y += h
+    H = y + 6
+    s = phone_head(H, "How I work: four steps", summary)
+    s += f'<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("gfp", 0, 0, PW, H, 12, t, "flow")
+    for i, (y0, h, num, title, lines, icon) in enumerate(blocks):
+        if i:
+            s += f'<line x1="20" y1="{y0}" x2="{PW - 20}" y2="{y0}" stroke="{t["border"]}"/>\n'
+        s += f'<text x="20" y="{y0 + 30}" font-size="12" font-weight="600" letter-spacing="2" fill="{t["accent"]}">{num}</text>\n'
+        s += (f'<g transform="translate({PW - 20 - 24},{y0 + 14})" fill="none" stroke="{t["accent"]}" stroke-width="1.5" '
+              f'stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85">{FLOW_ICONS[icon]}</g>\n')
+        s += f'<text x="20" y="{y0 + 56}" font-size="16" font-weight="600" fill="{t["text"]}">{escape(title)}</text>\n'
+        for k, ln in enumerate(lines):
+            s += f'<text x="20" y="{y0 + 80 + 19 * k}" font-size="13" fill="{t["muted"]}">{escape(ln)}</text>\n'
+    return s + "</svg>\n"
+
+
+def writeup_row_phone_svg(row: tuple, status: str | None, t: dict) -> str:
+    repo, pr, slug, org, project, line = row
+    H, PAD = 134, 8
+    s = phone_head(H, f"Write-up: {project} pull request #{pr}",
+                   f"{org} {project}, pull request {pr}. {line} " + (f"Shipped in {status}." if status else "Not yet in a published release."),
+                   vb_h=H + PAD)
+    s += f'<defs>{halo_def(t, "rh")}</defs>\n'
+    s += f'<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>\n'
+    s += glass_fill("grp", 0, 0, PW, H, 12, t, f"row-{slug}")
+    s += f'<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="{t["muted"]}">{escape(org.upper())}</text>\n'
+    s += f'<text x="16" y="49" font-size="17" font-weight="600" fill="{t["text"]}">{escape(project)}</text>\n'
+    s += row_motif(slug, 232, 14, 72, 26, t)
+    for k, ln in enumerate(wrap_px(line, 13, PW - 32, 0.56)[:2]):
+        s += f'<text x="16" y="{73 + 18 * k}" font-size="13" fill="{t["text"]}">{escape(ln)}</text>\n'
+    s += f'<line x1="16" y1="104" x2="{PW - 16}" y2="104" stroke="{t["border"]}" stroke-opacity="0.8"/>\n'
+    rel = (f'<tspan fill="{t["accent"]}" font-weight="600">Shipped in {escape(status)}</tspan>' if status
+           else f'<tspan>Not yet in a release</tspan>')
+    s += f'<text x="16" y="123" font-size="12" fill="{t["muted"]}">#{pr}  \u00b7  {rel}</text>\n'
+    s += f'<text x="{PW - 16}" y="123" font-size="12" font-weight="600" text-anchor="end" fill="{t["accent"]}">Case study \u2192</text>\n'
+    return s + "</svg>\n"
+
+
+def banner_phone_svg(t: dict, tn: str, name: str, index: str, title: str, sub: str) -> str:
+    rng = rng_for(f"banner-phone-{name}")
+    H, pad, node = 64, 24, "#63c6d3"
+    x0 = 238.0
+    cols, rows = 4 + pick(rng, 2), 3
+    pts: list[tuple[float, float]] = []
+    for c in range(cols):
+        for r in range(rows):
+            if rng.random() < 0.25:
+                continue
+            x = x0 + (PW - 14 - x0) * (c + 0.5) / cols + rr(rng, -0.3, 0.3) * (PW - x0) / cols
+            y = 10 + (H - 20) * (r + 0.5) / rows + rr(rng, -5, 5)
+            pts.append((q(clamp(x, x0, PW - 10)), q(clamp(y, 8, H - 8))))
+    edges: set[tuple[int, int]] = set()
+    for i, (x, y) in enumerate(pts):
+        near = sorted(((math.hypot(x - a, y - b), j) for j, (a, b) in enumerate(pts) if j != i))[:2]
+        for d, j in near:
+            if d < 38:
+                edges.add((min(i, j), max(i, j)))
+    order = sorted(range(len(pts)), key=lambda i: pts[i][0])
+    bright = {order[len(order) // 3 + pick(rng, max(1, len(order) // 3))]} if order else set()
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{PW}" height="{H + pad}" viewBox="0 {-pad} {PW} {H + pad}" '
+         f'role="presentation" aria-hidden="true" font-family="{FONT}">\n')
+    s += (f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#050b0c"/>'
+          f'<stop offset="0.45" stop-color="#0a1d21"/><stop offset="1" stop-color="#061214"/></linearGradient>'
+          f'<radialGradient id="lg" cx="0.22" cy="0.5" r="0.5"><stop offset="0" stop-color="{node}" stop-opacity="0.16"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
+          f'<radialGradient id="halo"><stop offset="0" stop-color="{node}" stop-opacity="0.5"/><stop offset="0.45" stop-color="{node}" stop-opacity="0.16"/>'
+          f'<stop offset="1" stop-color="{node}" stop-opacity="0"/></radialGradient>'
+          f'<clipPath id="c"><rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12"/></clipPath></defs>\n')
+    s += f'<g clip-path="url(#c)">\n<rect width="{PW}" height="{H}" fill="url(#bg)"/>\n<rect width="{PW}" height="{H}" fill="url(#lg)"/>\n'
+    s += glass_fill("gx", 0, 0, PW, H, 12, t, f"banner-{name}", edge=False, clip=False)
+    for a, b in sorted(edges):
+        s += (f'<line x1="{pts[a][0]:.1f}" y1="{pts[a][1]:.1f}" x2="{pts[b][0]:.1f}" y2="{pts[b][1]:.1f}" stroke="{node}" '
+              f'stroke-width="1" stroke-opacity="{round(rr(rng, 0.25, 0.45), 2)}"/>\n')
+    for i, (x, y) in enumerate(pts):
+        if i in bright:
+            s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="url(#halo)"/>\n<circle cx="{x:.1f}" cy="{y:.1f}" r="2.8" fill="{node}"/>\n'
+        else:
+            s += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{round(rr(rng, 1.4, 2.2), 1)}" fill="{node}" fill-opacity="{round(rr(rng, 0.55, 0.85), 2)}"/>\n'
+    s += f'<text x="16" y="38" font-size="12" font-weight="500" letter-spacing="2" fill="{node}" fill-opacity="0.9">{index}</text>\n'
+    s += f'<line x1="42" y1="20" x2="42" y2="46" stroke="{node}" stroke-opacity="0.35"/>\n'
+    s += f'<text x="54" y="30" font-size="14" font-weight="500" letter-spacing="3" fill="#e8f1f3">{escape(title)}</text>\n'
+    s += f'<text x="54" y="48" font-size="10.5" font-weight="300" letter-spacing="0.6" fill="#8fa8ae">{escape(sub)}</text>\n'
+    s += f'</g>\n<rect x="0.5" y="0.5" width="{PW - 1}" height="{H - 1}" rx="12" fill="none" stroke="{BANNER_BORDER[tn]}"/>\n'
+    s += glass_edge("gx", 0, 0, PW, H, 12, {**t, "panel": "#060c0d"}) + "</svg>\n"
     return s
 
 
@@ -757,6 +932,15 @@ def main() -> None:
             label = release_label(rel["tag"]) if rel else None
             write_if_changed(ASSETS / f"writeup-{row[2]}-{tn}.svg", writeup_row_svg(row, label, t))
         write_if_changed(ASSETS / f"how-i-work-{tn}.svg", flow_svg(t))
+        write_if_changed(ASSETS / f"stats-phone-{tn}.svg", stat_cards_phone_svg(merged, opened, shipped, t))
+        write_if_changed(ASSETS / f"merged-by-org-phone-{tn}.svg", org_bars_phone_svg(merged, opened, t))
+        write_if_changed(ASSETS / f"how-i-work-phone-{tn}.svg", flow_phone_svg(t))
+        for bname, bidx, btitle, bsub in BANNER_SPECS:
+            write_if_changed(ASSETS / f"banner-{bname}-phone-{tn}.svg", banner_phone_svg(t, tn, bname, bidx, btitle, bsub))
+        for row in WRITEUP_INDEX:
+            rel = (shipped.get(f"{row[0]}#{row[1]}") or {}).get("release")
+            label = release_label(rel["tag"]) if rel else None
+            write_if_changed(ASSETS / f"writeup-{row[2]}-phone-{tn}.svg", writeup_row_phone_svg(row, label, t))
 
     text = README.read_text()
     text = replace_block(text, "in-review-line", in_review_line(ogroups))

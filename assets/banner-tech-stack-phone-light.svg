@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="88" viewBox="0 -24 320 88" role="presentation" aria-hidden="true" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#050b0c"/><stop offset="0.45" stop-color="#0a1d21"/><stop offset="1" stop-color="#061214"/></linearGradient><radialGradient id="lg" cx="0.22" cy="0.5" r="0.5"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient><radialGradient id="halo"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.5"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient><clipPath id="c"><rect x="0.5" y="0.5" width="319" height="63" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="320" height="64" fill="url(#bg)"/>
+<rect width="320" height="64" fill="url(#lg)"/>
+<polygon points="0.0,0.0 90.5,0.0 111.6,39.6" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 111.6,39.6 0.0,38.8" fill="#0a7f90" fill-opacity="0.034" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="90.5,0.0 221.0,0.0 236.7,28.5" fill="#17262b" fill-opacity="0.006" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="90.5,0.0 236.7,28.5 111.6,39.6" fill="#0a7f90" fill-opacity="0.042" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="221.0,0.0 320.0,0.0 320.0,36.2" fill="#0a7f90" fill-opacity="0.005" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="221.0,0.0 320.0,36.2 236.7,28.5" fill="#17262b" fill-opacity="0.019" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,38.8 111.6,39.6 132.9,64.0" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,38.8 132.9,64.0 0.0,64.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="111.6,39.6 236.7,28.5 132.9,64.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="236.7,28.5 193.7,64.0 132.9,64.0" fill="#0a7f90" fill-opacity="0.031" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="236.7,28.5 320.0,36.2 193.7,64.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,36.2 320.0,64.0 193.7,64.0" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gxv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="64.0" fill="url(#gxv)"/>
+<line x1="245.0" y1="18.5" x2="244.0" y2="36.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.27"/>
+<line x1="245.0" y1="18.5" x2="245.0" y2="42.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.4"/>
+<line x1="244.0" y1="36.5" x2="245.0" y2="42.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.34"/>
+<line x1="272.0" y1="29.5" x2="271.5" y2="51.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.38"/>
+<line x1="272.0" y1="29.5" x2="286.0" y2="16.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.44"/>
+<line x1="272.0" y1="29.5" x2="282.5" y2="29.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.29"/>
+<line x1="271.5" y1="51.0" x2="288.0" y2="51.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.29"/>
+<line x1="286.0" y1="16.0" x2="282.5" y2="29.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.31"/>
+<line x1="286.0" y1="16.0" x2="302.5" y2="20.0" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.45"/>
+<line x1="282.5" y1="29.0" x2="297.5" y2="36.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.44"/>
+<line x1="288.0" y1="51.0" x2="302.5" y2="49.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.27"/>
+<line x1="302.5" y1="20.0" x2="297.5" y2="36.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.34"/>
+<line x1="297.5" y1="36.5" x2="302.5" y2="49.5" stroke="#63c6d3" stroke-width="1" stroke-opacity="0.31"/>
+<circle cx="245.0" cy="18.5" r="1.8" fill="#63c6d3" fill-opacity="0.58"/>
+<circle cx="244.0" cy="36.5" r="1.6" fill="#63c6d3" fill-opacity="0.61"/>
+<circle cx="245.0" cy="42.5" r="2.2" fill="#63c6d3" fill-opacity="0.61"/>
+<circle cx="272.0" cy="29.5" r="1.4" fill="#63c6d3" fill-opacity="0.72"/>
+<circle cx="271.5" cy="51.0" r="2.2" fill="#63c6d3" fill-opacity="0.6"/>
+<circle cx="286.0" cy="16.0" r="1.5" fill="#63c6d3" fill-opacity="0.81"/>
+<circle cx="282.5" cy="29.0" r="8" fill="url(#halo)"/>
+<circle cx="282.5" cy="29.0" r="2.8" fill="#63c6d3"/>
+<circle cx="288.0" cy="51.0" r="1.9" fill="#63c6d3" fill-opacity="0.61"/>
+<circle cx="302.5" cy="20.0" r="1.7" fill="#63c6d3" fill-opacity="0.71"/>
+<circle cx="297.5" cy="36.5" r="2.0" fill="#63c6d3" fill-opacity="0.67"/>
+<circle cx="302.5" cy="49.5" r="2.0" fill="#63c6d3" fill-opacity="0.84"/>
+<text x="16" y="38" font-size="12" font-weight="500" letter-spacing="2" fill="#63c6d3" fill-opacity="0.9">04</text>
+<line x1="42" y1="20" x2="42" y2="46" stroke="#63c6d3" stroke-opacity="0.35"/>
+<text x="54" y="30" font-size="14" font-weight="500" letter-spacing="3" fill="#e8f1f3">TECH STACK</text>
+<text x="54" y="48" font-size="10.5" font-weight="300" letter-spacing="0.6" fill="#8fa8ae">Languages and tools</text>
+</g>
+<rect x="0.5" y="0.5" width="319" height="63" rx="12" fill="none" stroke="#1a3a41"/>
+<linearGradient id="gxs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="64.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="62.8" rx="12" fill="none" stroke="url(#gxs)" stroke-width="1.2"/>
+</svg>

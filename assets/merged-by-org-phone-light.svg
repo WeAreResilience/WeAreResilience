@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="468" viewBox="0 0 320 468" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Merged pull requests by organization</title>
+<desc id="d">NVIDIA 15; Anthropic 3; Meta 3; agent-of-empires 2; AWS Labs 1; ChainSafe 1; Cloudflare 1; Microsoft 1; Paradigm 1</desc>
+<defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0a7f90"/><stop offset="1" stop-color="#12a5b8"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="319" height="467" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gbpc"><rect x="0.0" y="0.0" width="320.0" height="468.0" rx="12"/></clipPath><g clip-path="url(#gbpc)">
+<polygon points="0.0,0.0 98.6,0.0 0.0,90.6" fill="#17262b" fill-opacity="0.006" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="98.6,0.0 84.9,57.6 0.0,90.6" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="98.6,0.0 224.2,0.0 84.9,57.6" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="224.2,0.0 203.5,69.7 84.9,57.6" fill="#0a7f90" fill-opacity="0.024" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="224.2,0.0 320.0,0.0 320.0,82.6" fill="#0a7f90" fill-opacity="0.037" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="224.2,0.0 320.0,82.6 203.5,69.7" fill="#0a7f90" fill-opacity="0.047" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,90.6 84.9,57.6 0.0,157.8" fill="#0a7f90" fill-opacity="0.048" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.9,57.6 105.3,175.2 0.0,157.8" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.9,57.6 203.5,69.7 190.4,148.1" fill="#0a7f90" fill-opacity="0.010" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.9,57.6 190.4,148.1 105.3,175.2" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="203.5,69.7 320.0,82.6 190.4,148.1" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,82.6 320.0,152.5 190.4,148.1" fill="#0a7f90" fill-opacity="0.010" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,157.8 105.3,175.2 96.2,238.7" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,157.8 96.2,238.7 0.0,235.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="105.3,175.2 190.4,148.1 96.2,238.7" fill="#0a7f90" fill-opacity="0.046" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="190.4,148.1 196.2,250.8 96.2,238.7" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="190.4,148.1 320.0,152.5 196.2,250.8" fill="#0a7f90" fill-opacity="0.024" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,152.5 320.0,224.5 196.2,250.8" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,235.0 96.2,238.7 105.1,323.5" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,235.0 105.1,323.5 0.0,312.5" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="96.2,238.7 196.2,250.8 105.1,323.5" fill="#0a7f90" fill-opacity="0.018" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="196.2,250.8 235.0,332.6 105.1,323.5" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="196.2,250.8 320.0,224.5 320.0,304.2" fill="#0a7f90" fill-opacity="0.048" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="196.2,250.8 320.0,304.2 235.0,332.6" fill="#0a7f90" fill-opacity="0.047" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,312.5 105.1,323.5 93.5,407.3" fill="#0a7f90" fill-opacity="0.005" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,312.5 93.5,407.3 0.0,391.9" fill="#0a7f90" fill-opacity="0.013" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="105.1,323.5 235.0,332.6 194.9,386.8" fill="#17262b" fill-opacity="0.021" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="105.1,323.5 194.9,386.8 93.5,407.3" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="235.0,332.6 320.0,304.2 194.9,386.8" fill="#17262b" fill-opacity="0.019" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,304.2 320.0,383.8 194.9,386.8" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,391.9 93.5,407.3 109.4,468.0" fill="#17262b" fill-opacity="0.010" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,391.9 109.4,468.0 0.0,468.0" fill="#17262b" fill-opacity="0.026" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="93.5,407.3 194.9,386.8 109.4,468.0" fill="#17262b" fill-opacity="0.024" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="194.9,386.8 228.1,468.0 109.4,468.0" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="194.9,386.8 320.0,383.8 228.1,468.0" fill="#17262b" fill-opacity="0.011" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,383.8 320.0,468.0 228.1,468.0" fill="#0a7f90" fill-opacity="0.048" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gbpv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="468.0" fill="url(#gbpv)"/>
+</g>
+<linearGradient id="gbps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="468.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="466.8" rx="12" fill="none" stroke="url(#gbps)" stroke-width="1.2"/>
+<text x="16" y="30" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">MERGED BY ORGANIZATION</text>
+<text x="304" y="30" font-size="12" text-anchor="end" fill="#566c73">7 in review</text>
+<text x="16" y="54" font-size="16" font-weight="600" fill="#17262b">Upstream pull requests merged</text>
+<line x1="16" y1="68" x2="304" y2="68" stroke="#c9dde1" stroke-opacity="0.8"/>
+<text x="16" y="96" font-size="13" font-weight="500" fill="#17262b">NVIDIA</text>
+<rect x="16.0" y="104" width="246.0" height="8" rx="4" fill="url(#bar)"/>
+<text x="270.0" y="112" font-size="13" font-weight="600" fill="#17262b">15</text>
+<text x="16" y="138" font-size="13" font-weight="500" fill="#17262b">Anthropic</text>
+<rect x="16.0" y="146" width="49.0" height="8" rx="4" fill="url(#bar)"/>
+<text x="73.0" y="154" font-size="13" font-weight="600" fill="#17262b">3</text>
+<text x="16" y="180" font-size="13" font-weight="500" fill="#17262b">Meta</text>
+<rect x="16.0" y="188" width="49.0" height="8" rx="4" fill="url(#bar)"/>
+<text x="73.0" y="196" font-size="13" font-weight="600" fill="#17262b">3</text>
+<text x="16" y="222" font-size="13" font-weight="500" fill="#17262b">agent-of-empires</text>
+<rect x="16.0" y="230" width="33.0" height="8" rx="4" fill="url(#bar)"/>
+<text x="57.0" y="238" font-size="13" font-weight="600" fill="#17262b">2</text>
+<text x="16" y="264" font-size="13" font-weight="500" fill="#17262b">AWS Labs</text>
+<rect x="16.0" y="272" width="16.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="40.5" y="280" font-size="13" font-weight="600" fill="#17262b">1</text>
+<text x="16" y="306" font-size="13" font-weight="500" fill="#17262b">ChainSafe</text>
+<rect x="16.0" y="314" width="16.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="40.5" y="322" font-size="13" font-weight="600" fill="#17262b">1</text>
+<text x="16" y="348" font-size="13" font-weight="500" fill="#17262b">Cloudflare</text>
+<rect x="16.0" y="356" width="16.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="40.5" y="364" font-size="13" font-weight="600" fill="#17262b">1</text>
+<text x="16" y="390" font-size="13" font-weight="500" fill="#17262b">Microsoft</text>
+<rect x="16.0" y="398" width="16.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="40.5" y="406" font-size="13" font-weight="600" fill="#17262b">1</text>
+<text x="16" y="432" font-size="13" font-weight="500" fill="#17262b">Paradigm</text>
+<rect x="16.0" y="440" width="16.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="40.5" y="448" font-size="13" font-weight="600" fill="#17262b">1</text>
+</svg>

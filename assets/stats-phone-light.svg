@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="276" viewBox="0 0 320 276" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Open-source summary</title>
+<desc id="d">28 merged pull requests; 9 organizations; 7 in review; 18 in a published release</desc>
+<g transform="translate(0,0)">
+<rect x="0.5" y="0.5" width="153.0" height="131" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gp0c"><rect x="0.0" y="0.0" width="154.0" height="132.0" rx="12"/></clipPath><g clip-path="url(#gp0c)">
+<polygon points="0.0,0.0 64.3,0.0 0.0,64.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="64.3,0.0 37.7,81.8 0.0,64.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="64.3,0.0 97.3,0.0 37.7,81.8" fill="#0a7f90" fill-opacity="0.030" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="97.3,0.0 106.8,48.6 37.7,81.8" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="97.3,0.0 154.0,0.0 106.8,48.6" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="154.0,0.0 154.0,77.5 106.8,48.6" fill="#0a7f90" fill-opacity="0.018" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,64.0 37.7,81.8 62.3,132.0" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,64.0 62.3,132.0 0.0,132.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="37.7,81.8 106.8,48.6 111.4,132.0" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="37.7,81.8 111.4,132.0 62.3,132.0" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="106.8,48.6 154.0,77.5 154.0,132.0" fill="#0a7f90" fill-opacity="0.049" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="106.8,48.6 154.0,132.0 111.4,132.0" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gp0v" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="154.0" height="132.0" fill="url(#gp0v)"/>
+</g>
+<linearGradient id="gp0s" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="107.8" y2="132.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="152.8" height="130.8" rx="12" fill="none" stroke="url(#gp0s)" stroke-width="1.2"/>
+<text x="16.0" y="26" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">MERGED PULL</text>
+<text x="16.0" y="40" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">REQUESTS</text>
+<text x="16.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#17262b">28</text>
+<text x="16.0" y="108" font-size="12" fill="#566c73">Into projects</text>
+<text x="16.0" y="123" font-size="12" fill="#566c73">owned by others</text>
+</g>
+<g transform="translate(0,0)">
+<rect x="166.5" y="0.5" width="153.0" height="131" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gp1c"><rect x="166.0" y="0.0" width="154.0" height="132.0" rx="12"/></clipPath><g clip-path="url(#gp1c)">
+<polygon points="166.0,0.0 211.2,0.0 207.7,52.8" fill="#0a7f90" fill-opacity="0.034" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="166.0,0.0 207.7,52.8 166.0,76.6" fill="#17262b" fill-opacity="0.026" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="211.2,0.0 265.4,0.0 269.6,53.2" fill="#0a7f90" fill-opacity="0.049" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="211.2,0.0 269.6,53.2 207.7,52.8" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="265.4,0.0 320.0,0.0 269.6,53.2" fill="#0a7f90" fill-opacity="0.043" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,0.0 320.0,51.4 269.6,53.2" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="166.0,76.6 207.7,52.8 210.5,132.0" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="166.0,76.6 210.5,132.0 166.0,132.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="207.7,52.8 269.6,53.2 210.5,132.0" fill="#0a7f90" fill-opacity="0.030" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="269.6,53.2 261.4,132.0 210.5,132.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="269.6,53.2 320.0,51.4 261.4,132.0" fill="#0a7f90" fill-opacity="0.039" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,51.4 320.0,132.0 261.4,132.0" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gp1v" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="166.0" y="0.0" width="154.0" height="132.0" fill="url(#gp1v)"/>
+</g>
+<linearGradient id="gp1s" gradientUnits="userSpaceOnUse" x1="166.0" y1="0.0" x2="273.8" y2="132.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="166.6" y="0.6" width="152.8" height="130.8" rx="12" fill="none" stroke="url(#gp1s)" stroke-width="1.2"/>
+<text x="182.0" y="26" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">ORGANIZATIONS</text>
+<text x="182.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#17262b">9</text>
+<text x="182.0" y="108" font-size="12" fill="#566c73">NVIDIA, Anthropic,</text>
+<text x="182.0" y="123" font-size="12" fill="#566c73">Meta and 6 more</text>
+</g>
+<g transform="translate(0,144)">
+<rect x="0.5" y="0.5" width="153.0" height="131" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gp2c"><rect x="0.0" y="0.0" width="154.0" height="132.0" rx="12"/></clipPath><g clip-path="url(#gp2c)">
+<polygon points="0.0,0.0 49.4,0.0 0.0,57.8" fill="#0a7f90" fill-opacity="0.034" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="49.4,0.0 52.6,74.3 0.0,57.8" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="49.4,0.0 102.3,0.0 110.7,77.7" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="49.4,0.0 110.7,77.7 52.6,74.3" fill="#0a7f90" fill-opacity="0.046" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="102.3,0.0 154.0,0.0 154.0,58.0" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="102.3,0.0 154.0,58.0 110.7,77.7" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,57.8 52.6,74.3 0.0,132.0" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="52.6,74.3 60.7,132.0 0.0,132.0" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="52.6,74.3 110.7,77.7 60.7,132.0" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="110.7,77.7 101.7,132.0 60.7,132.0" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="110.7,77.7 154.0,58.0 101.7,132.0" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="154.0,58.0 154.0,132.0 101.7,132.0" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gp2v" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="154.0" height="132.0" fill="url(#gp2v)"/>
+</g>
+<linearGradient id="gp2s" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="107.8" y2="132.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="152.8" height="130.8" rx="12" fill="none" stroke="url(#gp2s)" stroke-width="1.2"/>
+<text x="16.0" y="26" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">IN REVIEW</text>
+<text x="16.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#17262b">7</text>
+<text x="16.0" y="108" font-size="12" fill="#566c73">Open and not yet</text>
+<text x="16.0" y="123" font-size="12" fill="#566c73">merged</text>
+</g>
+<g transform="translate(0,144)">
+<rect x="166.5" y="0.5" width="153.0" height="131" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gp3c"><rect x="166.0" y="0.0" width="154.0" height="132.0" rx="12"/></clipPath><g clip-path="url(#gp3c)">
+<polygon points="166.0,0.0 229.1,0.0 166.0,72.8" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="229.1,0.0 204.2,74.0 166.0,72.8" fill="#0a7f90" fill-opacity="0.023" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="229.1,0.0 270.5,0.0 278.6,52.0" fill="#0a7f90" fill-opacity="0.041" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="229.1,0.0 278.6,52.0 204.2,74.0" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="270.5,0.0 320.0,0.0 278.6,52.0" fill="#0a7f90" fill-opacity="0.013" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,0.0 320.0,55.0 278.6,52.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="166.0,72.8 204.2,74.0 166.0,132.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="204.2,74.0 203.3,132.0 166.0,132.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="204.2,74.0 278.6,52.0 278.9,132.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="204.2,74.0 278.9,132.0 203.3,132.0" fill="#17262b" fill-opacity="0.021" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="278.6,52.0 320.0,55.0 278.9,132.0" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,55.0 320.0,132.0 278.9,132.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gp3v" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="166.0" y="0.0" width="154.0" height="132.0" fill="url(#gp3v)"/>
+</g>
+<linearGradient id="gp3s" gradientUnits="userSpaceOnUse" x1="166.0" y1="0.0" x2="273.8" y2="132.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="166.6" y="0.6" width="152.8" height="130.8" rx="12" fill="none" stroke="url(#gp3s)" stroke-width="1.2"/>
+<text x="182.0" y="26" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">IN A PUBLISHED</text>
+<text x="182.0" y="40" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">RELEASE</text>
+<text x="182.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#17262b">18<tspan dx="6" font-size="14" font-weight="400" letter-spacing="0" fill="#566c73">of 28</tspan></text>
+<text x="182.0" y="108" font-size="12" fill="#566c73">Verified against</text>
+<text x="182.0" y="123" font-size="12" fill="#566c73">release tags</text>
+</g>
+</svg>

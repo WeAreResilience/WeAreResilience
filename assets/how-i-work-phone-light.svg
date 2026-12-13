@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="685" viewBox="0 0 320 685" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How I work: four steps</title>
+<desc id="d">01. Understand the issue: Read the issue, the contributing guide and the project's conventions before changing anything. 02. Scoped fix: One issue, one pull request. The smallest change that fixes the problem and matches how the project writes code. 03. Tests and mutation checks: The new test fails on the old code and passes on the fix. Each covered branch is broken in turn to confirm a test catches it. 04. Evidence in the pull request: The description says what was wrong, what changed and exactly how it was tested, so a maintainer can review it quickly.</desc>
+<rect x="0.5" y="0.5" width="319" height="684" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="gfpc"><rect x="0.0" y="0.0" width="320.0" height="685.0" rx="12"/></clipPath><g clip-path="url(#gfpc)">
+<polygon points="0.0,0.0 84.6,0.0 0.0,65.6" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.6,0.0 116.4,89.0 0.0,65.6" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.6,0.0 240.5,0.0 239.3,56.0" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="84.6,0.0 239.3,56.0 116.4,89.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="240.5,0.0 320.0,0.0 239.3,56.0" fill="#17262b" fill-opacity="0.021" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,0.0 320.0,96.3 239.3,56.0" fill="#0a7f90" fill-opacity="0.035" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,65.6 116.4,89.0 97.0,163.4" fill="#17262b" fill-opacity="0.019" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,65.6 97.0,163.4 0.0,165.8" fill="#17262b" fill-opacity="0.011" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="116.4,89.0 239.3,56.0 183.7,157.4" fill="#0a7f90" fill-opacity="0.031" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="116.4,89.0 183.7,157.4 97.0,163.4" fill="#17262b" fill-opacity="0.008" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="239.3,56.0 320.0,96.3 183.7,157.4" fill="#17262b" fill-opacity="0.024" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,96.3 320.0,147.5 183.7,157.4" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,165.8 97.0,163.4 0.0,238.5" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="97.0,163.4 91.5,213.9 0.0,238.5" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="97.0,163.4 183.7,157.4 91.5,213.9" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="183.7,157.4 209.8,211.5 91.5,213.9" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="183.7,157.4 320.0,147.5 320.0,213.2" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="183.7,157.4 320.0,213.2 209.8,211.5" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,238.5 91.5,213.9 0.0,297.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="91.5,213.9 87.0,320.8 0.0,297.0" fill="#0a7f90" fill-opacity="0.040" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="91.5,213.9 209.8,211.5 243.1,289.4" fill="#0a7f90" fill-opacity="0.047" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="91.5,213.9 243.1,289.4 87.0,320.8" fill="#0a7f90" fill-opacity="0.046" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="209.8,211.5 320.0,213.2 243.1,289.4" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,213.2 320.0,324.2 243.1,289.4" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,297.0 87.0,320.8 0.0,397.7" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="87.0,320.8 99.4,389.6 0.0,397.7" fill="#0a7f90" fill-opacity="0.023" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="87.0,320.8 243.1,289.4 99.4,389.6" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="243.1,289.4 198.2,376.4 99.4,389.6" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="243.1,289.4 320.0,324.2 198.2,376.4" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,324.2 320.0,374.6 198.2,376.4" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,397.7 99.4,389.6 0.0,439.2" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="99.4,389.6 104.7,457.6 0.0,439.2" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="99.4,389.6 198.2,376.4 197.8,452.1" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="99.4,389.6 197.8,452.1 104.7,457.6" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="198.2,376.4 320.0,374.6 320.0,451.6" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="198.2,376.4 320.0,451.6 197.8,452.1" fill="#17262b" fill-opacity="0.024" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,439.2 104.7,457.6 0.0,531.6" fill="#17262b" fill-opacity="0.007" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="104.7,457.6 105.5,529.1 0.0,531.6" fill="#0a7f90" fill-opacity="0.048" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="104.7,457.6 197.8,452.1 233.1,550.7" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="104.7,457.6 233.1,550.7 105.5,529.1" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="197.8,452.1 320.0,451.6 320.0,529.7" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="197.8,452.1 320.0,529.7 233.1,550.7" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,531.6 105.5,529.1 121.1,589.4" fill="#0a7f90" fill-opacity="0.037" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,531.6 121.1,589.4 0.0,625.3" fill="#17262b" fill-opacity="0.006" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="105.5,529.1 233.1,550.7 227.8,615.0" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="105.5,529.1 227.8,615.0 121.1,589.4" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="233.1,550.7 320.0,529.7 227.8,615.0" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,529.7 320.0,597.8 227.8,615.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,625.3 121.1,589.4 113.6,685.0" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,625.3 113.6,685.0 0.0,685.0" fill="#0a7f90" fill-opacity="0.035" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="121.1,589.4 227.8,615.0 186.2,685.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="121.1,589.4 186.2,685.0 113.6,685.0" fill="#0a7f90" fill-opacity="0.037" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="227.8,615.0 320.0,597.8 186.2,685.0" fill="#0a7f90" fill-opacity="0.016" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,597.8 320.0,685.0 186.2,685.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="gfpv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="685.0" fill="url(#gfpv)"/>
+</g>
+<linearGradient id="gfps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="685.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="683.8" rx="12" fill="none" stroke="url(#gfps)" stroke-width="1.2"/>
+<text x="20" y="40" font-size="12" font-weight="600" letter-spacing="2" fill="#0a7f90">01</text>
+<g transform="translate(276,24)" fill="none" stroke="#0a7f90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></g>
+<text x="20" y="66" font-size="16" font-weight="600" fill="#17262b">Understand the issue</text>
+<text x="20" y="90" font-size="13" fill="#566c73">Read the issue, the contributing guide</text>
+<text x="20" y="109" font-size="13" fill="#566c73">and the project's conventions before</text>
+<text x="20" y="128" font-size="13" fill="#566c73">changing anything.</text>
+<line x1="20" y1="163" x2="300" y2="163" stroke="#c9dde1"/>
+<text x="20" y="193" font-size="12" font-weight="600" letter-spacing="2" fill="#0a7f90">02</text>
+<g transform="translate(276,177)" fill="none" stroke="#0a7f90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="2.2"/></g>
+<text x="20" y="219" font-size="16" font-weight="600" fill="#17262b">Scoped fix</text>
+<text x="20" y="243" font-size="13" fill="#566c73">One issue, one pull request. The</text>
+<text x="20" y="262" font-size="13" fill="#566c73">smallest change that fixes the problem</text>
+<text x="20" y="281" font-size="13" fill="#566c73">and matches how the project writes</text>
+<text x="20" y="300" font-size="13" fill="#566c73">code.</text>
+<line x1="20" y1="335" x2="300" y2="335" stroke="#c9dde1"/>
+<text x="20" y="365" font-size="12" font-weight="600" letter-spacing="2" fill="#0a7f90">03</text>
+<g transform="translate(276,349)" fill="none" stroke="#0a7f90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 12.5l3 3 5-6"/></g>
+<text x="20" y="391" font-size="16" font-weight="600" fill="#17262b">Tests and mutation checks</text>
+<text x="20" y="415" font-size="13" fill="#566c73">The new test fails on the old code and</text>
+<text x="20" y="434" font-size="13" fill="#566c73">passes on the fix. Each covered branch</text>
+<text x="20" y="453" font-size="13" fill="#566c73">is broken in turn to confirm a test</text>
+<text x="20" y="472" font-size="13" fill="#566c73">catches it.</text>
+<line x1="20" y1="507" x2="300" y2="507" stroke="#c9dde1"/>
+<text x="20" y="537" font-size="12" font-weight="600" letter-spacing="2" fill="#0a7f90">04</text>
+<g transform="translate(276,521)" fill="none" stroke="#0a7f90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></g>
+<text x="20" y="563" font-size="16" font-weight="600" fill="#17262b">Evidence in the pull request</text>
+<text x="20" y="587" font-size="13" fill="#566c73">The description says what was wrong,</text>
+<text x="20" y="606" font-size="13" fill="#566c73">what changed and exactly how it was</text>
+<text x="20" y="625" font-size="13" fill="#566c73">tested, so a maintainer can review it</text>
+<text x="20" y="644" font-size="13" fill="#566c73">quickly.</text>
+</svg>

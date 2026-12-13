@@ -11,11 +11,15 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 [Contact](https://we-are-resilience.com/contact) · [we-are-resilience.com](https://we-are-resilience.com) · [Open-source record](https://we-are-resilience.com/open-source) · [LinkedIn](https://www.linkedin.com/in/david-billiot-b4a811443/)
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stats-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <img src="assets/stats-light.svg" alt="Open-source summary: merged pull requests, organizations, in review and shipped in a published release" width="100%">
 </picture></p>
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/merged-by-org-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/merged-by-org-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/merged-by-org-dark.svg">
   <img src="assets/merged-by-org-light.svg" alt="Merged pull requests by organization" width="100%">
 </picture></p>
@@ -25,6 +29,8 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-open-source-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-open-source-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-open-source-dark.svg">
   <img src="assets/banner-open-source-light.svg" alt="" width="100%">
 </picture></p>
@@ -74,6 +80,8 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-case-studies-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-case-studies-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-case-studies-dark.svg">
   <img src="assets/banner-case-studies-light.svg" alt="" width="100%">
 </picture></p>
@@ -83,38 +91,56 @@ Client work lives in private repositories. If my open-source work helps you, you
 <!-- AUTO:writeup-index:start -->
 <p>
 <a href="writeups/cudaq-pulse-152.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-cudaq-pulse-152-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-cudaq-pulse-152-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-cudaq-pulse-152-dark.svg">
   <img src="assets/writeup-cudaq-pulse-152-light.svg" alt="cudaq-pulse pull request #152: Calibration helpers had no known-value tests." width="100%">
 </picture></a>
 <a href="writeups/nemo-agent-toolkit-2428.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2428-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-nemo-agent-toolkit-2428-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2428-dark.svg">
   <img src="assets/writeup-nemo-agent-toolkit-2428-light.svg" alt="NeMo Agent Toolkit pull request #2428: Model errors did not name the rejected model." width="100%">
 </picture></a>
 <a href="writeups/nemo-agent-toolkit-2519.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2519-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-nemo-agent-toolkit-2519-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-nemo-agent-toolkit-2519-dark.svg">
   <img src="assets/writeup-nemo-agent-toolkit-2519-light.svg" alt="NeMo Agent Toolkit pull request #2519: Truncated model output was parsed as complete." width="100%">
 </picture></a>
 <a href="writeups/buffa-713.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-buffa-713-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-buffa-713-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-buffa-713-dark.svg">
   <img src="assets/writeup-buffa-713-light.svg" alt="buffa pull request #713: Documentation gaps and an unclear error message." width="100%">
 </picture></a>
 <a href="writeups/astryx-7528.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-astryx-7528-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-astryx-7528-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-astryx-7528-dark.svg">
   <img src="assets/writeup-astryx-7528-light.svg" alt="astryx pull request #7528: Long content overflowed its grid cell." width="100%">
 </picture></a>
 <a href="writeups/ferret-scan-760.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-ferret-scan-760-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-ferret-scan-760-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-ferret-scan-760-dark.svg">
   <img src="assets/writeup-ferret-scan-760-light.svg" alt="ferret-scan pull request #760: Unquoted URL secrets captured the wrong value." width="100%">
 </picture></a>
 <a href="writeups/agent-of-empires-4477.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-agent-of-empires-4477-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-agent-of-empires-4477-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-agent-of-empires-4477-dark.svg">
   <img src="assets/writeup-agent-of-empires-4477-light.svg" alt="agent-of-empires pull request #4477: Long notice timeouts made notices vanish." width="100%">
 </picture></a>
 <a href="writeups/lodestar-10383.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-lodestar-10383-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-lodestar-10383-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-lodestar-10383-dark.svg">
   <img src="assets/writeup-lodestar-10383-light.svg" alt="lodestar pull request #10383: Attester duties returned 400 before genesis." width="100%">
 </picture></a>
 <a href="writeups/reth-27899.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-reth-27899-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-reth-27899-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-reth-27899-dark.svg">
   <img src="assets/writeup-reth-27899-light.svg" alt="reth pull request #27899: A JWT secret was loaded with the auth server off." width="100%">
 </picture></a>
@@ -124,6 +150,8 @@ Client work lives in private repositories. If my open-source work helps you, you
 Each write-up covers the problem, the fix, how it was tested and what the maintainers said. Select a row to read it.
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-how-i-work-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-how-i-work-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-how-i-work-dark.svg">
   <img src="assets/banner-how-i-work-light.svg" alt="" width="100%">
 </picture></p>
@@ -131,11 +159,15 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 ## Tests, scope and evidence
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/how-i-work-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/how-i-work-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg">
   <img src="assets/how-i-work-light.svg" alt="How I work in four steps: understand the issue; make a scoped fix; add tests and run mutation checks; put the evidence in the pull request." width="100%">
 </picture></p>
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-tech-stack-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-tech-stack-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-tech-stack-dark.svg">
   <img src="assets/banner-tech-stack-light.svg" alt="" width="100%">
 </picture></p>
@@ -152,6 +184,8 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 <!-- AUTO:stack:end -->
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-clients-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-clients-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-clients-dark.svg">
   <img src="assets/banner-clients-light.svg" alt="" width="100%">
 </picture></p>
@@ -163,6 +197,8 @@ Each write-up covers the problem, the fix, how it was tested and what the mainta
 - **Security reviews:** reviews of sites, software and agents already live; testing starts only after the scope is signed.
 
 <p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-contact-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-contact-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-contact-dark.svg">
   <img src="assets/banner-contact-light.svg" alt="" width="100%">
 </picture></p>

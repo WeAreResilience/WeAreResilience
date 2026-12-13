@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: NeMo Agent Toolkit pull request #2428</title>
+<desc id="d">NVIDIA NeMo Agent Toolkit, pull request 2428. Model errors did not name the rejected model. Shipped in v1.10.0.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="319" height="133" rx="12" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="grpc"><rect x="0.0" y="0.0" width="320.0" height="134.0" rx="12"/></clipPath><g clip-path="url(#grpc)">
+<polygon points="0.0,0.0 130.5,0.0 121.6,58.1" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 121.6,58.1 0.0,76.7" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="130.5,0.0 237.0,0.0 121.6,58.1" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="237.0,0.0 185.8,80.5 121.6,58.1" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="237.0,0.0 320.0,0.0 320.0,69.3" fill="#17262b" fill-opacity="0.013" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="237.0,0.0 320.0,69.3 185.8,80.5" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,76.7 121.6,58.1 82.4,134.0" fill="#0a7f90" fill-opacity="0.034" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,76.7 82.4,134.0 0.0,134.0" fill="#0a7f90" fill-opacity="0.007" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="121.6,58.1 185.8,80.5 82.4,134.0" fill="#0a7f90" fill-opacity="0.019" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="185.8,80.5 193.4,134.0 82.4,134.0" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="185.8,80.5 320.0,69.3 320.0,134.0" fill="#17262b" fill-opacity="0.026" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="185.8,80.5 320.0,134.0 193.4,134.0" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="grpv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="134.0" fill="url(#grpv)"/>
+</g>
+<linearGradient id="grps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="134.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="132.8" rx="12" fill="none" stroke="url(#grps)" stroke-width="1.2"/>
+<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#566c73">NVIDIA</text>
+<text x="16" y="49" font-size="17" font-weight="600" fill="#17262b">NeMo Agent Toolkit</text>
+<line x1="234.5" y1="28.5" x2="239.5" y2="31.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.32" stroke-linecap="round"/>
+<line x1="239.5" y1="31.5" x2="244.5" y2="34.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.31" stroke-linecap="round"/>
+<line x1="244.5" y1="34.5" x2="265.0" y2="18.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.31" stroke-linecap="round"/>
+<line x1="265.0" y1="18.0" x2="268.0" y2="28.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.36" stroke-linecap="round"/>
+<line x1="268.0" y1="28.5" x2="271.0" y2="14.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.39" stroke-linecap="round"/>
+<line x1="271.0" y1="14.5" x2="282.5" y2="17.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.41" stroke-linecap="round"/>
+<line x1="268.0" y1="28.5" x2="271.0" y2="14.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.22" stroke-linecap="round"/>
+<circle cx="234.5" cy="28.5" r="2.2" fill="#1596a8"/>
+<circle cx="239.5" cy="31.5" r="1.8" fill="#1596a8"/>
+<circle cx="244.5" cy="34.5" r="2.2" fill="#1596a8"/>
+<circle cx="265.0" cy="18.0" r="2.0" fill="#1596a8"/>
+<circle cx="268.0" cy="28.5" r="2.4" fill="#1596a8"/>
+<circle cx="271.0" cy="14.5" r="7.6" fill="url(#rh)"/><circle cx="271.0" cy="14.5" r="2.8" fill="#1596a8"/>
+<circle cx="282.5" cy="17.0" r="1.8" fill="#1596a8"/>
+<text x="16" y="73" font-size="13" fill="#17262b">Model errors did not name the rejected</text>
+<text x="16" y="91" font-size="13" fill="#17262b">model.</text>
+<line x1="16" y1="104" x2="304" y2="104" stroke="#c9dde1" stroke-opacity="0.8"/>
+<text x="16" y="123" font-size="12" fill="#566c73">#2428  ·  <tspan fill="#0a7f90" font-weight="600">Shipped in v1.10.0</tspan></text>
+<text x="304" y="123" font-size="12" font-weight="600" text-anchor="end" fill="#0a7f90">Case study →</text>
+</svg>
