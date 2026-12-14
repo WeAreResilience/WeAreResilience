@@ -41,78 +41,49 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 ### Merged
 
-<!-- AUTO:merged-table:start -->
-| Project | Pull requests | Shipped in |
+| Organization | Project | Pull requests |
 | --- | --- | --- |
-| <sub>NVIDIA</sub><br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) |  |
-| <sub>NVIDIA</sub><br>[cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) | [#24990](https://github.com/NVIDIA/cudf/pull/24990): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) · [#24992](https://github.com/NVIDIA/cudf/pull/24992): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
-| <sub>NVIDIA</sub><br>[gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |  |
-| <sub>NVIDIA</sub><br>[NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) | [v1.10.0](https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0) |
-| <sub>NVIDIA</sub><br>[nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070): [v0.22.0](https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0) |
-| <sub>Anthropic</sub><br>[buffa](https://github.com/anthropics/buffa) | [#713](https://github.com/anthropics/buffa/pull/713) ([case study](writeups/buffa-713.md)) |  |
-| <sub>Anthropic</sub><br>[claude-code-action](https://github.com/anthropics/claude-code-action) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702): [v1.0.206](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.206) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704): [v1.0.199](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.199) |
-| <sub>Meta</sub><br>[astryx](https://github.com/meta/astryx) | [#7528](https://github.com/meta/astryx/pull/7528) · [#9551](https://github.com/meta/astryx/pull/9551) | [#7528](https://github.com/meta/astryx/pull/7528): [v0.7.2](https://github.com/meta/astryx/releases/tag/v0.7.2) · [#9551](https://github.com/meta/astryx/pull/9551): [v0.7.12](https://github.com/meta/astryx/releases/tag/v0.7.12) |
-| <sub>Meta</sub><br>[lexical](https://github.com/meta/lexical) | [#9396](https://github.com/meta/lexical/pull/9396) | [v0.53.0](https://github.com/meta/lexical/releases/tag/v0.53.0) |
-| <sub>Microsoft</sub><br>[TypeChat](https://github.com/microsoft/TypeChat) | [#458](https://github.com/microsoft/TypeChat/pull/458) |  |
-| <sub>AWS Labs</sub><br>[ferret-scan](https://github.com/awslabs/ferret-scan) | [#760](https://github.com/awslabs/ferret-scan/pull/760) ([case study](writeups/ferret-scan-760.md)) | [v2.5.4](https://github.com/awslabs/ferret-scan/releases/tag/v2.5.4) |
-| <sub>Cloudflare</sub><br>[kumo](https://github.com/cloudflare/kumo) | [#1002](https://github.com/cloudflare/kumo/pull/1002) | [v2.20.0](https://github.com/cloudflare/kumo/releases/tag/%40cloudflare/kumo%402.20.0) |
-| <sub>agent-of-empires</sub><br>[agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477) ([case study](writeups/agent-of-empires-4477.md)) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477): [v1.20.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.20.0) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772): [v1.22.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.22.0) |
-| <sub>ChainSafe</sub><br>[lodestar](https://github.com/ChainSafe/lodestar) | [#10383](https://github.com/ChainSafe/lodestar/pull/10383) ([case study](writeups/lodestar-10383.md)) | [v2.0.0](https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0) |
-| <sub>Paradigm</sub><br>[reth](https://github.com/paradigmxyz/reth) | [#27899](https://github.com/paradigmxyz/reth/pull/27899) ([case study](writeups/reth-27899.md)) | [v2.8.0](https://github.com/paradigmxyz/reth/releases/tag/v2.8.0) |
-<!-- AUTO:merged-table:end -->
+| NVIDIA | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) |
+| NVIDIA | [cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) |
+| NVIDIA | [gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |
+| NVIDIA | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) |
+| NVIDIA | [nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) |
+| Anthropic | [buffa](https://github.com/anthropics/buffa) | [#713](https://github.com/anthropics/buffa/pull/713) ([case study](writeups/buffa-713.md)) |
+| Anthropic | [claude-code-action](https://github.com/anthropics/claude-code-action) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704) |
 
-"Shipped in" is the first published release of the project that includes the merge. A blank cell means no published release includes it yet.
+<details>
+<summary>Show all merged contributions</summary>
+
+| Organization | Project | Pull requests |
+| --- | --- | --- |
+| Cloudflare | [kumo](https://github.com/cloudflare/kumo) | [#1002](https://github.com/cloudflare/kumo/pull/1002) |
+| agent-of-empires | [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477) ([case study](writeups/agent-of-empires-4477.md)) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772) |
+| AWS Labs | [ferret-scan](https://github.com/awslabs/ferret-scan) | [#760](https://github.com/awslabs/ferret-scan/pull/760) ([case study](writeups/ferret-scan-760.md)) |
+| ChainSafe | [lodestar](https://github.com/ChainSafe/lodestar) | [#10383](https://github.com/ChainSafe/lodestar/pull/10383) ([case study](writeups/lodestar-10383.md), [shipped in v2.0.0](https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0)) |
+| Meta | [astryx](https://github.com/meta/astryx) | [#7528](https://github.com/meta/astryx/pull/7528) ([case study](writeups/astryx-7528.md)) · [#9551](https://github.com/meta/astryx/pull/9551) |
+| Meta | [lexical](https://github.com/meta/lexical) | [#9396](https://github.com/meta/lexical/pull/9396) |
+| Microsoft | [TypeChat](https://github.com/microsoft/TypeChat) | [#458](https://github.com/microsoft/TypeChat/pull/458) |
+| Paradigm | [reth](https://github.com/paradigmxyz/reth) | [#27899](https://github.com/paradigmxyz/reth/pull/27899) ([case study](writeups/reth-27899.md)) |
+
+</details>
 
 ### In review
 
-<!-- AUTO:review-table:start -->
-<p>
-<a href="https://github.com/NVIDIA/cuda-quantum/pull/6062"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-01-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-01-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-01-dark.svg">
-  <img src="assets/live-pr-01-light.svg" alt="cuda-quantum pull request #6062: [python] Avoid norm overflow and underflow in amplitude_encode. Review: In review. Checks: Passing." width="100%">
-</picture></a>
-<a href="https://github.com/NVIDIA/cudaq-pulse/pull/949"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-02-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-02-dark.svg">
-  <img src="assets/live-pr-02-light.svg" alt="cudaq-pulse pull request #949: Print only the non-default fields in the repr of Link and Processor. Review: In review." width="100%">
-</picture></a>
-<a href="https://github.com/anthropics/claude-code-action/pull/1902"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-03-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-03-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-03-dark.svg">
-  <img src="assets/live-pr-03-light.svg" alt="claude-code-action pull request #1902: fix: drop empty Bedrock token and runtime-host base URL from CLI env. Review: In review." width="100%">
-</picture></a>
-<a href="https://github.com/meta/stylex/pull/1950"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="stylex pull request #1950: [unplugin] Enable treeshakeCompensation by default for esbuild and Bun. Review: In review." width="100%">
-</picture></a>
-<a href="https://github.com/microsoft/mcp/pull/3936"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-05-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-05-dark.svg">
-  <img src="assets/live-pr-05-light.svg" alt="mcp pull request #3936: docs: document optimization disk recommendation summary. Review: In review. Checks: Passing." width="100%">
-</picture></a>
-<a href="https://github.com/awslabs/stickler/pull/740"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-06-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-06-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-06-dark.svg">
-  <img src="assets/live-pr-06-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
-</picture></a>
-<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-07-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-07-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-07-dark.svg">
-  <img src="assets/live-pr-07-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
-</picture></a>
-</p>
+| Organization | Project | Pull requests |
+| --- | --- | --- |
+| NVIDIA | [cuda-quantum](https://github.com/NVIDIA/cuda-quantum) | [#6062](https://github.com/NVIDIA/cuda-quantum/pull/6062) |
+| NVIDIA | [cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) |
 
-<sub>Status last changed Dec 13, 2026, 2:45 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
-<!-- AUTO:review-table:end -->
+<details>
+<summary>Show all open pull requests</summary>
+
+| Organization | Project | Pull requests |
+| --- | --- | --- |
+| Supabase | [postgres-meta](https://github.com/supabase/postgres-meta) | [#1186](https://github.com/supabase/postgres-meta/pull/1186) |
+| AWS Labs | [stickler](https://github.com/awslabs/stickler) | [#740](https://github.com/awslabs/stickler/pull/740) |
+| Microsoft | [mcp](https://github.com/microsoft/mcp) | [#3936](https://github.com/microsoft/mcp/pull/3936) |
+
+</details>
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
 
