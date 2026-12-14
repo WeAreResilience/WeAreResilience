@@ -55,6 +55,10 @@
     "sha": "34f5c8c0ef82d77a2f99977e95ba25fdbe8e454b",
     "release": null
   },
+  "NVIDIA/cudaq-pulse#949": {
+    "sha": "fbf98be64b6984464512745fccc47a5b2c183866",
+    "release": null
+  },
   "NVIDIA/cudf#24990": {
     "sha": "a201989821428d06a68ed32a36f5b613de720352",
     "release": {

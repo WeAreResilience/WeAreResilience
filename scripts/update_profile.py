@@ -123,11 +123,38 @@ def write_if_changed(path: Path, content: str) -> bool:
     return True
 
 
+BLOCKS = ("in-review-line", "merged-table", "review-table", "stack", "writeup-index", "writeup-details")
+
+
+def block_pat(name: str) -> re.Pattern:
+    return re.compile(rf"(<!-- AUTO:{name}:start -->).*?(<!-- AUTO:{name}:end -->)", re.S)
+
+
 def replace_block(text: str, name: str, body: str) -> str:
-    pat = re.compile(rf"(<!-- AUTO:{name}:start -->).*?(<!-- AUTO:{name}:end -->)", re.S)
-    if not pat.search(text):
-        sys.exit(f"missing marker block: {name}")
-    return pat.sub(lambda m: m.group(1) + "\n" + body + "\n" + m.group(2), text)
+    return block_pat(name).sub(lambda m: m.group(1) + "\n" + body + "\n" + m.group(2), text)
+
+
+# The legacy list sync (oss/update_readme_prs.sh) rewrites everything from "### Merged" up to
+# "Client work lives" and drops the merged-table and review-table markers. Put the designed
+# section back, with empty marker blocks, so the update below can refill it.
+LISTS_SECTION = re.compile(r"^### Merged\n.*?(?=^Client work lives)", re.S | re.M)
+LISTS_TEMPLATE = (
+    "### Merged\n\n"
+    "<!-- AUTO:merged-table:start -->\n<!-- AUTO:merged-table:end -->\n\n"
+    '"Shipped in" is the first published release of the project that includes the merge. '
+    "A blank cell means no published release includes it yet.\n\n"
+    "### In review\n\n"
+    "<!-- AUTO:review-table:start -->\n<!-- AUTO:review-table:end -->\n\n"
+)
+
+
+def restore_missing_blocks(text: str, live_ok: bool) -> tuple[str, list[str]]:
+    missing = [n for n in BLOCKS if not block_pat(n).search(text)]
+    # Only when live status is known, so the review panel can be refilled right away.
+    if live_ok and set(missing) & {"merged-table", "review-table"} and LISTS_SECTION.search(text):
+        text = LISTS_SECTION.sub(lambda m: LISTS_TEMPLATE, text, count=1)
+        print("restored marker blocks in the Merged / In review section")
+    return text, [n for n in BLOCKS if not block_pat(n).search(text)]
 
 
 def phone_sources(base: str) -> str:
@@ -1064,6 +1091,12 @@ def main() -> None:
         sys.exit(f"merged count dropped from {prev} to {len(merged)}; refusing to overwrite")
 
     live = live_status()
+    readme_text, still_missing = restore_missing_blocks(README.read_text(), live is not None)
+    if still_missing:
+        # Exit 0 on purpose: a failed run sends The Dill a "Run failed" alert. Nothing is written.
+        print(f"::warning title=Profile not updated::README.md is missing marker block(s): {', '.join(still_missing)}. "
+              "Restore the <!-- AUTO:name:start/end --> markers; no files were changed.")
+        return
     wmap = writeup_map()
     mgroups, ogroups = group_by_project(merged), group_by_project(opened)
 
@@ -1103,7 +1136,7 @@ def main() -> None:
                 changed_files.append(str(old.relative_to(ROOT)))
         live_md = live_panel_md(items, live_updated(items))
 
-    text = README.read_text()
+    text = readme_text
     text = replace_block(text, "in-review-line", in_review_line(ogroups))
     text = replace_block(text, "merged-table", table(mgroups, wmap, shipped))
     if live_md is not None:

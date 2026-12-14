@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-<title id="t">Open pull request: cudaq-pulse #949</title>
-<desc id="d">NVIDIA cudaq-pulse pull request 949: Print only the non-default fields in the repr of Link and Processor. Review: In review.</desc>
+<title id="t">Open pull request: mcp #3936</title>
+<desc id="d">Microsoft mcp pull request 3936: docs: document optimization disk recommendation summary. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="319" height="133" rx="12" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glpc"><rect x="0.0" y="0.0" width="320.0" height="134.0" rx="12"/></clipPath><g clip-path="url(#glpc)">
-<polygon points="0.0,0.0 108.3,0.0 0.0,82.7" fill="#ffffff" fill-opacity="0.019" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="108.3,0.0 110.3,63.0 0.0,82.7" fill="#ffffff" fill-opacity="0.011" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="108.3,0.0 213.9,0.0 186.0,53.6" fill="#63c6d3" fill-opacity="0.004" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="108.3,0.0 186.0,53.6 110.3,63.0" fill="#63c6d3" fill-opacity="0.034" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="213.9,0.0 320.0,0.0 320.0,60.7" fill="#ffffff" fill-opacity="0.008" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="213.9,0.0 320.0,60.7 186.0,53.6" fill="#ffffff" fill-opacity="0.006" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="0.0,82.7 110.3,63.0 0.0,134.0" fill="#ffffff" fill-opacity="0.011" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="110.3,63.0 112.4,134.0 0.0,134.0" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="110.3,63.0 186.0,53.6 112.4,134.0" fill="#63c6d3" fill-opacity="0.048" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="186.0,53.6 218.8,134.0 112.4,134.0" fill="#ffffff" fill-opacity="0.013" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="186.0,53.6 320.0,60.7 218.8,134.0" fill="#63c6d3" fill-opacity="0.008" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="320.0,60.7 320.0,134.0 218.8,134.0" fill="#63c6d3" fill-opacity="0.046" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 103.0,0.0 0.0,68.0" fill="#ffffff" fill-opacity="0.023" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="103.0,0.0 88.6,68.9 0.0,68.0" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="103.0,0.0 236.5,0.0 191.1,67.3" fill="#63c6d3" fill-opacity="0.017" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="103.0,0.0 191.1,67.3 88.6,68.9" fill="#63c6d3" fill-opacity="0.039" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="236.5,0.0 320.0,0.0 191.1,67.3" fill="#63c6d3" fill-opacity="0.035" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="320.0,0.0 320.0,82.2 191.1,67.3" fill="#ffffff" fill-opacity="0.021" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,68.0 88.6,68.9 104.5,134.0" fill="#ffffff" fill-opacity="0.020" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,68.0 104.5,134.0 0.0,134.0" fill="#63c6d3" fill-opacity="0.028" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="88.6,68.9 191.1,67.3 104.5,134.0" fill="#ffffff" fill-opacity="0.019" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="191.1,67.3 214.7,134.0 104.5,134.0" fill="#ffffff" fill-opacity="0.015" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="191.1,67.3 320.0,82.2 320.0,134.0" fill="#ffffff" fill-opacity="0.021" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="191.1,67.3 320.0,134.0 214.7,134.0" fill="#63c6d3" fill-opacity="0.028" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
 <radialGradient id="glpv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="134.0" fill="url(#glpv)"/>
 </g>
 <linearGradient id="glps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="134.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="132.8" rx="12" fill="none" stroke="url(#glps)" stroke-width="1.2"/>
-<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8fa8ae">NVIDIA</text>
-<text x="16" y="49" font-size="17" font-weight="600" fill="#e8f1f3">cudaq-pulse</text>
-<text x="16" y="73" font-size="13" fill="#e8f1f3">Print only the non-default fields in</text>
-<text x="16" y="91" font-size="13" fill="#e8f1f3">the repr of Link and Processor</text>
+<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8fa8ae">MICROSOFT</text>
+<text x="16" y="49" font-size="17" font-weight="600" fill="#e8f1f3">mcp</text>
+<text x="16" y="73" font-size="13" fill="#e8f1f3">docs: document optimization disk</text>
+<text x="16" y="91" font-size="13" fill="#e8f1f3">recommendation summary</text>
 <line x1="16" y1="104" x2="304" y2="104" stroke="#173339" stroke-opacity="0.8"/>
-<text x="16" y="123" font-size="12" fill="#8fa8ae">#949  ·  <tspan fill="#8fa8ae" font-weight="600">In review</tspan></text>
+<text x="16" y="123" font-size="12" fill="#8fa8ae">#3936  ·  <tspan fill="#8fa8ae" font-weight="600">In review</tspan></text>
+<text x="304" y="123" font-size="12" text-anchor="end" fill="#8fa8ae">Checks <tspan fill="#63c6d3" font-weight="600">passing</tspan></text>
 </svg>
