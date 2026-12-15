@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-<title id="t">Open pull request: mcp #3936</title>
-<desc id="d">Microsoft mcp pull request 3936: docs: document optimization disk recommendation summary. Review: In review. Checks: Passing.</desc>
+<title id="t">Open pull request: cuda-quantum #6100</title>
+<desc id="d">NVIDIA cuda-quantum pull request 6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
 <clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
-<polygon points="0.0,0.0 193.2,0.0 0.0,31.7" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="193.2,0.0 202.6,47.1 0.0,31.7" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="193.2,0.0 443.5,0.0 202.6,47.1" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="443.5,0.0 402.9,36.9 202.6,47.1" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="443.5,0.0 566.1,0.0 605.7,50.4" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="443.5,0.0 605.7,50.4 402.9,36.9" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="566.1,0.0 758.4,0.0 605.7,50.4" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="758.4,0.0 801.0,48.3 605.7,50.4" fill="#0a7f90" fill-opacity="0.007" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="758.4,0.0 996.0,0.0 1045.3,43.8" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="758.4,0.0 1045.3,43.8 801.0,48.3" fill="#17262b" fill-opacity="0.029" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="996.0,0.0 1200.0,0.0 1045.3,43.8" fill="#0a7f90" fill-opacity="0.038" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="1200.0,0.0 1200.0,50.8 1045.3,43.8" fill="#0a7f90" fill-opacity="0.045" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="0.0,31.7 202.6,47.1 212.1,84.0" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="0.0,31.7 212.1,84.0 0.0,84.0" fill="#0a7f90" fill-opacity="0.047" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="202.6,47.1 402.9,36.9 212.1,84.0" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="402.9,36.9 358.6,84.0 212.1,84.0" fill="#0a7f90" fill-opacity="0.018" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="402.9,36.9 605.7,50.4 358.6,84.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="605.7,50.4 611.1,84.0 358.6,84.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="605.7,50.4 801.0,48.3 611.1,84.0" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="801.0,48.3 751.8,84.0 611.1,84.0" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="801.0,48.3 1045.3,43.8 1029.9,84.0" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="801.0,48.3 1029.9,84.0 751.8,84.0" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="1045.3,43.8 1200.0,50.8 1200.0,84.0" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="1045.3,43.8 1200.0,84.0 1029.9,84.0" fill="#0a7f90" fill-opacity="0.050" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 169.0,0.0 0.0,40.2" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="169.0,0.0 178.6,48.8 0.0,40.2" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="169.0,0.0 384.3,0.0 178.6,48.8" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="384.3,0.0 381.5,38.5 178.6,48.8" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="384.3,0.0 635.8,0.0 381.5,38.5" fill="#0a7f90" fill-opacity="0.043" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="635.8,0.0 550.4,38.9 381.5,38.5" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="635.8,0.0 839.6,0.0 842.6,53.0" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="635.8,0.0 842.6,53.0 550.4,38.9" fill="#0a7f90" fill-opacity="0.016" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="839.6,0.0 995.5,0.0 1028.9,47.5" fill="#0a7f90" fill-opacity="0.025" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="839.6,0.0 1028.9,47.5 842.6,53.0" fill="#0a7f90" fill-opacity="0.024" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="995.5,0.0 1200.0,0.0 1028.9,47.5" fill="#0a7f90" fill-opacity="0.023" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,0.0 1200.0,49.7 1028.9,47.5" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,40.2 178.6,48.8 201.1,84.0" fill="#17262b" fill-opacity="0.014" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,40.2 201.1,84.0 0.0,84.0" fill="#17262b" fill-opacity="0.011" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="178.6,48.8 381.5,38.5 364.4,84.0" fill="#0a7f90" fill-opacity="0.006" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="178.6,48.8 364.4,84.0 201.1,84.0" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="381.5,38.5 550.4,38.9 555.2,84.0" fill="#17262b" fill-opacity="0.013" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="381.5,38.5 555.2,84.0 364.4,84.0" fill="#0a7f90" fill-opacity="0.032" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="550.4,38.9 842.6,53.0 790.6,84.0" fill="#0a7f90" fill-opacity="0.046" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="550.4,38.9 790.6,84.0 555.2,84.0" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="842.6,53.0 1028.9,47.5 790.6,84.0" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1028.9,47.5 1041.6,84.0 790.6,84.0" fill="#17262b" fill-opacity="0.010" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1028.9,47.5 1200.0,49.7 1041.6,84.0" fill="#17262b" fill-opacity="0.023" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,49.7 1200.0,84.0 1041.6,84.0" fill="#17262b" fill-opacity="0.030" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
 <radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
 </g>
 <linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
-<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">MICROSOFT</text>
-<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">mcp</text>
-<text x="330" y="38" font-size="17" fill="#17262b">docs: document optimization disk recommendation…</text>
-<text x="330" y="64" font-size="14" fill="#566c73">Pull request #3936</text>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">NVIDIA</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">cuda-quantum</text>
+<text x="330" y="38" font-size="17" fill="#17262b">[python] Evaluate the whole right-hand side of a…</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #6100</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">REVIEW</text>
 <text x="800" y="62" font-size="17" font-weight="600" fill="#17262b">In review</text>
 <text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHECKS</text>

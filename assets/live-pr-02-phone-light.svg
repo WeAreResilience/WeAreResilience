@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-<title id="t">Open pull request: mcp #3936</title>
-<desc id="d">Microsoft mcp pull request 3936: docs: document optimization disk recommendation summary. Review: In review. Checks: Passing.</desc>
+<title id="t">Open pull request: cuda-quantum #6100</title>
+<desc id="d">NVIDIA cuda-quantum pull request 6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="319" height="133" rx="12" fill="#ffffff" stroke="#c9dde1"/>
 <clipPath id="glpc"><rect x="0.0" y="0.0" width="320.0" height="134.0" rx="12"/></clipPath><g clip-path="url(#glpc)">
-<polygon points="0.0,0.0 103.0,0.0 0.0,68.0" fill="#0a7f90" fill-opacity="0.032" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="103.0,0.0 88.6,68.9 0.0,68.0" fill="#0a7f90" fill-opacity="0.039" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="103.0,0.0 236.5,0.0 191.1,67.3" fill="#17262b" fill-opacity="0.011" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="103.0,0.0 191.1,67.3 88.6,68.9" fill="#17262b" fill-opacity="0.024" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="236.5,0.0 320.0,0.0 191.1,67.3" fill="#17262b" fill-opacity="0.021" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="320.0,0.0 320.0,82.2 191.1,67.3" fill="#0a7f90" fill-opacity="0.029" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="0.0,68.0 88.6,68.9 104.5,134.0" fill="#0a7f90" fill-opacity="0.028" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="0.0,68.0 104.5,134.0 0.0,134.0" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="88.6,68.9 191.1,67.3 104.5,134.0" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="191.1,67.3 214.7,134.0 104.5,134.0" fill="#0a7f90" fill-opacity="0.020" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="191.1,67.3 320.0,82.2 320.0,134.0" fill="#0a7f90" fill-opacity="0.030" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
-<polygon points="191.1,67.3 320.0,134.0 214.7,134.0" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,0.0 90.1,0.0 0.0,60.8" fill="#0a7f90" fill-opacity="0.009" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="90.1,0.0 125.8,50.4 0.0,60.8" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="90.1,0.0 204.9,0.0 234.5,81.3" fill="#17262b" fill-opacity="0.013" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="90.1,0.0 234.5,81.3 125.8,50.4" fill="#0a7f90" fill-opacity="0.049" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="204.9,0.0 320.0,0.0 234.5,81.3" fill="#17262b" fill-opacity="0.026" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="320.0,0.0 320.0,76.7 234.5,81.3" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,60.8 125.8,50.4 104.2,134.0" fill="#0a7f90" fill-opacity="0.040" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,60.8 104.2,134.0 0.0,134.0" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="125.8,50.4 234.5,81.3 201.9,134.0" fill="#0a7f90" fill-opacity="0.036" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="125.8,50.4 201.9,134.0 104.2,134.0" fill="#0a7f90" fill-opacity="0.043" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="234.5,81.3 320.0,76.7 320.0,134.0" fill="#0a7f90" fill-opacity="0.011" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="234.5,81.3 320.0,134.0 201.9,134.0" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
 <radialGradient id="glpv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="320.0" height="134.0" fill="url(#glpv)"/>
 </g>
 <linearGradient id="glps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="134.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="132.8" rx="12" fill="none" stroke="url(#glps)" stroke-width="1.2"/>
-<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#566c73">MICROSOFT</text>
-<text x="16" y="49" font-size="17" font-weight="600" fill="#17262b">mcp</text>
-<text x="16" y="73" font-size="13" fill="#17262b">docs: document optimization disk</text>
-<text x="16" y="91" font-size="13" fill="#17262b">recommendation summary</text>
+<text x="16" y="26" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#566c73">NVIDIA</text>
+<text x="16" y="49" font-size="17" font-weight="600" fill="#17262b">cuda-quantum</text>
+<text x="16" y="73" font-size="13" fill="#17262b">[python] Evaluate the whole right-hand</text>
+<text x="16" y="91" font-size="13" fill="#17262b">side of a tuple assignment first</text>
 <line x1="16" y1="104" x2="304" y2="104" stroke="#c9dde1" stroke-opacity="0.8"/>
-<text x="16" y="123" font-size="12" fill="#566c73">#3936  ·  <tspan fill="#566c73" font-weight="600">In review</tspan></text>
+<text x="16" y="123" font-size="12" fill="#566c73">#6100  ·  <tspan fill="#566c73" font-weight="600">In review</tspan></text>
 <text x="304" y="123" font-size="12" text-anchor="end" fill="#566c73">Checks <tspan fill="#0a7f90" font-weight="600">passing</tspan></text>
 </svg>

@@ -25,7 +25,7 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 4 open pull requests in cuda-quantum (NVIDIA), mcp (Microsoft), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 5 open pull requests in cuda-quantum and cudaq-pulse (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -73,27 +73,33 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-01-dark.svg">
   <img src="assets/live-pr-01-light.svg" alt="cuda-quantum pull request #6062: [python] Avoid norm overflow and underflow in amplitude_encode. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/microsoft/mcp/pull/3936"><picture>
+<a href="https://github.com/NVIDIA/cuda-quantum/pull/6100"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-02-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-02-dark.svg">
-  <img src="assets/live-pr-02-light.svg" alt="mcp pull request #3936: docs: document optimization disk recommendation summary. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-02-light.svg" alt="cuda-quantum pull request #6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/awslabs/stickler/pull/740"><picture>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/986"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-03-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-03-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-03-dark.svg">
-  <img src="assets/live-pr-03-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
+  <img src="assets/live-pr-03-light.svg" alt="cudaq-pulse pull request #986: Report every bad value of a controller description at its key and line. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
+<a href="https://github.com/awslabs/stickler/pull/740"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
+</picture></a>
+<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/live-pr-05-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-05-dark.svg">
+  <img src="assets/live-pr-05-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 14, 2026, 12:06 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 15, 2026, 2:43 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
