@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Write-up: cudf pull request #25635</title>
+<desc id="d">NVIDIA cudf, pull request 25635. pylibcudf bit_cast copied where libcudf returns a view. Not yet in a published release.</desc>
+<defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
+<polygon points="0.0,0.0 146.6,0.0 0.0,42.4" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="146.6,0.0 238.6,51.7 0.0,42.4" fill="#0a7f90" fill-opacity="0.042" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="146.6,0.0 402.8,0.0 238.6,51.7" fill="#0a7f90" fill-opacity="0.033" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="402.8,0.0 375.0,49.7 238.6,51.7" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="402.8,0.0 650.3,0.0 375.0,49.7" fill="#0a7f90" fill-opacity="0.032" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="650.3,0.0 553.8,53.7 375.0,49.7" fill="#0a7f90" fill-opacity="0.017" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="650.3,0.0 798.8,0.0 845.9,48.8" fill="#0a7f90" fill-opacity="0.034" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="650.3,0.0 845.9,48.8 553.8,53.7" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="798.8,0.0 1028.0,0.0 845.9,48.8" fill="#0a7f90" fill-opacity="0.027" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1028.0,0.0 1019.9,32.8 845.9,48.8" fill="#17262b" fill-opacity="0.020" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1028.0,0.0 1200.0,0.0 1200.0,52.2" fill="#17262b" fill-opacity="0.018" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1028.0,0.0 1200.0,52.2 1019.9,32.8" fill="#0a7f90" fill-opacity="0.007" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,42.4 238.6,51.7 0.0,84.0" fill="#17262b" fill-opacity="0.015" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="238.6,51.7 233.1,84.0 0.0,84.0" fill="#0a7f90" fill-opacity="0.014" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="238.6,51.7 375.0,49.7 233.1,84.0" fill="#0a7f90" fill-opacity="0.021" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="375.0,49.7 449.0,84.0 233.1,84.0" fill="#0a7f90" fill-opacity="0.012" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="375.0,49.7 553.8,53.7 563.3,84.0" fill="#17262b" fill-opacity="0.013" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="375.0,49.7 563.3,84.0 449.0,84.0" fill="#0a7f90" fill-opacity="0.023" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="553.8,53.7 845.9,48.8 788.5,84.0" fill="#17262b" fill-opacity="0.017" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="553.8,53.7 788.5,84.0 563.3,84.0" fill="#0a7f90" fill-opacity="0.028" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="845.9,48.8 1019.9,32.8 788.5,84.0" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1019.9,32.8 973.1,84.0 788.5,84.0" fill="#0a7f90" fill-opacity="0.024" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1019.9,32.8 1200.0,52.2 973.1,84.0" fill="#0a7f90" fill-opacity="0.011" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,52.2 1200.0,84.0 973.1,84.0" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="grv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#grv)"/>
+</g>
+<linearGradient id="grs" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#grs)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">NVIDIA</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">cudf</text>
+<text x="330" y="38" font-size="17" fill="#17262b">pylibcudf bit_cast copied where libcudf returns a view.</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #25635</text>
+<text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SHIPPED IN</text>
+<text x="780" y="62" font-size="16" fill="#566c73">Not yet in a release</text>
+<line x1="1074.0" y1="45.0" x2="1075.0" y2="13.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.38" stroke-linecap="round"/>
+<line x1="1075.0" y1="13.5" x2="1090.0" y2="19.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.37" stroke-linecap="round"/>
+<line x1="1090.0" y1="19.0" x2="1092.0" y2="21.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.36" stroke-linecap="round"/>
+<line x1="1092.0" y1="21.5" x2="1146.5" y2="37.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.42" stroke-linecap="round"/>
+<line x1="1146.5" y1="37.5" x2="1156.0" y2="21.0" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.47" stroke-linecap="round"/>
+<line x1="1156.0" y1="21.0" x2="1165.5" y2="36.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.43" stroke-linecap="round"/>
+<circle cx="1074.0" cy="45.0" r="2.2" fill="#1596a8"/>
+<circle cx="1075.0" cy="13.5" r="2.1" fill="#1596a8"/>
+<circle cx="1090.0" cy="19.0" r="2.3" fill="#1596a8"/>
+<circle cx="1092.0" cy="21.5" r="2.2" fill="#1596a8"/>
+<circle cx="1146.5" cy="37.5" r="7.5" fill="url(#rh)"/><circle cx="1146.5" cy="37.5" r="2.7" fill="#1596a8"/>
+<circle cx="1156.0" cy="21.0" r="2.2" fill="#1596a8"/>
+<circle cx="1165.5" cy="36.5" r="2.4" fill="#1596a8"/>
+<text x="1168" y="66" font-size="14" font-weight="600" text-anchor="end" fill="#0a7f90">Case study  →</text>
+</svg>

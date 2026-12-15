@@ -44,11 +44,11 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 <!-- AUTO:merged-table:start -->
 | Project | Pull requests | Shipped in |
 | --- | --- | --- |
-| <sub>NVIDIA</sub><br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) · [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) |  |
-| <sub>NVIDIA</sub><br>[cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) | [#24990](https://github.com/NVIDIA/cudf/pull/24990): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) · [#24992](https://github.com/NVIDIA/cudf/pull/24992): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
+| <sub>NVIDIA</sub><br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) ([case study](writeups/cudaq-pulse-792.md)) · [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) |  |
+| <sub>NVIDIA</sub><br>[cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) ([case study](writeups/cudf-25635.md)) | [#24990](https://github.com/NVIDIA/cudf/pull/24990): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) · [#24992](https://github.com/NVIDIA/cudf/pull/24992): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
 | <sub>NVIDIA</sub><br>[gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |  |
 | <sub>NVIDIA</sub><br>[NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) | [v1.10.0](https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0) |
-| <sub>NVIDIA</sub><br>[nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070): [v0.22.0](https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0) |
+| <sub>NVIDIA</sub><br>[nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) ([case study](writeups/nodewright-1127.md)) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070): [v0.22.0](https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0) |
 | <sub>Anthropic</sub><br>[buffa](https://github.com/anthropics/buffa) | [#713](https://github.com/anthropics/buffa/pull/713) ([case study](writeups/buffa-713.md)) |  |
 | <sub>Anthropic</sub><br>[claude-code-action](https://github.com/anthropics/claude-code-action) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702): [v1.0.206](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.206) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704): [v1.0.199](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.199) |
 | <sub>Meta</sub><br>[astryx](https://github.com/meta/astryx) | [#7528](https://github.com/meta/astryx/pull/7528) · [#9551](https://github.com/meta/astryx/pull/9551) | [#7528](https://github.com/meta/astryx/pull/7528): [v0.7.2](https://github.com/meta/astryx/releases/tag/v0.7.2) · [#9551](https://github.com/meta/astryx/pull/9551): [v0.7.12](https://github.com/meta/astryx/releases/tag/v0.7.12) |
@@ -163,6 +163,24 @@ Client work lives in private repositories. If my open-source work helps you, you
   <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-reth-27899-dark.svg">
   <img src="assets/writeup-reth-27899-light.svg" alt="reth pull request #27899: A JWT secret was loaded with the auth server off." width="100%">
 </picture></a>
+<a href="writeups/cudaq-pulse-792.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-cudaq-pulse-792-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-cudaq-pulse-792-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-cudaq-pulse-792-dark.svg">
+  <img src="assets/writeup-cudaq-pulse-792-light.svg" alt="cudaq-pulse pull request #792: An invalid Controller clock was accepted." width="100%">
+</picture></a>
+<a href="writeups/nodewright-1127.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-nodewright-1127-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-nodewright-1127-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-nodewright-1127-dark.svg">
+  <img src="assets/writeup-nodewright-1127-light.svg" alt="nodewright pull request #1127: make run ignored AGENT_IMAGE without saying so." width="100%">
+</picture></a>
+<a href="writeups/cudf-25635.md"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/writeup-cudf-25635-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/writeup-cudf-25635-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writeup-cudf-25635-dark.svg">
+  <img src="assets/writeup-cudf-25635-light.svg" alt="cudf pull request #25635: pylibcudf bit_cast copied where libcudf returns a view." width="100%">
+</picture></a>
 </p>
 <!-- AUTO:writeup-index:end -->
 
@@ -247,6 +265,33 @@ Before genesis the clock epoch is -1, so the guard in getAttesterDuties returned
 Starting with --disable-auth-server still loaded or created a JWT secret file, causing needless disk writes and a startup failure when a configured path was missing. The launcher now skips that file access and uses an in-memory random secret. A launch regression test covers the default and a missing explicit path.
 
 [Read the write-up](writeups/reth-27899.md) · [View pull request #27899](https://github.com/paradigmxyz/reth/pull/27899) · Shipped in [v2.8.0](https://github.com/paradigmxyz/reth/releases/tag/v2.8.0)
+
+</details>
+
+<details>
+<summary><b>cudaq-pulse</b> #792: An invalid Controller clock was accepted.</summary>
+
+Controller checked its clock with a comparison that let an infinite clock and True through, and failed with a raw TypeError for a string or list. It now checks the type and then the value, and names the field and the value. New tests cover the refused and accepted values, and each covered branch was broken in turn to confirm a test catches it.
+
+[Read the write-up](writeups/cudaq-pulse-792.md) · [View pull request #792](https://github.com/NVIDIA/cudaq-pulse/pull/792)
+
+</details>
+
+<details>
+<summary><b>nodewright</b> #1127: make run ignored AGENT_IMAGE without saying so.</summary>
+
+make run in operator/ ignored AGENT_IMAGE and started with the agentless stand-in image without saying so. It now prints a warning, only when run was named directly, the make is top-level, AGENT_IMAGE is set and RUN_AGENT_IMAGE is still the default, so test targets stay quiet. Six dry-run commands from the issue check when the warning appears.
+
+[Read the write-up](writeups/nodewright-1127.md) · [View pull request #1127](https://github.com/NVIDIA/nodewright/pull/1127)
+
+</details>
+
+<details>
+<summary><b>cudf</b> #25635: pylibcudf bit_cast copied where libcudf returns a view.</summary>
+
+pylibcudf bit_cast copied its result into a new column, while libcudf returns a view of the input. It now returns a view that shares the input's memory and keeps the input alive. The unused stream and memory resource arguments are deprecated with a FutureWarning, and the cudf-polars callers no longer pass them.
+
+[Read the write-up](writeups/cudf-25635.md) · [View pull request #25635](https://github.com/NVIDIA/cudf/pull/25635)
 
 </details>
 <!-- AUTO:writeup-details:end -->

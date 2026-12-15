@@ -394,6 +394,9 @@ WRITEUP_INDEX = [
     ("agent-of-empires/agent-of-empires", 4477, "agent-of-empires-4477", "agent-of-empires", "agent-of-empires", "Long notice timeouts made notices vanish."),
     ("ChainSafe/lodestar", 10383, "lodestar-10383", "ChainSafe", "lodestar", "Attester duties returned 400 before genesis."),
     ("paradigmxyz/reth", 27899, "reth-27899", "Paradigm", "reth", "A JWT secret was loaded with the auth server off."),
+    ("NVIDIA/cudaq-pulse", 792, "cudaq-pulse-792", "NVIDIA", "cudaq-pulse", "An invalid Controller clock was accepted."),
+    ("NVIDIA/nodewright", 1127, "nodewright-1127", "NVIDIA", "nodewright", "make run ignored AGENT_IMAGE without saying so."),
+    ("NVIDIA/cudf", 25635, "cudf-25635", "NVIDIA", "cudf", "pylibcudf bit_cast copied where libcudf returns a view."),
 ]
 
 
@@ -881,6 +884,9 @@ WRITEUP_SUMMARY = {
     "agent-of-empires-4477": "A large notice timeout made web notices disappear almost at once, because browsers treat a setTimeout delay above 2^31 - 1 ms as zero. The setting is now capped and the web timer clamps its delay to the browser limit, so older saved configs still work. Defaults and the terminal UI are unchanged.",
     "lodestar-10383": "Before genesis the clock epoch is -1, so the guard in getAttesterDuties returned 400 for epoch 1 to every validator client started early. The guard now compares against the greater of the clock epoch and the genesis epoch, and getPtcDuties got the same change. Two new unit files cover near and distant genesis; no interop devnet was run.",
     "reth-27899": "Starting with --disable-auth-server still loaded or created a JWT secret file, causing needless disk writes and a startup failure when a configured path was missing. The launcher now skips that file access and uses an in-memory random secret. A launch regression test covers the default and a missing explicit path.",
+    "cudaq-pulse-792": "Controller checked its clock with a comparison that let an infinite clock and True through, and failed with a raw TypeError for a string or list. It now checks the type and then the value, and names the field and the value. New tests cover the refused and accepted values, and each covered branch was broken in turn to confirm a test catches it.",
+    "nodewright-1127": "make run in operator/ ignored AGENT_IMAGE and started with the agentless stand-in image without saying so. It now prints a warning, only when run was named directly, the make is top-level, AGENT_IMAGE is set and RUN_AGENT_IMAGE is still the default, so test targets stay quiet. Six dry-run commands from the issue check when the warning appears.",
+    "cudf-25635": "pylibcudf bit_cast copied its result into a new column, while libcudf returns a view of the input. It now returns a view that shares the input's memory and keeps the input alive. The unused stream and memory resource arguments are deprecated with a FutureWarning, and the cudf-polars callers no longer pass them.",
 }
 
 
