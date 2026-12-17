@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open pull request: cudaq-pulse #1017</title>
-<desc id="d">NVIDIA cudaq-pulse pull request 1017: Add property tests of the system file reader. Review: In review.</desc>
+<desc id="d">NVIDIA cudaq-pulse pull request 1017: Add property tests of the system file reader. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
 <clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
 <polygon points="0.0,0.0 233.3,0.0 205.5,44.1" fill="#0a7f90" fill-opacity="0.044" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
@@ -36,5 +36,7 @@
 <text x="330" y="64" font-size="14" fill="#566c73">Pull request #1017</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">REVIEW</text>
 <text x="800" y="62" font-size="17" font-weight="600" fill="#17262b">In review</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#0a7f90">Passing</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#0a7f90">→</text>
 </svg>
