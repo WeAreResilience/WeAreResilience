@@ -39,6 +39,10 @@
       "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0"
     }
   },
+  "NVIDIA/cudaq-pulse#1017": {
+    "sha": "7cc5be2ed7cfa7ee75c959b7e35526b6360cee7e",
+    "release": null
+  },
   "NVIDIA/cudaq-pulse#120": {
     "sha": "46006d0c31028960a89213eb922ddf96ed0c1272",
     "release": null

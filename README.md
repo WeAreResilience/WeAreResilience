@@ -25,7 +25,7 @@ Open to remote, async-friendly contract work and engineering roles. Based in the
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 8 open pull requests in cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 7 open pull requests in cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -44,7 +44,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 <!-- AUTO:merged-table:start -->
 | Project | Pull requests | Shipped in |
 | --- | --- | --- |
-| <sub>NVIDIA</sub><br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) ([case study](writeups/cudaq-pulse-792.md)) · [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) · [#986](https://github.com/NVIDIA/cudaq-pulse/pull/986) |  |
+| <sub>NVIDIA</sub><br>[cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse) | [#120](https://github.com/NVIDIA/cudaq-pulse/pull/120) · [#152](https://github.com/NVIDIA/cudaq-pulse/pull/152) ([case study](writeups/cudaq-pulse-152.md)) · [#653](https://github.com/NVIDIA/cudaq-pulse/pull/653) · [#792](https://github.com/NVIDIA/cudaq-pulse/pull/792) ([case study](writeups/cudaq-pulse-792.md)) · [#949](https://github.com/NVIDIA/cudaq-pulse/pull/949) · [#986](https://github.com/NVIDIA/cudaq-pulse/pull/986) · [#1017](https://github.com/NVIDIA/cudaq-pulse/pull/1017) |  |
 | <sub>NVIDIA</sub><br>[cudf](https://github.com/NVIDIA/cudf) | [#24990](https://github.com/NVIDIA/cudf/pull/24990) · [#24992](https://github.com/NVIDIA/cudf/pull/24992) · [#25635](https://github.com/NVIDIA/cudf/pull/25635) ([case study](writeups/cudf-25635.md)) | [#24990](https://github.com/NVIDIA/cudf/pull/24990): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) · [#24992](https://github.com/NVIDIA/cudf/pull/24992): [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) |
 | <sub>NVIDIA</sub><br>[gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |  |
 | <sub>NVIDIA</sub><br>[NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) | [v1.10.0](https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0) |
@@ -79,45 +79,39 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-02-dark.svg">
   <img src="assets/live-pr-02-light.svg" alt="cuda-quantum pull request #6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1017"><picture>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1022"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-03-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-03-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-03-dark.svg">
-  <img src="assets/live-pr-03-light.svg" alt="cudaq-pulse pull request #1017: Add property tests of the system file reader. Review: In review." width="100%">
+  <img src="assets/live-pr-03-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's default step from a stated accuracy. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1022"><picture>
+<a href="https://github.com/NVIDIA/SkillSpector/pull/1495"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's default step from a stated accuracy. Review: In review." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="SkillSpector pull request #1495: Track Python taint across intra-skill module imports. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/SkillSpector/pull/1495"><picture>
+<a href="https://github.com/NVIDIA/SkillSpector/pull/1497"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-05-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-05-dark.svg">
-  <img src="assets/live-pr-05-light.svg" alt="SkillSpector pull request #1495: Track Python taint across intra-skill module imports. Review: In review." width="100%">
+  <img src="assets/live-pr-05-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/SkillSpector/pull/1497"><picture>
+<a href="https://github.com/awslabs/stickler/pull/740"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-06-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-06-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-06-dark.svg">
-  <img src="assets/live-pr-06-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
+  <img src="assets/live-pr-06-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/awslabs/stickler/pull/740"><picture>
+<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-07-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-07-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-07-dark.svg">
-  <img src="assets/live-pr-07-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
-</picture></a>
-<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-08-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-08-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-08-dark.svg">
-  <img src="assets/live-pr-08-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-07-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 20, 2026, 10:11 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 20, 2026, 3:55 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
