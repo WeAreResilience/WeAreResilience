@@ -4,9 +4,11 @@
   <img src="assets/github-banner.png" alt="RESILIENCE Agentic Solutions" width="100%">
 </p>
 
-I'm David Billiot, founder of RESILIENCE Agentic Solutions. I work on AI agents, GPU computing, quantum control with NVIDIA CUDA-Q Pulse, and the developer tools around them. In open source, I try to make every contribution easy for maintainers to review: a clear problem, a focused fix and tests that show it works. I'm grateful to the teams who've taken the time to review and merge that work.
+I'm David Billiot, founder of RESILIENCE Agentic Solutions. I build AI agent systems, production software, and developer infrastructure designed to hold up under real-world load — turning messy operational problems into fast, reliable tools.
 
-Open to remote, async-friendly contract work and engineering roles. Based in the United States, working with clients worldwide.
+In open source, I focus on leaving codebases cleaner than I found them: isolate the root cause, ship a tight fix, and prove it with tests. Everything else speaks for itself in the commit history.
+
+Based in the United States, partnering with U.S. teams on remote, async-first engineering and contract engagements.
 
 [Contact](https://we-are-resilience.com/contact) · [we-are-resilience.com](https://we-are-resilience.com) · [Open-source record](https://we-are-resilience.com/open-source) · [LinkedIn](https://www.linkedin.com/in/david-billiot-b4a811443/)
 
