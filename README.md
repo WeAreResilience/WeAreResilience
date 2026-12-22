@@ -27,7 +27,7 @@ Based in the United States, partnering with U.S. teams on remote, async-first en
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 7 open pull requests in cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 9 open pull requests in aicr, cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -69,51 +69,63 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 
 <!-- AUTO:review-table:start -->
 <p>
-<a href="https://github.com/NVIDIA/cuda-quantum/pull/6062"><picture>
+<a href="https://github.com/NVIDIA/aicr/pull/4657"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-01-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-01-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-01-dark.svg">
-  <img src="assets/live-pr-01-light.svg" alt="cuda-quantum pull request #6062: [python] Avoid norm overflow and underflow in amplitude_encode. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-01-light.svg" alt="aicr pull request #4657: fix(collector): bound NodeTopology size with collapse and node groups. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/cuda-quantum/pull/6100"><picture>
+<a href="https://github.com/NVIDIA/cuda-quantum/pull/6062"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-02-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-02-dark.svg">
-  <img src="assets/live-pr-02-light.svg" alt="cuda-quantum pull request #6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-02-light.svg" alt="cuda-quantum pull request #6062: [python] Avoid norm overflow and underflow in amplitude_encode. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1022"><picture>
+<a href="https://github.com/NVIDIA/cuda-quantum/pull/6100"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-03-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-03-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-03-dark.svg">
-  <img src="assets/live-pr-03-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's default step from a stated accuracy. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-03-light.svg" alt="cuda-quantum pull request #6100: [python] Evaluate the whole right-hand side of a tuple assignment first. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/SkillSpector/pull/1495"><picture>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1022"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="SkillSpector pull request #1495: Track Python taint across intra-skill module imports. Review: In review." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's default step from a stated accuracy. Review: In review. Checks: Passing." width="100%">
 </picture></a>
-<a href="https://github.com/NVIDIA/SkillSpector/pull/1497"><picture>
+<a href="https://github.com/NVIDIA/cudaq-pulse/pull/1133"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-05-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-05-dark.svg">
-  <img src="assets/live-pr-05-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
+  <img src="assets/live-pr-05-light.svg" alt="cudaq-pulse pull request #1133: Simulate measurements in process maps as channels, not as paths. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/awslabs/stickler/pull/740"><picture>
+<a href="https://github.com/NVIDIA/SkillSpector/pull/1495"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-06-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-06-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-06-dark.svg">
-  <img src="assets/live-pr-06-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: In review." width="100%">
+  <img src="assets/live-pr-06-light.svg" alt="SkillSpector pull request #1495: Track Python taint across intra-skill module imports. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
+<a href="https://github.com/NVIDIA/SkillSpector/pull/1497"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-07-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-07-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-07-dark.svg">
-  <img src="assets/live-pr-07-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-07-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
+</picture></a>
+<a href="https://github.com/awslabs/stickler/pull/740"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-08-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/live-pr-08-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-08-dark.svg">
+  <img src="assets/live-pr-08-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: Approved. Checks: Passing." width="100%">
+</picture></a>
+<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-09-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/live-pr-09-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-09-dark.svg">
+  <img src="assets/live-pr-09-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 20, 2026, 3:55 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 22, 2026, 11:59 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).

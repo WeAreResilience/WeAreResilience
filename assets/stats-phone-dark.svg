@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="276" viewBox="0 0 320 276" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open-source summary</title>
-<desc id="d">31 merged pull requests; 9 organizations; 7 in review; 18 in a published release</desc>
+<desc id="d">31 merged pull requests; 9 organizations; 9 in review; 18 in a published release</desc>
 <g transform="translate(0,0)">
 <rect x="0.5" y="0.5" width="153.0" height="131" rx="12" fill="#060c0d" stroke="#173339"/>
 <clipPath id="gp0c"><rect x="0.0" y="0.0" width="154.0" height="132.0" rx="12"/></clipPath><g clip-path="url(#gp0c)">
@@ -67,7 +67,7 @@
 </g>
 <linearGradient id="gp2s" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="107.8" y2="132.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="152.8" height="130.8" rx="12" fill="none" stroke="url(#gp2s)" stroke-width="1.2"/>
 <text x="16.0" y="26" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#8fa8ae">IN REVIEW</text>
-<text x="16.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#e8f1f3">7</text>
+<text x="16.0" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#e8f1f3">9</text>
 <text x="16.0" y="108" font-size="12" fill="#8fa8ae">Open and not yet</text>
 <text x="16.0" y="123" font-size="12" fill="#8fa8ae">merged</text>
 </g>

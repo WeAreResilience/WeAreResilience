@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Open pull request: stickler #740</title>
+<desc id="d">AWS Labs stickler pull request 740: fix: resolve list-of-models clip defaults at read time. Review: Approved. Checks: Passing.</desc>
+<rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
+<clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
+<polygon points="0.0,0.0 245.4,0.0 0.0,35.6" fill="#17262b" fill-opacity="0.019" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="245.4,0.0 212.1,50.2 0.0,35.6" fill="#0a7f90" fill-opacity="0.037" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="245.4,0.0 437.3,0.0 212.1,50.2" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="437.3,0.0 397.1,39.6 212.1,50.2" fill="#17262b" fill-opacity="0.005" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="437.3,0.0 654.9,0.0 635.7,45.3" fill="#0a7f90" fill-opacity="0.022" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="437.3,0.0 635.7,45.3 397.1,39.6" fill="#17262b" fill-opacity="0.026" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="654.9,0.0 803.2,0.0 769.8,35.9" fill="#0a7f90" fill-opacity="0.026" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="654.9,0.0 769.8,35.9 635.7,45.3" fill="#0a7f90" fill-opacity="0.040" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="803.2,0.0 1054.2,0.0 965.3,38.3" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="803.2,0.0 965.3,38.3 769.8,35.9" fill="#0a7f90" fill-opacity="0.005" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1054.2,0.0 1200.0,0.0 1200.0,31.7" fill="#17262b" fill-opacity="0.022" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1054.2,0.0 1200.0,31.7 965.3,38.3" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,35.6 212.1,50.2 183.5,84.0" fill="#17262b" fill-opacity="0.009" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="0.0,35.6 183.5,84.0 0.0,84.0" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="212.1,50.2 397.1,39.6 183.5,84.0" fill="#17262b" fill-opacity="0.012" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="397.1,39.6 382.6,84.0 183.5,84.0" fill="#17262b" fill-opacity="0.016" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="397.1,39.6 635.7,45.3 382.6,84.0" fill="#0a7f90" fill-opacity="0.049" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="635.7,45.3 618.5,84.0 382.6,84.0" fill="#0a7f90" fill-opacity="0.025" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="635.7,45.3 769.8,35.9 618.5,84.0" fill="#17262b" fill-opacity="0.024" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="769.8,35.9 840.5,84.0 618.5,84.0" fill="#17262b" fill-opacity="0.027" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="769.8,35.9 965.3,38.3 1029.8,84.0" fill="#0a7f90" fill-opacity="0.008" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="769.8,35.9 1029.8,84.0 840.5,84.0" fill="#17262b" fill-opacity="0.025" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="965.3,38.3 1200.0,31.7 1029.8,84.0" fill="#0a7f90" fill-opacity="0.011" stroke="#0a7f90" stroke-opacity="0.07" stroke-width="0.6"/>
+<polygon points="1200.0,31.7 1200.0,84.0 1029.8,84.0" fill="#17262b" fill-opacity="0.028" stroke="#17262b" stroke-opacity="0.07" stroke-width="0.6"/>
+<radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#0a3a42" stop-opacity="0"/><stop offset="1" stop-color="#0a3a42" stop-opacity="0.07"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
+</g>
+<linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">AWS LABS</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#17262b">stickler</text>
+<text x="330" y="38" font-size="17" fill="#17262b">fix: resolve list-of-models clip defaults at read time</text>
+<text x="330" y="64" font-size="14" fill="#566c73">Pull request #740</text>
+<text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">REVIEW</text>
+<text x="800" y="62" font-size="17" font-weight="600" fill="#0a7f90">Approved</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#0a7f90">Passing</text>
+<text x="1168" y="52" font-size="20" text-anchor="end" fill="#0a7f90">→</text>
+</svg>
