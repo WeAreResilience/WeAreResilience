@@ -151,6 +151,10 @@
       "url": "https://github.com/awslabs/ferret-scan/releases/tag/v2.5.4"
     }
   },
+  "awslabs/stickler#740": {
+    "sha": "d43e216fd6bbca03cf55f9f845f4c55d13d7853f",
+    "release": null
+  },
   "cloudflare/kumo#1002": {
     "sha": "96b2cb626d365c0ed0729793ef8e5a022e26bd43",
     "release": {

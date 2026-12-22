@@ -27,7 +27,7 @@ Based in the United States, partnering with U.S. teams on remote, async-first en
 </picture></p>
 
 <!-- AUTO:in-review-line:start -->
-**In review now:** 9 open pull requests in aicr, cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA), stickler (AWS Labs) and postgres-meta (Supabase).
+**In review now:** 8 open pull requests in aicr, cuda-quantum, cudaq-pulse and SkillSpector (NVIDIA) and postgres-meta (Supabase).
 <!-- AUTO:in-review-line:end -->
 
 <p align="center"><picture>
@@ -57,6 +57,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 | <sub>Meta</sub><br>[lexical](https://github.com/meta/lexical) | [#9396](https://github.com/meta/lexical/pull/9396) | [v0.53.0](https://github.com/meta/lexical/releases/tag/v0.53.0) |
 | <sub>Microsoft</sub><br>[TypeChat](https://github.com/microsoft/TypeChat) | [#458](https://github.com/microsoft/TypeChat/pull/458) |  |
 | <sub>AWS Labs</sub><br>[ferret-scan](https://github.com/awslabs/ferret-scan) | [#760](https://github.com/awslabs/ferret-scan/pull/760) ([case study](writeups/ferret-scan-760.md)) | [v2.5.4](https://github.com/awslabs/ferret-scan/releases/tag/v2.5.4) |
+| <sub>AWS Labs</sub><br>[stickler](https://github.com/awslabs/stickler) | [#740](https://github.com/awslabs/stickler/pull/740) |  |
 | <sub>Cloudflare</sub><br>[kumo](https://github.com/cloudflare/kumo) | [#1002](https://github.com/cloudflare/kumo/pull/1002) | [v2.20.0](https://github.com/cloudflare/kumo/releases/tag/%40cloudflare/kumo%402.20.0) |
 | <sub>agent-of-empires</sub><br>[agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477) ([case study](writeups/agent-of-empires-4477.md)) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772) | [#4477](https://github.com/agent-of-empires/agent-of-empires/pull/4477): [v1.20.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.20.0) · [#4772](https://github.com/agent-of-empires/agent-of-empires/pull/4772): [v1.22.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.22.0) |
 | <sub>ChainSafe</sub><br>[lodestar](https://github.com/ChainSafe/lodestar) | [#10383](https://github.com/ChainSafe/lodestar/pull/10383) ([case study](writeups/lodestar-10383.md)) | [v2.0.0](https://github.com/ChainSafe/lodestar/releases/tag/v2.0.0) |
@@ -73,7 +74,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-01-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-01-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-01-dark.svg">
-  <img src="assets/live-pr-01-light.svg" alt="aicr pull request #4657: fix(collector): bound NodeTopology size with collapse and node groups. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-01-light.svg" alt="aicr pull request #4657: fix(collector): bound NodeTopology size with collapse and node groups. Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/NVIDIA/cuda-quantum/pull/6062"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
@@ -111,21 +112,15 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-07-dark.svg">
   <img src="assets/live-pr-07-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
 </picture></a>
-<a href="https://github.com/awslabs/stickler/pull/740"><picture>
+<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-08-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-08-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-08-dark.svg">
-  <img src="assets/live-pr-08-light.svg" alt="stickler pull request #740: fix: resolve list-of-models clip defaults at read time. Review: Approved. Checks: Passing." width="100%">
-</picture></a>
-<a href="https://github.com/supabase/postgres-meta/pull/1186"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-09-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/live-pr-09-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-09-dark.svg">
-  <img src="assets/live-pr-09-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-08-light.svg" alt="postgres-meta pull request #1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 22, 2026, 11:59 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 22, 2026, 1:19 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
@@ -356,7 +351,7 @@ pylibcudf bit_cast copied its result into a new column, while libcudf returns a 
 <!-- AUTO:stack:start -->
 | Area | Technologies and where they show up |
 | --- | --- |
-| **Languages** | Merged into projects in TypeScript (astryx, claude-code-action, kumo, lexical, lodestar), Go (ferret-scan, gpu-operator, nodewright), Rust (agent-of-empires, buffa, reth), Python (cudaq-pulse, NeMo-Agent-Toolkit), C++ (cudf), JavaScript (TypeChat) |
+| **Languages** | Merged into projects in TypeScript (astryx, claude-code-action, kumo, lexical, lodestar), Go (ferret-scan, gpu-operator, nodewright), Python (cudaq-pulse, NeMo-Agent-Toolkit, stickler), Rust (agent-of-empires, buffa, reth), C++ (cudf), JavaScript (TypeChat) |
 | **AI, GPU and quantum** | CUDA-Q Pulse, NeMo Agent Toolkit, cuDF, GPU Operator, Model Context Protocol (MCP) |
 | **Web, data and payments** | Next.js, React, Supabase/PostgreSQL, Stripe, Vercel, Cloudflare Workers (client work, private repositories) |
 | **Testing and delivery** | pytest, Vitest, Jest, Playwright, GitHub Actions, Docker, Kubernetes operators |

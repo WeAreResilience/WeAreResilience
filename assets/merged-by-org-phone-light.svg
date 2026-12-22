@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="468" viewBox="0 0 320 468" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Merged pull requests by organization</title>
-<desc id="d">NVIDIA 18; Anthropic 3; Meta 3; agent-of-empires 2; AWS Labs 1; ChainSafe 1; Cloudflare 1; Microsoft 1; Paradigm 1</desc>
+<desc id="d">NVIDIA 18; Anthropic 3; Meta 3; agent-of-empires 2; AWS Labs 2; ChainSafe 1; Cloudflare 1; Microsoft 1; Paradigm 1</desc>
 <defs><linearGradient id="bar" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0a7f90"/><stop offset="1" stop-color="#12a5b8"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="319" height="467" rx="12" fill="#ffffff" stroke="#c9dde1"/>
 <clipPath id="gbpc"><rect x="0.0" y="0.0" width="320.0" height="468.0" rx="12"/></clipPath><g clip-path="url(#gbpc)">
@@ -44,7 +44,7 @@
 </g>
 <linearGradient id="gbps" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="224.0" y2="468.0"><stop offset="0" stop-color="#12a5b8" stop-opacity="0.6"/><stop offset="0.35" stop-color="#12a5b8" stop-opacity="0.18"/><stop offset="1" stop-color="#12a5b8" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="318.8" height="466.8" rx="12" fill="none" stroke="url(#gbps)" stroke-width="1.2"/>
 <text x="16" y="30" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#566c73">MERGED BY ORGANIZATION</text>
-<text x="304" y="30" font-size="12" text-anchor="end" fill="#566c73">9 in review</text>
+<text x="304" y="30" font-size="12" text-anchor="end" fill="#566c73">8 in review</text>
 <text x="16" y="54" font-size="16" font-weight="600" fill="#17262b">Upstream pull requests merged</text>
 <line x1="16" y1="68" x2="304" y2="68" stroke="#c9dde1" stroke-opacity="0.8"/>
 <text x="16" y="96" font-size="13" font-weight="500" fill="#17262b">NVIDIA</text>
@@ -60,8 +60,8 @@
 <rect x="16.0" y="230" width="27.5" height="8" rx="4" fill="url(#bar)"/>
 <text x="51.5" y="238" font-size="13" font-weight="600" fill="#17262b">2</text>
 <text x="16" y="264" font-size="13" font-weight="500" fill="#17262b">AWS Labs</text>
-<rect x="16.0" y="272" width="13.5" height="8" rx="4" fill="url(#bar)"/>
-<text x="37.5" y="280" font-size="13" font-weight="600" fill="#17262b">1</text>
+<rect x="16.0" y="272" width="27.5" height="8" rx="4" fill="url(#bar)"/>
+<text x="51.5" y="280" font-size="13" font-weight="600" fill="#17262b">2</text>
 <text x="16" y="306" font-size="13" font-weight="500" fill="#17262b">ChainSafe</text>
 <rect x="16.0" y="314" width="13.5" height="8" rx="4" fill="url(#bar)"/>
 <text x="37.5" y="322" font-size="13" font-weight="600" fill="#17262b">1</text>
