@@ -74,7 +74,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-01-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-01-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-01-dark.svg">
-  <img src="assets/live-pr-01-light.svg" alt="aicr pull request #4657: fix(collector): bound NodeTopology size with collapse and node groups. Review: In review." width="100%">
+  <img src="assets/live-pr-01-light.svg" alt="aicr pull request #4657: fix(collector): bound NodeTopology size with collapse and node groups. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 <a href="https://github.com/NVIDIA/cuda-quantum/pull/6062"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-02-phone-dark.svg">
@@ -92,7 +92,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's default step from a stated accuracy. Review: In review. Checks: Passing." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1022: Choose simulate's step from a stated accuracy, as an option: simulate(..., accuracy=). Review: In review." width="100%">
 </picture></a>
 <a href="https://github.com/NVIDIA/cudaq-pulse/pull/1133"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
@@ -120,7 +120,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 22, 2026, 1:19 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 23, 2026, 11:55 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).

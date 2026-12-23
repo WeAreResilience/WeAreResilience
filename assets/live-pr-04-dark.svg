@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open pull request: cudaq-pulse #1022</title>
-<desc id="d">NVIDIA cudaq-pulse pull request 1022: Choose simulate's default step from a stated accuracy. Review: In review. Checks: Passing.</desc>
+<desc id="d">NVIDIA cudaq-pulse pull request 1022: Choose simulate's step from a stated accuracy, as an option: simulate(..., accuracy=). Review: In review.</desc>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
 <polygon points="0.0,0.0 156.3,0.0 169.2,45.8" fill="#63c6d3" fill-opacity="0.019" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
@@ -32,11 +32,9 @@
 <linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
 <text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">NVIDIA</text>
 <text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">cudaq-pulse</text>
-<text x="330" y="38" font-size="17" fill="#e8f1f3">Choose simulate's default step from a stated accuracy</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">Choose simulate's step from a stated accuracy, as an…</text>
 <text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #1022</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
 <text x="800" y="62" font-size="17" font-weight="600" fill="#e8f1f3">In review</text>
-<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
-<text x="990" y="62" font-size="17" font-weight="600" fill="#63c6d3">Passing</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>
 </svg>
