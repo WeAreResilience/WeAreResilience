@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="142" viewBox="0 0 320 142" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Open pull request: cudaq-pulse #1133</title>
-<desc id="d">NVIDIA cudaq-pulse pull request 1133: Simulate measurements in process maps as channels, not as paths. Review: In review.</desc>
+<desc id="d">NVIDIA cudaq-pulse pull request 1133: Simulate measurements in process maps as channels, not as paths. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="319" height="133" rx="12" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glpc"><rect x="0.0" y="0.0" width="320.0" height="134.0" rx="12"/></clipPath><g clip-path="url(#glpc)">
 <polygon points="0.0,0.0 117.6,0.0 0.0,73.6" fill="#63c6d3" fill-opacity="0.030" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
@@ -24,4 +24,5 @@
 <text x="16" y="91" font-size="13" fill="#e8f1f3">as channels, not as paths</text>
 <line x1="16" y1="104" x2="304" y2="104" stroke="#173339" stroke-opacity="0.8"/>
 <text x="16" y="123" font-size="12" fill="#8fa8ae">#1133  ·  <tspan fill="#8fa8ae" font-weight="600">In review</tspan></text>
+<text x="304" y="123" font-size="12" text-anchor="end" fill="#8fa8ae">Checks <tspan fill="#63c6d3" font-weight="600">passing</tspan></text>
 </svg>

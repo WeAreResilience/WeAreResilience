@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Write-up: buffa pull request #713</title>
-<desc id="d">Anthropic buffa, pull request 713. Documentation gaps and an unclear error message. Not yet in a published release.</desc>
+<desc id="d">Anthropic buffa, pull request 713. Documentation gaps and an unclear error message. Shipped in v0.10.0.</desc>
 <defs><radialGradient id="rh"><stop offset="0" stop-color="#1596a8" stop-opacity="0.50"/><stop offset="0.45" stop-color="#1596a8" stop-opacity="0.16"/><stop offset="1" stop-color="#1596a8" stop-opacity="0"/></radialGradient></defs>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#ffffff" stroke="#c9dde1"/>
 <clipPath id="grc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#grc)">
@@ -36,7 +36,7 @@
 <text x="330" y="38" font-size="17" fill="#17262b">Documentation gaps and an unclear error message.</text>
 <text x="330" y="64" font-size="14" fill="#566c73">Pull request #713</text>
 <text x="780" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#566c73">SHIPPED IN</text>
-<text x="780" y="62" font-size="16" fill="#566c73">Not yet in a release</text>
+<text x="780" y="62" font-size="19" font-weight="600" fill="#0a7f90">v0.10.0</text>
 <line x1="1066.5" y1="19.5" x2="1074.0" y2="21.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.40" stroke-linecap="round"/>
 <line x1="1074.0" y1="21.5" x2="1134.5" y2="22.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.31" stroke-linecap="round"/>
 <line x1="1134.5" y1="22.5" x2="1162.5" y2="29.5" stroke="#1596a8" stroke-width="1.0" stroke-opacity="0.47" stroke-linecap="round"/>

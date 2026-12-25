@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="Open-source summary: 33 merged pull requests; 9 organizations; 7 in review; 18 in a published release" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="Open-source summary: 33 merged pull requests; 9 organizations; 7 in review; 19 in a published release" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
 <title>Open-source summary</title>
 <defs><radialGradient id="halo"><stop offset="0" stop-color="#63c6d3" stop-opacity="0.50"/><stop offset="0.45" stop-color="#63c6d3" stop-opacity="0.16"/><stop offset="1" stop-color="#63c6d3" stop-opacity="0"/></radialGradient></defs>
 <rect x="0.5" y="0.5" width="284.0" height="147" rx="12" fill="#060c0d" stroke="#173339"/>
@@ -79,6 +79,6 @@
 </g>
 <linearGradient id="gs3s" gradientUnits="userSpaceOnUse" x1="915.0" y1="0.0" x2="1114.5" y2="148.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="915.6" y="0.6" width="283.8" height="146.8" rx="12" fill="none" stroke="url(#gs3s)" stroke-width="1.2"/>
 <text x="939.0" y="40" font-size="13" font-weight="600" letter-spacing="2" fill="#8fa8ae">IN A PUBLISHED RELEASE</text>
-<text x="939.0" y="94" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#e8f1f3">18<tspan dx="10" font-size="18" font-weight="400" letter-spacing="0" fill="#8fa8ae">of 33</tspan></text>
+<text x="939.0" y="94" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#e8f1f3">19<tspan dx="10" font-size="18" font-weight="400" letter-spacing="0" fill="#8fa8ae">of 33</tspan></text>
 <text x="939.0" y="124" font-size="14" fill="#8fa8ae">Verified against release tags</text>
 </svg>

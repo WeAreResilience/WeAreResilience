@@ -51,7 +51,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 | <sub>NVIDIA</sub><br>[gpu-operator](https://github.com/NVIDIA/gpu-operator) | [#3076](https://github.com/NVIDIA/gpu-operator/pull/3076) |  |
 | <sub>NVIDIA</sub><br>[NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [#2392](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2392) · [#2426](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2426) · [#2428](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2428) ([case study](writeups/nemo-agent-toolkit-2428.md)) · [#2519](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2519) ([case study](writeups/nemo-agent-toolkit-2519.md)) | [v1.10.0](https://github.com/NVIDIA/NeMo-Agent-Toolkit/releases/tag/v1.10.0) |
 | <sub>NVIDIA</sub><br>[nodewright](https://github.com/NVIDIA/nodewright) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070) · [#1112](https://github.com/NVIDIA/nodewright/pull/1112) · [#1127](https://github.com/NVIDIA/nodewright/pull/1127) ([case study](writeups/nodewright-1127.md)) | [#1070](https://github.com/NVIDIA/nodewright/pull/1070): [v0.22.0](https://github.com/NVIDIA/nodewright/releases/tag/operator/v0.22.0) |
-| <sub>Anthropic</sub><br>[buffa](https://github.com/anthropics/buffa) | [#713](https://github.com/anthropics/buffa/pull/713) ([case study](writeups/buffa-713.md)) |  |
+| <sub>Anthropic</sub><br>[buffa](https://github.com/anthropics/buffa) | [#713](https://github.com/anthropics/buffa/pull/713) ([case study](writeups/buffa-713.md)) | [v0.10.0](https://github.com/anthropics/buffa/releases/tag/v0.10.0) |
 | <sub>Anthropic</sub><br>[claude-code-action](https://github.com/anthropics/claude-code-action) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704) | [#1702](https://github.com/anthropics/claude-code-action/pull/1702): [v1.0.206](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.206) · [#1704](https://github.com/anthropics/claude-code-action/pull/1704): [v1.0.199](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.199) |
 | <sub>Meta</sub><br>[astryx](https://github.com/meta/astryx) | [#7528](https://github.com/meta/astryx/pull/7528) · [#9551](https://github.com/meta/astryx/pull/9551) | [#7528](https://github.com/meta/astryx/pull/7528): [v0.7.2](https://github.com/meta/astryx/releases/tag/v0.7.2) · [#9551](https://github.com/meta/astryx/pull/9551): [v0.7.12](https://github.com/meta/astryx/releases/tag/v0.7.12) |
 | <sub>Meta</sub><br>[lexical](https://github.com/meta/lexical) | [#9396](https://github.com/meta/lexical/pull/9396) | [v0.53.0](https://github.com/meta/lexical/releases/tag/v0.53.0) |
@@ -92,7 +92,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-04-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-04-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-04-dark.svg">
-  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1133: Simulate measurements in process maps as channels, not as paths. Review: In review." width="100%">
+  <img src="assets/live-pr-04-light.svg" alt="cudaq-pulse pull request #1133: Simulate measurements in process maps as channels, not as paths. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 <a href="https://github.com/NVIDIA/SkillSpector/pull/1495"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-05-phone-dark.svg">
@@ -114,7 +114,7 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 24, 2026, 11:47 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 25, 2026, 11:48 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
@@ -240,7 +240,7 @@ The ReAct agent did not check the model's finish reason, so a reply cut off at t
 
 Issue #709 listed documentation gaps, an unclear MessageSet error message and a wrong protoc version for edition 2024. One pull request applied the whole checklist, with a test and a changelog fragment for the reworded error. It was merged on Oct 14, 2026.
 
-[Read the write-up](writeups/buffa-713.md) · [View pull request #713](https://github.com/anthropics/buffa/pull/713)
+[Read the write-up](writeups/buffa-713.md) · [View pull request #713](https://github.com/anthropics/buffa/pull/713) · Shipped in [v0.10.0](https://github.com/anthropics/buffa/releases/tag/v0.10.0)
 
 </details>
 

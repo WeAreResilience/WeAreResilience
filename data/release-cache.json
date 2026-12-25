@@ -129,7 +129,11 @@
   },
   "anthropics/buffa#713": {
     "sha": "bd5281854d19febca473d1551159f9c89144bc1f",
-    "release": null
+    "release": {
+      "tag": "v0.10.0",
+      "published": "2026-12-25T11:43:06Z",
+      "url": "https://github.com/anthropics/buffa/releases/tag/v0.10.0"
+    }
   },
   "anthropics/claude-code-action#1702": {
     "sha": "2d7a787fbd4fb28fdbb7ab4dd6376f6568ace331",
