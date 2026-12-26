@@ -1,40 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-<title id="t">Open pull request: SkillSpector #1497</title>
-<desc id="d">NVIDIA SkillSpector pull request 1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review.</desc>
+<title id="t">Open pull request: postgres-meta #1186</title>
+<desc id="d">Supabase postgres-meta pull request 1186: fix: list triggers that fire on TRUNCATE. Review: In review. Checks: Passing.</desc>
 <rect x="0.5" y="0.5" width="1199" height="83" rx="14" fill="#060c0d" stroke="#173339"/>
 <clipPath id="glc"><rect x="0.0" y="0.0" width="1200.0" height="84.0" rx="14"/></clipPath><g clip-path="url(#glc)">
-<polygon points="0.0,0.0 205.8,0.0 0.0,51.5" fill="#63c6d3" fill-opacity="0.036" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="205.8,0.0 232.6,44.5 0.0,51.5" fill="#63c6d3" fill-opacity="0.048" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="205.8,0.0 422.9,0.0 381.8,43.7" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="205.8,0.0 381.8,43.7 232.6,44.5" fill="#63c6d3" fill-opacity="0.006" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="422.9,0.0 561.8,0.0 574.0,30.8" fill="#ffffff" fill-opacity="0.029" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="422.9,0.0 574.0,30.8 381.8,43.7" fill="#63c6d3" fill-opacity="0.009" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="561.8,0.0 845.9,0.0 852.3,31.3" fill="#ffffff" fill-opacity="0.032" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="561.8,0.0 852.3,31.3 574.0,30.8" fill="#63c6d3" fill-opacity="0.007" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="845.9,0.0 967.7,0.0 1015.2,42.2" fill="#ffffff" fill-opacity="0.013" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="845.9,0.0 1015.2,42.2 852.3,31.3" fill="#ffffff" fill-opacity="0.006" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="967.7,0.0 1200.0,0.0 1200.0,43.0" fill="#63c6d3" fill-opacity="0.008" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="967.7,0.0 1200.0,43.0 1015.2,42.2" fill="#ffffff" fill-opacity="0.018" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="0.0,51.5 232.6,44.5 0.0,84.0" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="232.6,44.5 240.7,84.0 0.0,84.0" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="232.6,44.5 381.8,43.7 240.7,84.0" fill="#63c6d3" fill-opacity="0.029" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="381.8,43.7 354.8,84.0 240.7,84.0" fill="#ffffff" fill-opacity="0.021" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="381.8,43.7 574.0,30.8 354.8,84.0" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="574.0,30.8 632.0,84.0 354.8,84.0" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="574.0,30.8 852.3,31.3 832.4,84.0" fill="#ffffff" fill-opacity="0.033" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="574.0,30.8 832.4,84.0 632.0,84.0" fill="#63c6d3" fill-opacity="0.007" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="852.3,31.3 1015.2,42.2 976.9,84.0" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="852.3,31.3 976.9,84.0 832.4,84.0" fill="#ffffff" fill-opacity="0.028" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="1015.2,42.2 1200.0,43.0 1200.0,84.0" fill="#63c6d3" fill-opacity="0.045" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
-<polygon points="1015.2,42.2 1200.0,84.0 976.9,84.0" fill="#ffffff" fill-opacity="0.009" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 242.8,0.0 231.8,46.8" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,0.0 231.8,46.8 0.0,43.1" fill="#63c6d3" fill-opacity="0.006" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="242.8,0.0 449.6,0.0 451.8,31.4" fill="#ffffff" fill-opacity="0.024" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="242.8,0.0 451.8,31.4 231.8,46.8" fill="#ffffff" fill-opacity="0.018" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="449.6,0.0 615.9,0.0 564.4,44.5" fill="#ffffff" fill-opacity="0.007" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="449.6,0.0 564.4,44.5 451.8,31.4" fill="#63c6d3" fill-opacity="0.024" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="615.9,0.0 794.3,0.0 753.7,30.8" fill="#ffffff" fill-opacity="0.031" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="615.9,0.0 753.7,30.8 564.4,44.5" fill="#ffffff" fill-opacity="0.014" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="794.3,0.0 1034.8,0.0 1018.8,46.8" fill="#ffffff" fill-opacity="0.030" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="794.3,0.0 1018.8,46.8 753.7,30.8" fill="#ffffff" fill-opacity="0.018" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1034.8,0.0 1200.0,0.0 1200.0,53.7" fill="#63c6d3" fill-opacity="0.046" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1034.8,0.0 1200.0,53.7 1018.8,46.8" fill="#ffffff" fill-opacity="0.016" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="0.0,43.1 231.8,46.8 0.0,84.0" fill="#63c6d3" fill-opacity="0.028" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="231.8,46.8 227.6,84.0 0.0,84.0" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="231.8,46.8 451.8,31.4 369.0,84.0" fill="#63c6d3" fill-opacity="0.005" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="231.8,46.8 369.0,84.0 227.6,84.0" fill="#63c6d3" fill-opacity="0.040" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="451.8,31.4 564.4,44.5 369.0,84.0" fill="#63c6d3" fill-opacity="0.022" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="564.4,44.5 579.5,84.0 369.0,84.0" fill="#ffffff" fill-opacity="0.023" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="564.4,44.5 753.7,30.8 579.5,84.0" fill="#63c6d3" fill-opacity="0.046" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="753.7,30.8 753.6,84.0 579.5,84.0" fill="#ffffff" fill-opacity="0.027" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="753.7,30.8 1018.8,46.8 753.6,84.0" fill="#ffffff" fill-opacity="0.005" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 968.9,84.0 753.6,84.0" fill="#ffffff" fill-opacity="0.012" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 1200.0,53.7 1200.0,84.0" fill="#63c6d3" fill-opacity="0.041" stroke="#63c6d3" stroke-opacity="0.05" stroke-width="0.6"/>
+<polygon points="1018.8,46.8 1200.0,84.0 968.9,84.0" fill="#ffffff" fill-opacity="0.006" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.6"/>
 <radialGradient id="glv" cx="0.5" cy="0.45" r="0.78"><stop offset="0.5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/></radialGradient><rect x="0.0" y="0.0" width="1200.0" height="84.0" fill="url(#glv)"/>
 </g>
 <linearGradient id="gls" gradientUnits="userSpaceOnUse" x1="0.0" y1="0.0" x2="840.0" y2="84.0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><rect x="0.6" y="0.6" width="1198.8" height="82.8" rx="14" fill="none" stroke="url(#gls)" stroke-width="1.2"/>
-<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">NVIDIA</text>
-<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">SkillSpector</text>
-<text x="330" y="38" font-size="17" fill="#e8f1f3">fix(sc8): scan skipped directories for bytecode and…</text>
-<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #1497</text>
+<text x="32" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">SUPABASE</text>
+<text x="32" y="62" font-size="22" font-weight="600" fill="#e8f1f3">postgres-meta</text>
+<text x="330" y="38" font-size="17" fill="#e8f1f3">fix: list triggers that fire on TRUNCATE</text>
+<text x="330" y="64" font-size="14" fill="#8fa8ae">Pull request #1186</text>
 <text x="800" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">REVIEW</text>
 <text x="800" y="62" font-size="17" font-weight="600" fill="#e8f1f3">In review</text>
+<text x="990" y="34" font-size="12" font-weight="600" letter-spacing="2" fill="#8fa8ae">CHECKS</text>
+<text x="990" y="62" font-size="17" font-weight="600" fill="#63c6d3">Passing</text>
 <text x="1168" y="52" font-size="20" text-anchor="end" fill="#63c6d3">→</text>
 </svg>
