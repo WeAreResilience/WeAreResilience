@@ -105,11 +105,11 @@ Full track record: [we-are-resilience.com/open-source](https://we-are-resilience
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/live-pr-06-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/live-pr-06-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/live-pr-06-dark.svg">
-  <img src="assets/live-pr-06-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review." width="100%">
+  <img src="assets/live-pr-06-light.svg" alt="SkillSpector pull request #1497: fix(sc8): scan skipped directories for bytecode and instruction text. Review: In review. Checks: Passing." width="100%">
 </picture></a>
 </p>
 
-<sub>Status last changed Dec 29, 2026, 8:00 AM CT. Review and check state come from GitHub and refresh once a day.</sub>
+<sub>Status last changed Dec 29, 2026, 12:53 PM CT. Review and check state come from GitHub and refresh once a day.</sub>
 <!-- AUTO:review-table:end -->
 
 Client work lives in private repositories. If my open-source work helps you, you can support it through [GitHub Sponsors](https://github.com/sponsors/WeAreResilience).
