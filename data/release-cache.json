@@ -155,6 +155,10 @@
       "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.199"
     }
   },
+  "awslabs/cli-agent-orchestrator#1853": {
+    "sha": "66a1ddc80178bb2079afb0ecff69428edd38561b",
+    "release": null
+  },
   "awslabs/ferret-scan#760": {
     "sha": "5f8255106c060c029b10c1608df8a6ea88554b66",
     "release": {
